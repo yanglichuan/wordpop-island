@@ -1,0 +1,1432 @@
+[
+  {
+    "w": "I",
+    "p": "/aɪ/",
+    "pos": "pron.",
+    "zh": "我",
+    "e": "🙋",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["I draw a yellow rocket in my notebook.", "我在笔记本里画了一枚黄色的火箭。"],
+      ["Every morning, I brush my teeth and smile.", "每天早上，我刷完牙都会笑一笑。"]
+    ]
+  },
+  {
+    "w": "you",
+    "p": "/juː/",
+    "pos": "pron.",
+    "zh": "你；你们",
+    "e": "👉",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["Do you want to build a sandcastle with me?", "你想和我一起堆沙堡吗？"],
+      ["You did a wonderful job on the math puzzle!", "你这道数学谜题做得太棒了！"]
+    ]
+  },
+  {
+    "w": "he",
+    "p": "/hiː/",
+    "pos": "pron.",
+    "zh": "他",
+    "e": "👦",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["He rides a blue bicycle to the park.", "他骑着一辆蓝色自行车去公园。"],
+      ["Look at Leo—he is juggling three oranges!", "看利奥，他正在抛接三个橙子！"]
+    ]
+  },
+  {
+    "w": "she",
+    "p": "/ʃiː/",
+    "pos": "pron.",
+    "zh": "她",
+    "e": "👧",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["She plays the piano like a little star.", "她弹起钢琴来像一颗小星星。"],
+      ["Mia loves gardening, so she waters the roses daily.", "米娅喜欢园艺，所以她每天都给玫瑰浇水。"]
+    ]
+  },
+  {
+    "w": "it",
+    "p": "/ɪt/",
+    "pos": "pron.",
+    "zh": "它",
+    "e": "🐾",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["A tiny ladybug landed on my sleeve, and it had seven spots.", "一只小瓢虫落在我袖子上，它身上有七个斑点。"],
+      ["It is sunny today, perfect for flying kites.", "今天阳光灿烂，最适合放风筝了。"]
+    ]
+  },
+  {
+    "w": "we",
+    "p": "/wiː/",
+    "pos": "pron.",
+    "zh": "我们",
+    "e": "👫",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["We planted sunflower seeds along the school fence.", "我们沿着学校围栏种下了向日葵种子。"],
+      ["When it rains, we play board games in the living room.", "下雨的时候，我们在客厅玩桌游。"]
+    ]
+  },
+  {
+    "w": "they",
+    "p": "/ðeɪ/",
+    "pos": "pron.",
+    "zh": "他们；它们",
+    "e": "🧑‍🤝‍🧑",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["The dolphins jumped high as they raced the boat.", "海豚和小船赛跑时跃得高高的。"],
+      ["They cheered loudly when our class won the relay.", "我们班赢了接力赛时，他们大声欢呼起来。"]
+    ]
+  },
+  {
+    "w": "me",
+    "p": "/miː/",
+    "pos": "pron.",
+    "zh": "我（宾格）",
+    "e": "🤗",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["Grandpa taught me how to fold a paper crane.", "爷爷教我怎么折千纸鹤。"],
+      ["Throw the frisbee to me and watch me catch it!", "把飞盘扔给我，看我接住它！"]
+    ]
+  },
+  {
+    "w": "him",
+    "p": "/hɪm/",
+    "pos": "pron.",
+    "zh": "他（宾格）",
+    "e": "🧢",
+    "cat": "helpers",
+    "grade": 2,
+    "ex": [
+      ["Ben forgot his umbrella, so I shared mine with him.", "本忘了带伞，所以我把我的伞分给他一起打。"],
+      ["Our puppy follows him into every room.", "我们的小狗跟着他走进每一个房间。"]
+    ]
+  },
+  {
+    "w": "her",
+    "p": "/hɜːr/",
+    "pos": "pron.",
+    "zh": "她；她的",
+    "e": "🎀",
+    "cat": "helpers",
+    "grade": 2,
+    "ex": [
+      ["I gave her a shiny sticker for helping clean the desk.", "她帮忙擦了桌子，我送了她一张闪亮的贴纸。"],
+      ["Lily tied her sneakers tightly before the race.", "莉莉在比赛前把她的运动鞋鞋带系得紧紧的。"]
+    ]
+  },
+  {
+    "w": "us",
+    "p": "/ʌs/",
+    "pos": "pron.",
+    "zh": "我们（宾格）",
+    "e": "🫶",
+    "cat": "helpers",
+    "grade": 2,
+    "ex": [
+      ["The librarian read us a funny story about a clever fox.", "图书管理员给我们读了一个关于聪明狐狸的有趣故事。"],
+      ["Mom baked warm banana muffins for us after soccer practice.", "足球训练结束后，妈妈为我们烤了热乎乎的香蕉松饼。"]
+    ]
+  },
+  {
+    "w": "them",
+    "p": "/ðem/",
+    "pos": "pron.",
+    "zh": "他们；它们（宾格）",
+    "e": "🎈",
+    "cat": "helpers",
+    "grade": 2,
+    "ex": [
+      ["The ducks waddled over when we tossed bread crumbs to them.", "我们朝鸭子撒面包屑时，它们摇摇摆摆地走了过来。"],
+      ["I invited my cousins and showed them my Lego castle.", "我邀请了表兄妹们，还给他们看了我的乐高城堡。"]
+    ]
+  },
+  {
+    "w": "my",
+    "p": "/maɪ/",
+    "pos": "pron.",
+    "zh": "我的",
+    "e": "🎒",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["My backpack has a smiling panda on the pocket.", "我的书包口袋上有一只微笑的熊猫。"],
+      ["I keep my favorite comic books on the top shelf.", "我把我最喜欢的漫画书放在最上面的书架上。"]
+    ]
+  },
+  {
+    "w": "your",
+    "p": "/jɔːr/",
+    "pos": "pron.",
+    "zh": "你的；你们的",
+    "e": "🧣",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["Don't forget your scarf—the wind feels chilly!", "别忘了戴围巾，外面的风有点凉！"],
+      ["Your watercolor painting of the ocean looks amazing.", "你画的那幅大海的水彩画太棒了。"]
+    ]
+  },
+  {
+    "w": "his",
+    "p": "/hɪz/",
+    "pos": "pron.",
+    "zh": "他的",
+    "e": "⚽",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["Tom kicked his soccer ball right into the net.", "汤姆把他的足球一脚踢进了球网。"],
+      ["Dad put on his apron to flip fluffy pancakes.", "爸爸系上他的围裙，准备翻松软的煎饼。"]
+    ]
+  },
+  {
+    "w": "its",
+    "p": "/ɪts/",
+    "pos": "pron.",
+    "zh": "它的",
+    "e": "🐈",
+    "cat": "helpers",
+    "grade": 2,
+    "ex": [
+      ["The kitten chased its own fluffy tail in circles.", "小猫转着圈追自己毛茸茸的尾巴。"],
+      ["That old oak tree drops its golden leaves in autumn.", "那棵老橡树在秋天会落下它金黄的叶子。"]
+    ]
+  },
+  {
+    "w": "our",
+    "p": "/aʊər/",
+    "pos": "pron.",
+    "zh": "我们的",
+    "e": "🏡",
+    "cat": "helpers",
+    "grade": 2,
+    "ex": [
+      ["Our classroom window faces a tall cherry tree.", "我们教室的窗户正对着一棵高大的樱桃树。"],
+      ["We decorated our tent with glowing fairy lights.", "我们用闪闪发光的小彩灯装饰了我们的帐篷。"]
+    ]
+  },
+  {
+    "w": "their",
+    "p": "/ðeər/",
+    "pos": "pron.",
+    "zh": "他们的；它们的",
+    "e": "🐦",
+    "cat": "helpers",
+    "grade": 2,
+    "ex": [
+      ["The swallows built their cozy nest under the roof.", "燕子在屋檐下筑起了它们舒适的窝。"],
+      ["The twins wore their matching rain boots to splash in puddles.", "双胞胎穿上他们一模一样的雨靴去踩水坑。"]
+    ]
+  },
+  {
+    "w": "mine",
+    "p": "/maɪn/",
+    "pos": "pron.",
+    "zh": "我的（东西）",
+    "e": "✏️",
+    "cat": "helpers",
+    "grade": 4,
+    "ex": [
+      ["The green water bottle with dinosaurs on it is mine.", "那个印着恐龙的绿色水壶是我的。"],
+      ["Your paper airplane flew farther than mine!", "你的纸飞机飞得比我的还要远！"]
+    ]
+  },
+  {
+    "w": "yours",
+    "p": "/jɔːrz/",
+    "pos": "pron.",
+    "zh": "你的（东西）",
+    "e": "🎁",
+    "cat": "helpers",
+    "grade": 4,
+    "ex": [
+      ["I found a silver keychain by the swing—is it yours?", "我在秋千旁捡到一把银色钥匙扣，是你的吗？"],
+      ["My handwriting is neat, and yours is even neater.", "我的字写得很工整，你的写得更工整。"]
+    ]
+  },
+  {
+    "w": "myself",
+    "p": "/maɪˈself/",
+    "pos": "pron.",
+    "zh": "我自己",
+    "e": "🪞",
+    "cat": "helpers",
+    "grade": 5,
+    "ex": [
+      ["I made a cheese sandwich all by myself this morning.", "今天早上我完全靠自己做了一个芝士三明治。"],
+      ["I looked at myself in the mirror and fixed my collar.", "我照着镜子看了看自己，把衣领理整齐。"]
+    ]
+  },
+  {
+    "w": "yourself",
+    "p": "/jɔːrˈself/",
+    "pos": "pron.",
+    "zh": "你自己",
+    "e": "🌟",
+    "cat": "helpers",
+    "grade": 5,
+    "ex": [
+      ["Help yourself to some fresh strawberries on the plate.", "盘子里有新鲜草莓，请自己随便吃吧。"],
+      ["Be proud of yourself for learning to swim!", "你学会了游泳，真该为自己感到骄傲！"]
+    ]
+  },
+  {
+    "w": "this",
+    "p": "/ðɪs/",
+    "pos": "pron.",
+    "zh": "这；这个",
+    "e": "👇",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["This is the seashell I picked up on the beach.", "这就是我在海滩上捡到的贝壳。"],
+      ["Smell this jasmine flower—it smells so sweet!", "闻闻这朵茉莉花，味道真香甜！"]
+    ]
+  },
+  {
+    "w": "that",
+    "p": "/ðæt/",
+    "pos": "pron.",
+    "zh": "那；那个",
+    "e": "🔭",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["Look up! That cloud looks just like a giant whale.", "快抬头看！那朵云简直像一条大鲸鱼。"],
+      ["That was the most exciting magic show I have ever seen.", "那是我看过的最精彩的魔术表演。"]
+    ]
+  },
+  {
+    "w": "these",
+    "p": "/ðiːz/",
+    "pos": "pron.",
+    "zh": "这些",
+    "e": "🖍️",
+    "cat": "helpers",
+    "grade": 2,
+    "ex": [
+      ["These bright crayons belong in the art box.", "这些鲜艳的蜡笔应该放进美术盒里。"],
+      ["Try one of these honey cookies while they are warm.", "趁热尝一块这些蜂蜜饼干吧。"]
+    ]
+  },
+  {
+    "w": "those",
+    "p": "/ðoʊz/",
+    "pos": "pron.",
+    "zh": "那些",
+    "e": "🪁",
+    "cat": "helpers",
+    "grade": 2,
+    "ex": [
+      ["Those lanterns across the river glow like stars.", "河对岸的那些灯笼像星星一样闪闪发亮。"],
+      ["Who do those colorful scooters by the gate belong to?", "大门口那些五颜六色的滑板车是谁的呀？"]
+    ]
+  },
+  {
+    "w": "someone",
+    "p": "/ˈsʌmwʌn/",
+    "pos": "pron.",
+    "zh": "某人；有人",
+    "e": "🕵️",
+    "cat": "helpers",
+    "grade": 4,
+    "ex": [
+      ["Someone left a cheerful thank-you note on the teacher's desk.", "有人在老师的讲桌上留了一张暖心的感谢纸条。"],
+      ["Listen! Someone is practicing the violin upstairs.", "听！楼上有人在练小提琴。"]
+    ]
+  },
+  {
+    "w": "something",
+    "p": "/ˈsʌmθɪŋ/",
+    "pos": "pron.",
+    "zh": "某事；某物",
+    "e": "📦",
+    "cat": "helpers",
+    "grade": 4,
+    "ex": [
+      ["Something delicious is simmering in Grandma's soup pot.", "奶奶的汤锅里正在炖着某种美味的东西。"],
+      ["I want to draw something magical for the poster contest.", "我想为海报比赛画一点神奇的内容。"]
+    ]
+  },
+  {
+    "w": "everyone",
+    "p": "/ˈevriwʌn/",
+    "pos": "pron.",
+    "zh": "每个人；大家",
+    "e": "🎉",
+    "cat": "helpers",
+    "grade": 4,
+    "ex": [
+      ["Everyone clapped when the little robot started dancing.", "小机器人开始跳舞时，大家都鼓起掌来。"],
+      ["Before the bus leaves, make sure everyone has a seat.", "大巴出发前，要确保每个人都有座位。"]
+    ]
+  },
+  {
+    "w": "everything",
+    "p": "/ˈevriθɪŋ/",
+    "pos": "pron.",
+    "zh": "每件事；一切",
+    "e": "🌍",
+    "cat": "helpers",
+    "grade": 4,
+    "ex": [
+      ["After the snowstorm, everything outside turned snowy white.", "暴风雪过后，外面的世界一切都变成了雪白色。"],
+      ["I packed everything I need for our weekend camping trip.", "我把周末露营需要的所有东西都打包好了。"]
+    ]
+  },
+  {
+    "w": "nobody",
+    "p": "/ˈnoʊbədi/",
+    "pos": "pron.",
+    "zh": "没有人",
+    "e": "🫥",
+    "cat": "helpers",
+    "grade": 5,
+    "ex": [
+      ["Nobody guessed the riddle until Emma gave a tiny hint.", "直到艾玛给了一点小提示，才有人猜出这个谜语，之前谁也没猜到。"],
+      ["The playground was quiet because nobody stayed after sunset.", "操场安安静静的，因为日落之后没有人在那里停留。"]
+    ]
+  },
+  {
+    "w": "nothing",
+    "p": "/ˈnʌθɪŋ/",
+    "pos": "pron.",
+    "zh": "没有什么",
+    "e": "🫧",
+    "cat": "helpers",
+    "grade": 4,
+    "ex": [
+      ["The magician tapped his top hat, and nothing was inside!", "魔术师敲了敲他的礼帽，里面什么都没有！"],
+      ["There is nothing better than cool watermelon on a hot day.", "大热天里没有什么比冰凉的西瓜更棒的了。"]
+    ]
+  },
+  {
+    "w": "all",
+    "p": "/ɔːl/",
+    "pos": "pron.",
+    "zh": "全部；所有",
+    "e": "🌈",
+    "cat": "helpers",
+    "grade": 2,
+    "ex": [
+      ["All of the puppies fell asleep in a warm pile.", "所有的小狗都挤成暖乎乎的一团睡着了。"],
+      ["We finished all our homework before five o'clock.", "我们在五点钟前完成了全部作业。"]
+    ]
+  },
+  {
+    "w": "both",
+    "p": "/boʊθ/",
+    "pos": "pron.",
+    "zh": "两者都",
+    "e": "👯",
+    "cat": "helpers",
+    "grade": 4,
+    "ex": [
+      ["Both of my brothers love building wooden model ships.", "我的两个哥哥都喜欢拼木头船模型。"],
+      ["You can pick both the red apple and the sweet pear.", "你可以把红苹果和甜梨两个都选上。"]
+    ]
+  },
+  {
+    "w": "each",
+    "p": "/iːtʃ/",
+    "pos": "pron.",
+    "zh": "每个；各自",
+    "e": "🧁",
+    "cat": "helpers",
+    "grade": 4,
+    "ex": [
+      ["Each student received a shiny gold star bookmark.", "每个学生都收到了一张闪亮的金星书签。"],
+      ["The twins gave each other a high five after the duet.", "二重唱结束后，双胞胎互相击了个掌。"]
+    ]
+  },
+  {
+    "w": "some",
+    "p": "/sʌm/",
+    "pos": "pron.",
+    "zh": "一些；若干",
+    "e": "🍇",
+    "cat": "helpers",
+    "grade": 2,
+    "ex": [
+      ["Would you like some chilled grape juice?", "你想喝点冰镇葡萄汁吗？"],
+      ["Some kids painted butterflies while others molded clay.", "有些孩子画了蝴蝶，另一些孩子在捏黏土。"]
+    ]
+  },
+  {
+    "w": "any",
+    "p": "/ˈeni/",
+    "pos": "pron.",
+    "zh": "任何；一些",
+    "e": "🔍",
+    "cat": "helpers",
+    "grade": 3,
+    "ex": [
+      ["Do you have any extra glue sticks in your pencil case?", "你的铅笔盒里还有多余的胶棒吗？"],
+      ["Pick any storybook from the shelf for bedtime reading.", "从书架上随便挑一本故事书当睡前读物吧。"]
+    ]
+  },
+  {
+    "w": "another",
+    "p": "/əˈnʌðər/",
+    "pos": "pron.",
+    "zh": "另一个；又一个",
+    "e": "➕",
+    "cat": "helpers",
+    "grade": 4,
+    "ex": [
+      ["That dumpling was so tasty—may I have another?", "那个饺子太好吃了，我能再来一个吗？"],
+      ["Let's take another path through the pine woods today.", "我们今天换另一条小路穿过松树林吧。"]
+    ]
+  },
+  {
+    "w": "who",
+    "p": "/huː/",
+    "pos": "pron.",
+    "zh": "谁",
+    "e": "❓",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["Who is the friendly postman waving at the corner?", "街角那个挥手打招呼的友善邮递员是谁？"],
+      ["Guess who baked this giant chocolate birthday cake!", "猜猜是谁烤了这个超大的巧克力生日蛋糕！"]
+    ]
+  },
+  {
+    "w": "whose",
+    "p": "/huːz/",
+    "pos": "pron.",
+    "zh": "谁的",
+    "e": "🧤",
+    "cat": "helpers",
+    "grade": 3,
+    "ex": [
+      ["Whose striped mittens are sitting on the bench?", "长椅上放着的那双条纹连指手套是谁的？"],
+      ["Whose turn is it to feed the classroom goldfish?", "轮到谁喂教室里的金鱼啦？"]
+    ]
+  },
+  {
+    "w": "what",
+    "p": "/wɒt/",
+    "pos": "pron.",
+    "zh": "什么",
+    "e": "💭",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["What flavor of ice cream should we scoop first?", "我们应该先挖什么口味的冰淇淋？"],
+      ["Look at the sky—what a bright double rainbow!", "快看天空，多么耀眼的双彩虹啊！"]
+    ]
+  },
+  {
+    "w": "which",
+    "p": "/wɪtʃ/",
+    "pos": "pron.",
+    "zh": "哪一个；哪些",
+    "e": "🧭",
+    "cat": "helpers",
+    "grade": 3,
+    "ex": [
+      ["Which umbrella do you prefer, the starry one or the yellow one?", "你更喜欢哪把伞，带星星的那把还是黄色的那把？"],
+      ["Which planet in our solar system has wide icy rings?", "太阳系中哪颗行星有宽大的冰环？"]
+    ]
+  },
+  {
+    "w": "where",
+    "p": "/weər/",
+    "pos": "adv.",
+    "zh": "在哪里",
+    "e": "📍",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["Where did the cheeky squirrel hide all those acorns?", "那只调皮的松鼠把橡果都藏在哪里了？"],
+      ["Tell me where we should meet after the museum tour.", "告诉我参观完博物馆后我们在哪里碰面。"]
+    ]
+  },
+  {
+    "w": "when",
+    "p": "/wen/",
+    "pos": "adv.",
+    "zh": "什么时候",
+    "e": "⏰",
+    "cat": "helpers",
+    "grade": 2,
+    "ex": [
+      ["When does the puppet show begin at the community hall?", "社区礼堂的木偶戏什么时候开始？"],
+      ["I love it when fireflies dance above the summer grass.", "我最喜欢萤火虫在夏夜草地上起舞的时候。"]
+    ]
+  },
+  {
+    "w": "why",
+    "p": "/waɪ/",
+    "pos": "adv.",
+    "zh": "为什么",
+    "e": "🤔",
+    "cat": "helpers",
+    "grade": 2,
+    "ex": [
+      ["Why do flamingos stand on one long pink leg?", "火烈鸟为什么会用一条粉红长腿站着？"],
+      ["That is why we always check the weather before hiking.", "那就是我们远足前总是要查天气预报的原因。"]
+    ]
+  },
+  {
+    "w": "how",
+    "p": "/haʊ/",
+    "pos": "adv.",
+    "zh": "怎样；多么",
+    "e": "💡",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["How do caterpillars turn into colorful butterflies?", "毛毛虫是怎么变成五彩斑斓的蝴蝶的？"],
+      ["How fast can a cheetah sprint across the grassland?", "猎豹在草原上冲刺能跑多快？"]
+    ]
+  },
+  {
+    "w": "in",
+    "p": "/ɪn/",
+    "pos": "prep.",
+    "zh": "在……里面",
+    "e": "📥",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["Three tiny frogs are splashing in the garden pond.", "三只小青蛙正在花园池塘里扑腾戏水。"],
+      ["Put your library card safely in your jacket pocket.", "把你的借书证稳妥地放进夹克口袋里。"]
+    ]
+  },
+  {
+    "w": "on",
+    "p": "/ɒn/",
+    "pos": "prep.",
+    "zh": "在……上面",
+    "e": "🛋️",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["A sleepy orange cat is napping on the sunny windowsill.", "一只犯困的橘猫正在洒满阳光的窗台上打盹。"],
+      ["We hang handmade paper stars on our bedroom wall.", "我们在卧室墙上挂了手工折的纸星星。"]
+    ]
+  },
+  {
+    "w": "at",
+    "p": "/æt/",
+    "pos": "prep.",
+    "zh": "在（某处/时刻）",
+    "e": "🎯",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["The morning school bell rings at eight o'clock sharp.", "早上的上课铃在八点整准时响起。"],
+      ["Meet me at the ice cream cart beside the fountain!", "我们在喷泉旁边的冰淇淋车那儿见吧！"]
+    ]
+  },
+  {
+    "w": "to",
+    "p": "/tuː/",
+    "pos": "prep.",
+    "zh": "向；到；给",
+    "e": "➡️",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["We walked to the bakery for freshly baked croissants.", "我们步行去面包店买刚出炉的可颂面包。"],
+      ["Mia wrote a cheerful postcard to her pen pal in London.", "米娅给她在伦敦的笔友写了一张欢快的明信片。"]
+    ]
+  },
+  {
+    "w": "from",
+    "p": "/frɒm/",
+    "pos": "prep.",
+    "zh": "从；来自",
+    "e": "🛫",
+    "cat": "helpers",
+    "grade": 2,
+    "ex": [
+      ["This bamboo flute is a gift from my uncle in Sichuan.", "这支竹笛是我在四川的叔叔送的礼物。"],
+      ["Cool breezes blow from the mountains every evening.", "每天傍晚都有凉爽的微风从山间吹来。"]
+    ]
+  },
+  {
+    "w": "for",
+    "p": "/fɔːr/",
+    "pos": "prep.",
+    "zh": "为了；给",
+    "e": "🎀",
+    "cat": "helpers",
+    "grade": 2,
+    "ex": [
+      ["I painted a smiling sunflower card for Mother's Day.", "我为母亲节画了一张微笑的向日葵贺卡。"],
+      ["We waited for twenty minutes to see the giant panda wake up.", "我们等了二十分钟，想看大熊猫醒过来。"]
+    ]
+  },
+  {
+    "w": "of",
+    "p": "/ɒv/",
+    "pos": "prep.",
+    "zh": "……的",
+    "e": "🔗",
+    "cat": "helpers",
+    "grade": 2,
+    "ex": [
+      ["A cup of warm cocoa tastes cozy on a snowy night.", "下雪的夜晚喝一杯热可可真让人暖和。"],
+      ["The cover of my adventure book shows a pirate ship.", "我那本冒险故事书的封面上画着一艘海盗船。"]
+    ]
+  },
+  {
+    "w": "with",
+    "p": "/wɪð/",
+    "pos": "prep.",
+    "zh": "和；用；带有",
+    "e": "🤝",
+    "cat": "helpers",
+    "grade": 2,
+    "ex": [
+      ["I like pancakes topped with sliced bananas and honey.", "我喜欢在煎饼上加香蕉片和蜂蜜。"],
+      ["Leo walked to the zoo with his younger sister.", "利奥和他的妹妹一起走去了动物园。"]
+    ]
+  },
+  {
+    "w": "without",
+    "p": "/wɪˈðaʊt/",
+    "pos": "prep.",
+    "zh": "没有；不带",
+    "e": "🚫",
+    "cat": "helpers",
+    "grade": 5,
+    "ex": [
+      ["She can ride her bike smoothly without training wheels now.", "她现在不用辅助轮也能稳稳地骑自行车了。"],
+      ["Never step outside in heavy rain without a raincoat.", "下大雨时千万别不穿雨衣就出门。"]
+    ]
+  },
+  {
+    "w": "by",
+    "p": "/baɪ/",
+    "pos": "prep.",
+    "zh": "在……旁；乘坐",
+    "e": "🚲",
+    "cat": "helpers",
+    "grade": 3,
+    "ex": [
+      ["We traveled to the seaside town by high-speed train.", "我们坐高铁去了那座海滨小镇。"],
+      ["Grandma sat by the fireplace knitting a red sweater.", "奶奶坐在壁炉旁织着一件红毛衣。"]
+    ]
+  },
+  {
+    "w": "about",
+    "p": "/əˈbaʊt/",
+    "pos": "prep.",
+    "zh": "关于；大约",
+    "e": "📖",
+    "cat": "helpers",
+    "grade": 3,
+    "ex": [
+      ["Our science teacher showed a film about deep-sea creatures.", "科学老师给我们放了一部关于深海生物的影片。"],
+      ["The kite festival starts in about ten minutes.", "风筝节大约十分钟后开始。"]
+    ]
+  },
+  {
+    "w": "into",
+    "p": "/ˈɪntuː/",
+    "pos": "prep.",
+    "zh": "进入；到……里",
+    "e": "🕳️",
+    "cat": "helpers",
+    "grade": 3,
+    "ex": [
+      ["The brave swimmer dived cleanly into the sparkling pool.", "勇敢的游泳小将干脆利落地跳进了波光粼粼的泳池。"],
+      ["Pour the milk slowly into the mixing bowl.", "把牛奶慢慢倒进搅拌碗里。"]
+    ]
+  },
+  {
+    "w": "over",
+    "p": "/ˈoʊvər/",
+    "pos": "prep.",
+    "zh": "在……上方；越过",
+    "e": "🌉",
+    "cat": "helpers",
+    "grade": 3,
+    "ex": [
+      ["A flock of white cranes glided over the misty lake.", "一群白鹤滑翔过雾蒙蒙的湖面。"],
+      ["Our nimble dog leaped right over the wooden fence.", "我们灵活的小狗直接越过了木栅栏。"]
+    ]
+  },
+  {
+    "w": "under",
+    "p": "/ˈʌndər/",
+    "pos": "prep.",
+    "zh": "在……下面",
+    "e": "☂️",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["Two hedgehogs curled up under the shady maple tree.", "两只刺猬在阴凉的枫树下蜷缩成一团。"],
+      ["I found my missing blue sock under the bed!", "我在床底下找到了我弄丢的那只蓝袜子！"]
+    ]
+  },
+  {
+    "w": "above",
+    "p": "/əˈbʌv/",
+    "pos": "prep.",
+    "zh": "在……之上",
+    "e": "☁️",
+    "cat": "helpers",
+    "grade": 4,
+    "ex": [
+      ["A colorful hot-air balloon floated high above the valley.", "一只彩色的热气球高高漂浮在山谷上方。"],
+      ["Hang the world map neatly above your study desk.", "把世界地图端端正正地挂在书桌上方。"]
+    ]
+  },
+  {
+    "w": "beside",
+    "p": "/bɪˈsaɪd/",
+    "pos": "prep.",
+    "zh": "在……旁边",
+    "e": "🪑",
+    "cat": "helpers",
+    "grade": 4,
+    "ex": [
+      ["Come sit beside me on the picnic blanket!", "快来野餐垫上坐我旁边吧！"],
+      ["A small bluebell grew right beside the garden stone.", "一朵小风铃草就长在花园石头的旁边。"]
+    ]
+  },
+  {
+    "w": "between",
+    "p": "/bɪˈtwiːn/",
+    "pos": "prep.",
+    "zh": "在……之间",
+    "e": "🥪",
+    "cat": "helpers",
+    "grade": 3,
+    "ex": [
+      ["The little bookstore sits between the cafe and the flower shop.", "那家小书店就在咖啡馆和花店之间。"],
+      ["Put crispy lettuce between the two slices of toasted bread.", "把脆生菜夹在两片烤面包之间。"]
+    ]
+  },
+  {
+    "w": "behind",
+    "p": "/bɪˈhaɪnd/",
+    "pos": "prep.",
+    "zh": "在……后面",
+    "e": "🫣",
+    "cat": "helpers",
+    "grade": 2,
+    "ex": [
+      ["During hide-and-seek, Sam giggled behind the velvet curtain.", "玩捉迷藏时，山姆躲在丝绒窗帘后面咯咯笑。"],
+      ["The golden sun slowly sank behind the purple hills.", "金色的太阳慢慢沉到了紫色山丘后面。"]
+    ]
+  },
+  {
+    "w": "before",
+    "p": "/bɪˈfɔːr/",
+    "pos": "prep.",
+    "zh": "在……之前",
+    "e": "⏮️",
+    "cat": "helpers",
+    "grade": 3,
+    "ex": [
+      ["Always wash your hands with soap before dinner.", "吃晚饭前一定要用肥皂洗手。"],
+      ["We arrived at the train station ten minutes before departure.", "我们在发车前十分钟到达了火车站。"]
+    ]
+  },
+  {
+    "w": "after",
+    "p": "/ˈɑːftər/",
+    "pos": "prep.",
+    "zh": "在……之后",
+    "e": "⏭️",
+    "cat": "helpers",
+    "grade": 3,
+    "ex": [
+      ["After school, our choir practices cheerful folk songs.", "放学后，我们的合唱团会练习欢快的民歌。"],
+      ["Tiny snails appear on the wet sidewalk after a spring rain.", "春雨过后，湿漉漉的人行道上会出现小蜗牛。"]
+    ]
+  },
+  {
+    "w": "around",
+    "p": "/əˈraʊnd/",
+    "pos": "prep.",
+    "zh": "围绕；在……周围",
+    "e": "🔄",
+    "cat": "helpers",
+    "grade": 4,
+    "ex": [
+      ["The planets orbit smoothly around the glowing sun.", "行星平稳地围绕着发光的太阳运转。"],
+      ["Our whole family gathered around the table for mooncakes.", "我们全家人围坐在桌旁吃月饼。"]
+    ]
+  },
+  {
+    "w": "through",
+    "p": "/θruː/",
+    "pos": "prep.",
+    "zh": "穿过；通过",
+    "e": "🚇",
+    "cat": "helpers",
+    "grade": 5,
+    "ex": [
+      ["The toy train zoomed through the dark cardboard tunnel.", "玩具小火车嗖地穿过了黑漆漆的纸板隧道。"],
+      ["Warm sunlight streamed through the tall glass windows.", "温暖的阳光透过高大的玻璃窗洒了进来。"]
+    ]
+  },
+  {
+    "w": "across",
+    "p": "/əˈkrɒs/",
+    "pos": "prep.",
+    "zh": "横过；穿过",
+    "e": "🚶",
+    "cat": "helpers",
+    "grade": 4,
+    "ex": [
+      ["Look both ways before walking across the zebra crossing.", "走过斑马线之前一定要左右看。"],
+      ["A bright rainbow stretched across the clear blue sky.", "一道绚丽的彩虹横跨在晴朗的蓝天上。"]
+    ]
+  },
+  {
+    "w": "until",
+    "p": "/ənˈtɪl/",
+    "pos": "prep.",
+    "zh": "直到……为止",
+    "e": "⏳",
+    "cat": "helpers",
+    "grade": 5,
+    "ex": [
+      ["We stayed on the hillside until the first evening star twinkled.", "我们一直待在山坡上，直到傍晚第一颗星星闪烁。"],
+      ["Please keep the secret gift wrapped until Sunday morning.", "请把这份神秘礼物包好，直到周日早上再拆。"]
+    ]
+  },
+  {
+    "w": "inside",
+    "p": "/ˌɪnˈsaɪd/",
+    "pos": "prep.",
+    "zh": "在……里面",
+    "e": "🏠",
+    "cat": "helpers",
+    "grade": 4,
+    "ex": [
+      ["I tucked a pressed autumn leaf inside my diary.", "我在日记本里夹了一片压干的秋叶。"],
+      ["A tiny pearl was hiding inside the shiny oyster shell.", "亮晶晶的牡蛎壳里面藏着一颗小珍珠。"]
+    ]
+  },
+  {
+    "w": "outside",
+    "p": "/ˌaʊtˈsaɪd/",
+    "pos": "prep.",
+    "zh": "在……外面",
+    "e": "🌳",
+    "cat": "helpers",
+    "grade": 4,
+    "ex": [
+      ["Two friendly puppies are waiting outside the bakery door.", "两只友善的小狗正等在面包店门外。"],
+      ["We hung a bird feeder outside the kitchen window.", "我们在厨房窗外挂了一个喂鸟器。"]
+    ]
+  },
+  {
+    "w": "up",
+    "p": "/ʌp/",
+    "pos": "adv.",
+    "zh": "向上；起来",
+    "e": "⬆️",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["Release the helium balloon and watch it float up!", "松开氦气球，看它飘上去吧！"],
+      ["Stand up and stretch your arms toward the ceiling.", "站起来，把双臂朝天花板伸展一下。"]
+    ]
+  },
+  {
+    "w": "down",
+    "p": "/daʊn/",
+    "pos": "adv.",
+    "zh": "向下；坐下",
+    "e": "⬇️",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["The kids slid giggling down the curvy yellow slide.", "孩子们咯咯笑着从弯弯的黄色滑梯滑了下来。"],
+      ["Please sit down quietly so the magic trick can start.", "请安静坐下，这样魔术表演就能开始了。"]
+    ]
+  },
+  {
+    "w": "always",
+    "p": "/ˈɔːlweɪz/",
+    "pos": "adv.",
+    "zh": "总是；一直",
+    "e": "♾️",
+    "cat": "helpers",
+    "grade": 3,
+    "ex": [
+      ["My grandfather always tells the funniest jokes at dinner.", "我爷爷吃晚饭时总是讲最有趣的笑话。"],
+      ["Our faithful dog always greets us with a wagging tail.", "我们忠实的小狗总是摇着尾巴迎接我们。"]
+    ]
+  },
+  {
+    "w": "usually",
+    "p": "/ˈjuːʒuəli/",
+    "pos": "adv.",
+    "zh": "通常",
+    "e": "📅",
+    "cat": "helpers",
+    "grade": 4,
+    "ex": [
+      ["I usually eat steamed buns and soy milk for breakfast.", "我早餐通常吃热包子配豆浆。"],
+      ["On Saturdays, we usually ride scooters along the river path.", "周六我们通常会沿着河边小路骑滑板车。"]
+    ]
+  },
+  {
+    "w": "often",
+    "p": "/ˈɒfn/",
+    "pos": "adv.",
+    "zh": "经常；常常",
+    "e": "🔁",
+    "cat": "helpers",
+    "grade": 3,
+    "ex": [
+      ["How often do you borrow adventure books from the library?", "你多久去图书馆借一次冒险故事书？"],
+      ["We often spot white egrets wading in the shallow stream.", "我们经常看到白鹭在浅溪里涉水。"]
+    ]
+  },
+  {
+    "w": "sometimes",
+    "p": "/ˈsʌmtaɪmz/",
+    "pos": "adv.",
+    "zh": "有时",
+    "e": "🌦️",
+    "cat": "helpers",
+    "grade": 3,
+    "ex": [
+      ["Sometimes I pretend our sofa is a pirate ship at sea.", "有时候我会假装客厅沙发是海上的海盗船。"],
+      ["Mom sometimes lets us sprinkle extra chocolate chips on waffles.", "妈妈有时会让我们在华夫饼上多撒些巧克力豆。"]
+    ]
+  },
+  {
+    "w": "never",
+    "p": "/ˈnevər/",
+    "pos": "adv.",
+    "zh": "从不；绝不",
+    "e": "🙅",
+    "cat": "helpers",
+    "grade": 4,
+    "ex": [
+      ["A true friend never laughs at your mistakes.", "真正的朋友从不嘲笑你的错误。"],
+      ["I have never seen a real penguin outside the aquarium.", "除了在水族馆里，我从来没见过真正的企鹅。"]
+    ]
+  },
+  {
+    "w": "already",
+    "p": "/ɔːlˈredi/",
+    "pos": "adv.",
+    "zh": "已经",
+    "e": "✅",
+    "cat": "helpers",
+    "grade": 5,
+    "ex": [
+      ["Spring is here, and the peach trees have already blossomed!", "春天来了，桃树都已经开花了！"],
+      ["I already packed my swimsuit and goggles for swimming class.", "我已经把游泳课要用的泳衣和泳镜都装好了。"]
+    ]
+  },
+  {
+    "w": "only",
+    "p": "/ˈoʊnli/",
+    "pos": "adv.",
+    "zh": "仅仅；只",
+    "e": "1️⃣",
+    "cat": "helpers",
+    "grade": 4,
+    "ex": [
+      ["There are only three days left before summer vacation!", "距离暑假开始只剩下三天啦！"],
+      ["This giant puzzle took our team only one afternoon to finish.", "我们小队只用了一个下午就拼完了这幅超大拼图。"]
+    ]
+  },
+  {
+    "w": "just",
+    "p": "/dʒʌst/",
+    "pos": "adv.",
+    "zh": "刚刚；正好",
+    "e": "✨",
+    "cat": "helpers",
+    "grade": 4,
+    "ex": [
+      ["We just heard the cheerful chime of the ice cream truck!", "我们刚刚听到冰淇淋车欢快的叮当声！"],
+      ["This cozy green sweater fits you just right.", "这件暖和的绿毛衣你穿着正好合身。"]
+    ]
+  },
+  {
+    "w": "also",
+    "p": "/ˈɔːlsoʊ/",
+    "pos": "adv.",
+    "zh": "也；而且",
+    "e": "🧩",
+    "cat": "helpers",
+    "grade": 3,
+    "ex": [
+      ["Nora speaks Chinese and she also speaks fluent English.", "诺拉会说中文，她也会说流利的英语。"],
+      ["Our school garden grows carrots and also bright red tomatoes.", "学校菜园里种着胡萝卜，还种着鲜红的西红柿。"]
+    ]
+  },
+  {
+    "w": "too",
+    "p": "/tuː/",
+    "pos": "adv.",
+    "zh": "也；太",
+    "e": "✌️",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["Wait for me—I want to jump rope too!", "等等我，我也想一起跳绳！"],
+      ["This steaming bowl of noodles is too hot to slurp yet.", "这碗热气腾腾的面条还太烫，没法马上嗦。"]
+    ]
+  },
+  {
+    "w": "very",
+    "p": "/ˈveri/",
+    "pos": "adv.",
+    "zh": "非常；很",
+    "e": "💯",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["The baby panda looks very soft and fluffy.", "熊猫宝宝看起来非常柔软又毛茸茸的。"],
+      ["Thank you very much for lending me your colored markers.", "非常感谢你借给我彩色马克笔。"]
+    ]
+  },
+  {
+    "w": "really",
+    "p": "/ˈriːəli/",
+    "pos": "adv.",
+    "zh": "真正地；确实",
+    "e": "🤩",
+    "cat": "helpers",
+    "grade": 3,
+    "ex": [
+      ["Our class really enjoyed visiting the dinosaur fossil hall.", "我们班真的很喜欢参观恐龙化石馆。"],
+      ["Did a shooting star really streak across the sky just now?", "刚才真的有一颗流星划过夜空吗？"]
+    ]
+  },
+  {
+    "w": "together",
+    "p": "/təˈɡeðər/",
+    "pos": "adv.",
+    "zh": "一起；共同",
+    "e": "🫂",
+    "cat": "helpers",
+    "grade": 3,
+    "ex": [
+      ["Let's fold paper boats and race them together in the stream.", "我们一起折纸船，在小溪里比赛吧。"],
+      ["My neighbors and I built a tall snowman together.", "我和邻居小伙伴们一起堆了一个高高的雪人。"]
+    ]
+  },
+  {
+    "w": "here",
+    "p": "/hɪər/",
+    "pos": "adv.",
+    "zh": "在这里",
+    "e": "📌",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["Come over here and peek at this tiny caterpillar!", "快到这边来，瞧瞧这只小毛毛虫！"],
+      ["Here is the warm towel you asked for after swimming.", "这是你游完泳要的暖毛巾。"]
+    ]
+  },
+  {
+    "w": "there",
+    "p": "/ðeər/",
+    "pos": "adv.",
+    "zh": "在那里",
+    "e": "🏔️",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["Point over there—a red-crowned crane is landing!", "看那边，一只丹顶鹤正在降落！"],
+      ["There are twelve colorful fish swimming in the glass tank.", "玻璃鱼缸里游着十二条五颜六色的鱼。"]
+    ]
+  },
+  {
+    "w": "and",
+    "p": "/ænd/",
+    "pos": "conj.",
+    "zh": "和；并且",
+    "e": "➕",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["I packed crisp apples and crunchy walnuts for our hike.", "我为远足带了脆苹果和香脆的核桃。"],
+      ["The wind blew softly and the wind chimes began to sing.", "微风轻轻吹过，风铃便唱起了歌。"]
+    ]
+  },
+  {
+    "w": "but",
+    "p": "/bʌt/",
+    "pos": "conj.",
+    "zh": "但是；可是",
+    "e": "🔀",
+    "cat": "helpers",
+    "grade": 2,
+    "ex": [
+      ["The tortoise walked slowly, but it still crossed the finish line.", "乌龟走得很慢，但它依然冲过了终点线。"],
+      ["I wanted to skate outdoors, but the ice had melted.", "我想去户外滑冰，可是冰已经融化了。"]
+    ]
+  },
+  {
+    "w": "or",
+    "p": "/ɔːr/",
+    "pos": "conj.",
+    "zh": "或者；还是",
+    "e": "⚖️",
+    "cat": "helpers",
+    "grade": 2,
+    "ex": [
+      ["Would you rather paint a dragon or sculpt a clay rocket?", "你更想画一条龙，还是捏一个黏土火箭？"],
+      ["Put on your sunhat, or your nose might get sunburned.", "戴上遮阳帽，不然你的鼻子可能会晒伤。"]
+    ]
+  },
+  {
+    "w": "so",
+    "p": "/soʊ/",
+    "pos": "conj.",
+    "zh": "所以；因此",
+    "e": "👉",
+    "cat": "helpers",
+    "grade": 2,
+    "ex": [
+      ["Dark clouds filled the sky, so we hurried back indoors.", "乌云布满了天空，所以我们赶紧跑回了屋里。"],
+      ["Max practiced his speech twice, so he spoke with confidence.", "麦克斯把演讲练了两遍，所以他说得非常自信。"]
+    ]
+  },
+  {
+    "w": "because",
+    "p": "/bɪˈkɒz/",
+    "pos": "conj.",
+    "zh": "因为",
+    "e": "💬",
+    "cat": "helpers",
+    "grade": 3,
+    "ex": [
+      ["We cheered wildly because our team scored the winning goal!", "我们疯狂欢呼，因为我们队踢进了制胜一球！"],
+      ["Owls hunt at night because they can see clearly in the dark.", "猫头鹰在夜晚捕猎，因为它们在黑暗中也能看得清。"]
+    ]
+  },
+  {
+    "w": "if",
+    "p": "/ɪf/",
+    "pos": "conj.",
+    "zh": "如果；假如",
+    "e": "🪄",
+    "cat": "helpers",
+    "grade": 4,
+    "ex": [
+      ["If you mix blue and yellow paint, you get bright green.", "如果你把蓝色和黄色颜料混在一起，就会得到亮绿色。"],
+      ["We will have a garden picnic if the morning stays sunny.", "如果早上一直放晴，我们就在花园里野餐。"]
+    ]
+  },
+  {
+    "w": "while",
+    "p": "/waɪl/",
+    "pos": "conj.",
+    "zh": "当……的时候",
+    "e": "🎶",
+    "cat": "helpers",
+    "grade": 5,
+    "ex": [
+      ["Dad whistled a cheerful tune while he washed the dishes.", "爸爸洗碗的时候吹着一首欢快的曲子。"],
+      ["While I sketched the giraffe, my friend photographed the zebras.", "我给长颈鹿画速写时，朋友在拍斑马。"]
+    ]
+  },
+  {
+    "w": "than",
+    "p": "/ðæn/",
+    "pos": "conj.",
+    "zh": "比",
+    "e": "📏",
+    "cat": "helpers",
+    "grade": 4,
+    "ex": [
+      ["A blue whale is much heavier than twenty elephants!", "一头蓝鲸比二十头大象加起来还要重得多！"],
+      ["Today's breeze feels cooler than yesterday's.", "今天的微风感觉比昨天更凉爽。"]
+    ]
+  },
+  {
+    "w": "yes",
+    "p": "/jes/",
+    "pos": "int.",
+    "zh": "是的；好",
+    "e": "👍",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["\"May I pet your golden retriever?\" \"Yes, he loves belly rubs!\"", "“我能摸摸你的金毛吗？”“当然可以，他最喜欢被揉肚皮了！”"],
+      ["Yes! I finally solved the Rubik's Cube all on my own.", "耶！我终于靠自己把魔方还原了。"]
+    ]
+  },
+  {
+    "w": "no",
+    "p": "/noʊ/",
+    "pos": "int.",
+    "zh": "不；没有",
+    "e": "👎",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["\"Are you afraid of tiny spiders?\" \"No, I think they are cool!\"", "“你怕小蜘蛛吗？”“不怕，我觉得它们挺酷的！”"],
+      ["Oh no, my paper kite got tangled in the willow branch!", "哎呀不好，我的纸风筝挂到柳树枝上了！"]
+    ]
+  },
+  {
+    "w": "please",
+    "p": "/pliːz/",
+    "pos": "int.",
+    "zh": "请",
+    "e": "🙏",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["Could you please pass the green colored pencil?", "请问你能把绿色彩色铅笔递给我吗？"],
+      ["Please speak softly when we walk inside the library.", "走进图书馆时请轻声说话。"]
+    ]
+  },
+  {
+    "w": "hello",
+    "p": "/həˈloʊ/",
+    "pos": "int.",
+    "zh": "你好",
+    "e": "👋",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["Hello, new classmate! Welcome to our lively third-grade room.", "你好，新同学！欢迎来到我们热闹的三年级教室。"],
+      ["The talking parrot squawked \"Hello!\" whenever someone knocked.", "每当有人敲门，那只会说话的鹦鹉就会嘎嘎叫着“你好！”。"]
+    ]
+  },
+  {
+    "w": "goodbye",
+    "p": "/ˌɡʊdˈbaɪ/",
+    "pos": "int.",
+    "zh": "再见",
+    "e": "🌇",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["We waved goodbye to the yellow school bus at the gate.", "我们在校门口朝黄色校车挥手道别。"],
+      ["Say goodbye to Grandma and give her a big hug!", "跟奶奶说再见，再给她一个大大的拥抱！"]
+    ]
+  },
+  {
+    "w": "thanks",
+    "p": "/θæŋks/",
+    "pos": "int.",
+    "zh": "谢谢",
+    "e": "💐",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["Thanks for helping me carry this heavy stack of storybooks!", "谢谢你帮我搬这一摞沉甸甸的故事书！"],
+      ["Thanks a lot, Coach—your tip made my serve much stronger.", "多谢教练，你的指点让我的发球有力多了。"]
+    ]
+  },
+  {
+    "w": "can",
+    "p": "/kæn/",
+    "pos": "aux.",
+    "zh": "能；会；可以",
+    "e": "💪",
+    "cat": "helpers",
+    "grade": 1,
+    "ex": [
+      ["My little sister can whistle two whole nursery rhymes!", "我的小妹妹能用口哨吹出整整两首儿歌！"],
+      ["Can dolphins sleep with one eye open?", "海豚可以睁着一只眼睛睡觉吗？"]
+    ]
+  },
+  {
+    "w": "could",
+    "p": "/kʊd/",
+    "pos": "aux.",
+    "zh": "能；可以（礼貌）",
+    "e": "🎩",
+    "cat": "helpers",
+    "grade": 4,
+    "ex": [
+      ["Could you show me how to tie a neat sailor knot?", "你能教我怎么打一个整齐的水手结吗？"],
+      ["When I was five, I could already count to one hundred.", "我五岁的时候就已经能数到一百了。"]
+    ]
+  },
+  {
+    "w": "may",
+    "p": "/meɪ/",
+    "pos": "aux.",
+    "zh": "可以；也许",
+    "e": "🌸",
+    "cat": "helpers",
+    "grade": 3,
+    "ex": [
+      ["May I open the window to let in the fresh spring air?", "我可以打开窗户让清新的春风吹进来吗？"],
+      ["Take a light jacket because it may turn breezy tonight.", "带件薄外套吧，今晚也许会起风。"]
+    ]
+  },
+  {
+    "w": "must",
+    "p": "/mʌst/",
+    "pos": "aux.",
+    "zh": "必须；一定",
+    "e": "🚦",
+    "cat": "helpers",
+    "grade": 4,
+    "ex": [
+      ["You must wear a helmet whenever you ride your bicycle.", "骑自行车时一定要戴上头盔。"],
+      ["Look at those muddy paw prints—our dog must be hiding nearby!", "看那些泥爪印，我们的小狗一定就藏在附近！"]
+    ]
+  },
+  {
+    "w": "should",
+    "p": "/ʃʊd/",
+    "pos": "aux.",
+    "zh": "应该",
+    "e": "🧭",
+    "cat": "helpers",
+    "grade": 4,
+    "ex": [
+      ["We should drink plenty of water after running on the track.", "在跑道上跑完步后我们应该多喝水。"],
+      ["You should read this comic about a clever detective cat!", "你真应该读读这本讲聪明侦探猫的漫画！"]
+    ]
+  },
+  {
+    "w": "will",
+    "p": "/wɪl/",
+    "pos": "aux.",
+    "zh": "将；将会",
+    "e": "🚀",
+    "cat": "helpers",
+    "grade": 3,
+    "ex": [
+      ["Our class will visit the space planetarium next Friday.", "我们班下周五要去参观太空天文馆。"],
+      ["Don't worry, I will help you practice your English lines.", "别担心，我会帮你练习英语台词的。"]
+    ]
+  },
+  {
+    "w": "would",
+    "p": "/wʊd/",
+    "pos": "aux.",
+    "zh": "会；想要（礼貌）",
+    "e": "🍵",
+    "cat": "helpers",
+    "grade": 4,
+    "ex": [
+      ["Would you like a slice of fresh mango pie?", "你想来一块新鲜的芒果派吗？"],
+      ["I would love to learn how to paint ink bamboo one day.", "我真希望有一天能学会画水墨竹子。"]
+    ]
+  }
+]

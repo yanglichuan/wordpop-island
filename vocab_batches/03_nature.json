@@ -1,0 +1,1432 @@
+[
+  {
+    "w": "sun",
+    "p": "/sʌn/",
+    "pos": "n.",
+    "zh": "太阳",
+    "e": "☀️",
+    "cat": "nature",
+    "grade": 1,
+    "ex": [
+      ["The warm morning sun wakes up the little birds outside my window.", "温暖的晨阳叫醒了我窗外的小鸟。"],
+      ["Never look straight at the bright sun without sunglasses.", "千万不要不戴太阳镜就直视耀眼的太阳。"]
+    ]
+  },
+  {
+    "w": "moon",
+    "p": "/muːn/",
+    "pos": "n.",
+    "zh": "月亮",
+    "e": "🌙",
+    "cat": "nature",
+    "grade": 1,
+    "ex": [
+      ["Tonight the full moon looks like a big silver coin in the sky.", "今晚的满月像天空中一枚大大的银币。"],
+      ["Grandma told us a lovely fairy tale about a rabbit on the moon.", "奶奶给我们讲了一个关于月亮上小兔子的可爱童话。"]
+    ]
+  },
+  {
+    "w": "star",
+    "p": "/stɑː/",
+    "pos": "n.",
+    "zh": "星星",
+    "e": "⭐",
+    "cat": "nature",
+    "grade": 1,
+    "ex": [
+      ["We lay on the grass and counted twinkling stars until bedtime.", "我们躺在草地上数着闪烁的星星，直到该睡觉了。"],
+      ["Look up! One bright star is shining right above that tall roof.", "快抬头看！一颗明亮的星星正挂在那座高高的屋顶上方。"]
+    ]
+  },
+  {
+    "w": "sky",
+    "p": "/skaɪ/",
+    "pos": "n.",
+    "zh": "天空",
+    "e": "🌤️",
+    "cat": "nature",
+    "grade": 1,
+    "ex": [
+      ["Colorful kites are dancing high in the clear blue sky.", "五颜六色的风筝正在澄澈的蓝天上高高飞舞。"],
+      ["Before the evening rain, the sky turned soft purple and pink.", "傍晚下雨前，天空变成了柔和的紫红色。"]
+    ]
+  },
+  {
+    "w": "cloud",
+    "p": "/klaʊd/",
+    "pos": "n.",
+    "zh": "云；云朵",
+    "e": "☁️",
+    "cat": "nature",
+    "grade": 2,
+    "ex": [
+      ["That puffy white cloud drifts slowly like a sleepy sheep.", "那朵蓬松的白云慢悠悠地飘着，像一只犯困的小绵羊。"],
+      ["Dark clouds gathered quickly, so we hurried home from the playground.", "乌云很快聚拢过来，我们赶紧从操场跑回了家。"]
+    ]
+  },
+  {
+    "w": "rain",
+    "p": "/reɪn/",
+    "pos": "n.",
+    "zh": "雨；雨水",
+    "e": "🌧️",
+    "cat": "nature",
+    "grade": 2,
+    "ex": [
+      ["Gentle spring rain makes the young leaves shiny and clean.", "轻柔的春雨把嫩叶洗得亮晶晶、干干净净。"],
+      ["Put on your yellow boots before stepping out into the heavy rain.", "走进大雨之前，记得穿上你的黄色雨靴。"]
+    ]
+  },
+  {
+    "w": "snow",
+    "p": "/snəʊ/",
+    "pos": "n.",
+    "zh": "雪；雪花",
+    "e": "❄️",
+    "cat": "nature",
+    "grade": 2,
+    "ex": [
+      ["Fresh snow covered the whole yard like a thick white blanket.", "刚下的雪像一条厚厚的白毯子盖住了整个院子。"],
+      ["My little brother caught falling snow on his woolen mittens.", "我弟弟用毛线手套接住了飘落的雪花。"]
+    ]
+  },
+  {
+    "w": "wind",
+    "p": "/wɪnd/",
+    "pos": "n.",
+    "zh": "风",
+    "e": "💨",
+    "cat": "nature",
+    "grade": 2,
+    "ex": [
+      ["A playful gust of wind blew Tom's straw hat across the lawn.", "一阵顽皮的风把汤姆的草帽吹过了草坪。"],
+      ["Cool evening wind rustled the bamboo leaves by our balcony.", "凉爽的晚风吹得阳台边的竹叶沙沙作响。"]
+    ]
+  },
+  {
+    "w": "storm",
+    "p": "/stɔːm/",
+    "pos": "n.",
+    "zh": "暴风雨",
+    "e": "⛈️",
+    "cat": "nature",
+    "grade": 4,
+    "ex": [
+      ["Dad closed every window tightly before the summer storm arrived.", "夏季暴风雨到来之前，爸爸把每扇窗户都关得严严实实。"],
+      ["After the noisy storm passed, the street smelled wonderfully fresh.", "喧闹的暴风雨过去后，街道上弥漫着格外清新的气息。"]
+    ]
+  },
+  {
+    "w": "thunder",
+    "p": "/ˈθʌndə/",
+    "pos": "n.",
+    "zh": "雷；雷声",
+    "e": "🌩️",
+    "cat": "nature",
+    "grade": 4,
+    "ex": [
+      ["A loud clap of thunder made our puppy hide under the sofa.", "一声响亮的雷鸣吓得我们的小狗钻到了沙发底下。"],
+      ["Rolling thunder sounded like giant drums beating in the clouds.", "轰隆隆的雷声听起来像云层里有大鼓在敲响。"]
+    ]
+  },
+  {
+    "w": "lightning",
+    "p": "/ˈlaɪtnɪŋ/",
+    "pos": "n.",
+    "zh": "闪电",
+    "e": "⚡",
+    "cat": "nature",
+    "grade": 5,
+    "ex": [
+      ["A zigzag of bright lightning lit up the dark sky for one second.", "一道之字形的耀眼闪电把漆黑的天空照亮了一瞬间。"],
+      ["Our teacher taught us never to stand under tall trees during lightning.", "老师教我们打雷闪电时绝对不要站在大树下面。"]
+    ]
+  },
+  {
+    "w": "rainbow",
+    "p": "/ˈreɪnbəʊ/",
+    "pos": "n.",
+    "zh": "彩虹",
+    "e": "🌈",
+    "cat": "nature",
+    "grade": 2,
+    "ex": [
+      ["A seven-color rainbow curved gracefully over the wet hills.", "一道七色彩虹优雅地架在湿润的山丘上空。"],
+      ["Mia drew a giant rainbow with crayons across her sketchbook.", "米娅用蜡笔在她的素描本上画了一道大大的彩虹。"]
+    ]
+  },
+  {
+    "w": "fog",
+    "p": "/fɒɡ/",
+    "pos": "n.",
+    "zh": "雾；浓雾",
+    "e": "🌫️",
+    "cat": "nature",
+    "grade": 4,
+    "ex": [
+      ["Thick white fog hid the tall buildings across the river this morning.", "今天早上，浓厚的白雾把河对岸的高楼都藏起来了。"],
+      ["Cars turned on their headlights to drive safely through the fog.", "汽车打开了车灯，小心翼翼地穿过浓雾。"]
+    ]
+  },
+  {
+    "w": "mist",
+    "p": "/mɪst/",
+    "pos": "n.",
+    "zh": "薄雾；水汽",
+    "e": "🌁",
+    "cat": "nature",
+    "grade": 5,
+    "ex": [
+      ["Soft mist floated above the quiet lake at dawn.", "黎明时分，轻柔的薄雾漂浮在宁静的湖面上。"],
+      ["Cool mist from the fountain tickled our faces on a hot afternoon.", "炎热的下午，喷泉飘来的凉爽水汽拂过我们的脸庞，痒痒的。"]
+    ]
+  },
+  {
+    "w": "frost",
+    "p": "/frɒst/",
+    "pos": "n.",
+    "zh": "霜；冰霜",
+    "e": "🥶",
+    "cat": "nature",
+    "grade": 5,
+    "ex": [
+      ["Sparkling white frost painted feathery patterns on our bedroom glass.", "亮晶晶的白霜在我们卧室的玻璃上画出了羽毛般的花纹。"],
+      ["The crisp morning grass crunched under my shoes because of the frost.", "因为结了霜，清晨清脆的草地在我鞋底嘎吱作响。"]
+    ]
+  },
+  {
+    "w": "ice",
+    "p": "/aɪs/",
+    "pos": "n.",
+    "zh": "冰；冰块",
+    "e": "🧊",
+    "cat": "nature",
+    "grade": 2,
+    "ex": [
+      ["Thin ice formed around the edges of the birdbath overnight.", "一夜之间，鸟浴盆的边缘结了一层薄薄的冰。"],
+      ["Walk carefully on winter sidewalks so you do not slip on ice.", "冬天在人行道上要慢慢走，免得在冰面上滑倒。"]
+    ]
+  },
+  {
+    "w": "hail",
+    "p": "/heɪl/",
+    "pos": "n.",
+    "zh": "冰雹",
+    "e": "🌨️",
+    "cat": "nature",
+    "grade": 6,
+    "ex": [
+      ["Tiny balls of hail bounced playfully off the balcony railing.", "一颗颗小冰雹在阳台栏杆上欢快地蹦跳着。"],
+      ["We ran inside the bakery when sudden hail began tapping the roof.", "突如其来的冰雹开始敲打屋顶时，我们赶紧跑进了面包店。"]
+    ]
+  },
+  {
+    "w": "weather",
+    "p": "/ˈweðə/",
+    "pos": "n.",
+    "zh": "天气",
+    "e": "🌦️",
+    "cat": "nature",
+    "grade": 3,
+    "ex": [
+      ["Let's check the weather report before packing for our weekend picnic.", "收拾周末野餐的东西前，我们先查查天气预报吧。"],
+      ["Sunny autumn weather is my favorite time for riding bikes outdoors.", "晴朗的秋天天气是我最喜欢的户外骑车时光。"]
+    ]
+  },
+  {
+    "w": "climate",
+    "p": "/ˈklaɪmət/",
+    "pos": "n.",
+    "zh": "气候",
+    "e": "🌡️",
+    "cat": "nature",
+    "grade": 6,
+    "ex": [
+      ["Bananas and pineapples grow happily in a warm, wet climate.", "香蕉和菠萝在温暖湿润的气候里长得可欢了。"],
+      ["Our science club made posters about protecting Earth's climate.", "我们科学社团制作了关于保护地球气候的海报。"]
+    ]
+  },
+  {
+    "w": "sunshine",
+    "p": "/ˈsʌnʃaɪn/",
+    "pos": "n.",
+    "zh": "阳光；日光",
+    "e": "🌞",
+    "cat": "nature",
+    "grade": 3,
+    "ex": [
+      ["Our tabby cat loves napping in a golden patch of sunshine.", "我们家的虎斑猫最喜欢蜷在一片金色的阳光里打盹。"],
+      ["Bright sunshine streamed through the classroom curtains during reading time.", "阅读课上，明媚的阳光透过教室窗帘洒了进来。"]
+    ]
+  },
+  {
+    "w": "shadow",
+    "p": "/ˈʃædəʊ/",
+    "pos": "n.",
+    "zh": "影子；阴影",
+    "e": "👤",
+    "cat": "nature",
+    "grade": 4,
+    "ex": [
+      ["At noon my shadow shrinks until it sits right beneath my sneakers.", "中午时分，我的影子缩得很短，正好待在我的运动鞋下面。"],
+      ["Leo made a barking dog shadow on the bedroom wall with his hands.", "利奥用双手在卧室墙上做出了一个小狗汪汪叫的手影。"]
+    ]
+  },
+  {
+    "w": "air",
+    "p": "/eə/",
+    "pos": "n.",
+    "zh": "空气",
+    "e": "🌬️",
+    "cat": "nature",
+    "grade": 3,
+    "ex": [
+      ["Open the classroom windows to let in some crisp morning air.", "把教室窗户打开，让清晨清新的空气吹进来吧。"],
+      ["Soap bubbles floated gently through the air and popped on my nose.", "肥皂泡在空气中轻轻飘荡，最后在我的鼻尖上破掉了。"]
+    ]
+  },
+  {
+    "w": "earth",
+    "p": "/ɜːθ/",
+    "pos": "n.",
+    "zh": "地球；泥土",
+    "e": "🌍",
+    "cat": "nature",
+    "grade": 3,
+    "ex": [
+      ["Seen from space, our home earth glows like a blue-and-white marble.", "从太空望去，我们的家园地球像一颗蓝白相间的玻璃弹珠在发光。"],
+      ["Worms tunnel through damp earth and keep the garden healthy.", "蚯蚓在湿润的泥土里钻洞，让花园保持生机勃勃。"]
+    ]
+  },
+  {
+    "w": "world",
+    "p": "/wɜːld/",
+    "pos": "n.",
+    "zh": "世界",
+    "e": "🌐",
+    "cat": "nature",
+    "grade": 3,
+    "ex": [
+      ["Children all around the world gaze up at the very same moon.", "全世界的小朋友仰望的都是同一轮明月。"],
+      ["Books can take your imagination to wondrous corners of the world.", "书本能带着你的想象力飞向世界各个奇妙的角落。"]
+    ]
+  },
+  {
+    "w": "planet",
+    "p": "/ˈplænɪt/",
+    "pos": "n.",
+    "zh": "行星",
+    "e": "🪐",
+    "cat": "nature",
+    "grade": 4,
+    "ex": [
+      ["Saturn is a famous ringed planet in our solar system.", "土星是我们太阳系里一颗著名的带光环的行星。"],
+      ["Every small green habit helps take care of our precious planet.", "每一个小小的环保习惯都能帮助呵护我们珍贵的星球。"]
+    ]
+  },
+  {
+    "w": "space",
+    "p": "/speɪs/",
+    "pos": "n.",
+    "zh": "太空；空间",
+    "e": "🌌",
+    "cat": "nature",
+    "grade": 4,
+    "ex": [
+      ["Astronauts float weightlessly when they live inside a space station.", "宇航员住在空间站里时会失重飘浮起来。"],
+      ["Ben wants to build a telescope and explore deep space someday.", "本希望有一天能造一台望远镜，去探索深邃的太空。"]
+    ]
+  },
+  {
+    "w": "universe",
+    "p": "/ˈjuːnɪvɜːs/",
+    "pos": "n.",
+    "zh": "宇宙",
+    "e": "✨",
+    "cat": "nature",
+    "grade": 5,
+    "ex": [
+      ["Billions of glowing stars sparkle across the vast universe.", "数不清的发光恒星在浩瀚的宇宙中闪烁。"],
+      ["Our museum visit showed a 3D movie about the birth of the universe.", "我们去博物馆参观时看了一场关于宇宙诞生的3D电影。"]
+    ]
+  },
+  {
+    "w": "rocket",
+    "p": "/ˈrɒkɪt/",
+    "pos": "n.",
+    "zh": "火箭",
+    "e": "🚀",
+    "cat": "nature",
+    "grade": 3,
+    "ex": [
+      ["The silver rocket blasted upward with a fiery orange tail.", "银色火箭拖着火红的橙色尾焰呼啸着冲上云霄。"],
+      ["We built a paper rocket in art class and launched it with a straw.", "美术课上我们做了一架纸火箭，还用吸管把它发射了出去。"]
+    ]
+  },
+  {
+    "w": "comet",
+    "p": "/ˈkɒmɪt/",
+    "pos": "n.",
+    "zh": "彗星",
+    "e": "☄️",
+    "cat": "nature",
+    "grade": 6,
+    "ex": [
+      ["An icy comet sweeps past the sun with a long shimmering tail.", "一颗冰冷的彗星拖着长长的闪亮尾巴掠过太阳。"],
+      ["My uncle stayed awake late to photograph a rare comet in November.", "我叔叔十一月熬夜拍到了一颗罕见的彗星。"]
+    ]
+  },
+  {
+    "w": "galaxy",
+    "p": "/ˈɡæləksi/",
+    "pos": "n.",
+    "zh": "星系；银河系",
+    "e": "🌀",
+    "cat": "nature",
+    "grade": 6,
+    "ex": [
+      ["Our solar system spins inside a spiral galaxy called the Milky Way.", "我们的太阳系在名叫银河系的螺旋星系里旋转。"],
+      ["Nora painted a swirling purple galaxy on the lid of her pencil box.", "诺拉在她的铅笔盒盖上画了一片旋转的紫色星系。"]
+    ]
+  },
+  {
+    "w": "meteor",
+    "p": "/ˈmiːtiə/",
+    "pos": "n.",
+    "zh": "流星",
+    "e": "🌠",
+    "cat": "nature",
+    "grade": 6,
+    "ex": [
+      ["A golden meteor streaked across the summer night while we were camping.", "我们露营时，一颗金色的流星划过了夏夜的天空。"],
+      ["Quick, make a secret wish whenever you spot a bright meteor!", "快，只要看到明亮的流星，就赶紧许个悄悄的愿望吧！"]
+    ]
+  },
+  {
+    "w": "volcano",
+    "p": "/vɒlˈkeɪnəʊ/",
+    "pos": "n.",
+    "zh": "火山",
+    "e": "🌋",
+    "cat": "nature",
+    "grade": 5,
+    "ex": [
+      ["For the science fair, Sam made a baking-soda volcano that fizzed over.", "科学展览会上，山姆用小苏打做了一座会冒泡泡喷发的火山模型。"],
+      ["Hot melted rock rises from deep inside an active volcano.", "滚烫的岩浆会从活火山的深处升腾起来。"]
+    ]
+  },
+  {
+    "w": "earthquake",
+    "p": "/ˈɜːθkweɪk/",
+    "pos": "n.",
+    "zh": "地震",
+    "e": "🫨",
+    "cat": "nature",
+    "grade": 5,
+    "ex": [
+      ["We practice earthquake drills at school so everyone stays calm and safe.", "我们在学校练习地震演习，这样每个人都能保持冷静和安全。"],
+      ["During a small earthquake, the hanging lamp swayed gently back and forth.", "小地震发生时，吊灯轻轻地来回晃动。"]
+    ]
+  },
+  {
+    "w": "mountain",
+    "p": "/ˈmaʊntən/",
+    "pos": "n.",
+    "zh": "大山；山脉",
+    "e": "🏔️",
+    "cat": "nature",
+    "grade": 3,
+    "ex": [
+      ["Snow still crowns the peak of that high mountain even in May.", "哪怕到了五月，白雪依然戴在那座高山的山顶上。"],
+      ["We climbed the mountain trail together and cheered loudly at the top.", "我们一起爬上山路，在山顶开心地大声欢呼。"]
+    ]
+  },
+  {
+    "w": "hill",
+    "p": "/hɪl/",
+    "pos": "n.",
+    "zh": "小山；山丘",
+    "e": "⛰️",
+    "cat": "nature",
+    "grade": 2,
+    "ex": [
+      ["Kids zoomed down the grassy hill on cardboard sleds, laughing nonstop.", "孩子们坐在纸板滑橇上从长满青草的山丘冲下来，笑个不停。"],
+      ["A little red windmill stands peacefully on top of the sunny hill.", "一座小红风车静静地矗立在阳光明媚的山丘顶上。"]
+    ]
+  },
+  {
+    "w": "valley",
+    "p": "/ˈvæli/",
+    "pos": "n.",
+    "zh": "山谷；溪谷",
+    "e": "🏞️",
+    "cat": "nature",
+    "grade": 5,
+    "ex": [
+      ["A winding blue stream flows right through the peaceful green valley.", "一条蜿蜒的蓝色小溪穿过宁静的绿色山谷。"],
+      ["When you shout hello into the valley, a friendly echo answers back.", "当你朝着山谷大喊“你好”时，友善的回声就会回应你。"]
+    ]
+  },
+  {
+    "w": "cliff",
+    "p": "/klɪf/",
+    "pos": "n.",
+    "zh": "悬崖；峭壁",
+    "e": "🧗",
+    "cat": "nature",
+    "grade": 5,
+    "ex": [
+      ["White seabirds built cozy nests along the steep ocean cliff.", "白色的海鸟在陡峭的海边悬崖上搭起了暖和的窝。"],
+      ["Stay behind the wooden railing when admiring the view from the cliff.", "在悬崖边欣赏风景时，一定要站在木栏杆里面。"]
+    ]
+  },
+  {
+    "w": "cave",
+    "p": "/keɪv/",
+    "pos": "n.",
+    "zh": "山洞；洞穴",
+    "e": "🕳️",
+    "cat": "nature",
+    "grade": 4,
+    "ex": [
+      ["Our guide shone a flashlight inside the cool limestone cave.", "导游用手电筒照亮了凉爽的石灰岩山洞。"],
+      ["Long ago, brown bears slept all winter inside a quiet rocky cave.", "很久以前，棕熊整个冬天都睡在安静的石头山洞里。"]
+    ]
+  },
+  {
+    "w": "rock",
+    "p": "/rɒk/",
+    "pos": "n.",
+    "zh": "岩石；大石头",
+    "e": "🪨",
+    "cat": "nature",
+    "grade": 3,
+    "ex": [
+      ["A tiny green lizard sunbathed happily on a flat warm rock.", "一只绿色小蜥蜴正舒服地趴在一块温暖的平岩石上晒太阳。"],
+      ["Waves splashed foam against the dark rocks beside the lighthouse.", "海浪拍打着灯塔旁黑褐色的岩石，溅起白色浪花。"]
+    ]
+  },
+  {
+    "w": "stone",
+    "p": "/stəʊn/",
+    "pos": "n.",
+    "zh": "石头；石块",
+    "e": "🥌",
+    "cat": "nature",
+    "grade": 3,
+    "ex": [
+      ["Grandpa showed me how to skip a smooth flat stone across the lake.", "爷爷教我怎么把一块扁平光滑的石头在湖面上打出水漂。"],
+      ["Our garden walkway is lined with round grey stones.", "我们家花园的小路铺着一排圆圆的灰色石头。"]
+    ]
+  },
+  {
+    "w": "pebble",
+    "p": "/ˈpebl/",
+    "pos": "n.",
+    "zh": "鹅卵石；小圆石",
+    "e": "⚪",
+    "cat": "nature",
+    "grade": 5,
+    "ex": [
+      ["Amy collected striped pebbles along the shore to paint ladybugs on them.", "艾米在岸边捡了带条纹的鹅卵石，准备在上面画小瓢虫。"],
+      ["A tiny pebble sneaked into my shoe while we walked down the lane.", "我们沿着小巷走时，一颗小石子偷偷溜进了我的鞋里。"]
+    ]
+  },
+  {
+    "w": "sand",
+    "p": "/sænd/",
+    "pos": "n.",
+    "zh": "沙；沙子",
+    "e": "⏳",
+    "cat": "nature",
+    "grade": 2,
+    "ex": [
+      ["We built a tall castle with four towers out of wet sand.", "我们用湿沙子堆了一座有四座塔楼的高大城堡。"],
+      ["Warm soft sand tickled my bare toes as I raced toward the water.", "我赤脚冲向海水时，温暖细软的沙子挠得我脚趾痒痒的。"]
+    ]
+  },
+  {
+    "w": "desert",
+    "p": "/ˈdezət/",
+    "pos": "n.",
+    "zh": "沙漠",
+    "e": "🏜️",
+    "cat": "nature",
+    "grade": 4,
+    "ex": [
+      ["Camels carry travelers smoothly across the golden sand dunes of the desert.", "骆驼载着旅人平稳地穿行在沙漠金色的沙丘之间。"],
+      ["Although the desert gets scorching by day, its nights feel chilly.", "虽然沙漠白天酷热难耐，可到了晚上却凉飕飕的。"]
+    ]
+  },
+  {
+    "w": "beach",
+    "p": "/biːtʃ/",
+    "pos": "n.",
+    "zh": "海滩；沙滩",
+    "e": "🏖️",
+    "cat": "nature",
+    "grade": 3,
+    "ex": [
+      ["We hunted for pink seashells along the sunny beach after breakfast.", "早饭后，我们在阳光灿烂的海滩上寻找粉红色的贝壳。"],
+      ["Colorful umbrellas dotted the sandy beach like giant mushrooms.", "五颜六色的遮阳伞点缀在沙滩上，像一朵朵大蘑菇。"]
+    ]
+  },
+  {
+    "w": "coast",
+    "p": "/kəʊst/",
+    "pos": "n.",
+    "zh": "海岸；海滨",
+    "e": "🌅",
+    "cat": "nature",
+    "grade": 5,
+    "ex": [
+      ["A scenic train runs right along the rocky coast all summer.", "整个夏天，一列观光火车就沿着多礁石的海岸线奔驰。"],
+      ["Friendly fishermen mend their blue nets in small towns near the coast.", "友善的渔民在海岸边的小镇上修补着蓝色渔网。"]
+    ]
+  },
+  {
+    "w": "island",
+    "p": "/ˈaɪlənd/",
+    "pos": "n.",
+    "zh": "岛；岛屿",
+    "e": "🏝️",
+    "cat": "nature",
+    "grade": 4,
+    "ex": [
+      ["We took a white ferry boat to visit a tiny green island.", "我们乘着白色渡轮去游玩了一座绿意盎然的小岛。"],
+      ["In the adventure story, pirates hid a chest of chocolate coins on an island.", "在冒险故事里，海盗把一箱巧克力金币藏在了一座小岛上。"]
+    ]
+  },
+  {
+    "w": "sea",
+    "p": "/siː/",
+    "pos": "n.",
+    "zh": "海；大海",
+    "e": "🌊",
+    "cat": "nature",
+    "grade": 2,
+    "ex": [
+      ["Sparkling sunlight danced like diamonds across the calm blue sea.", "闪耀的阳光像钻石一样在平静的蓝海上跳动。"],
+      ["Dolphins leaped joyfully out of the sea beside our tour boat.", "海豚在我们游船旁边欢快地跃出大海。"]
+    ]
+  },
+  {
+    "w": "ocean",
+    "p": "/ˈəʊʃn/",
+    "pos": "n.",
+    "zh": "海洋；大洋",
+    "e": "🐋",
+    "cat": "nature",
+    "grade": 4,
+    "ex": [
+      ["Giant blue whales sing deep songs beneath the wide ocean.", "庞大的蓝鲸在辽阔的海洋深处唱着低沉的歌。"],
+      ["Picking up plastic litter helps keep sea turtles safe in the ocean.", "捡起塑料垃圾能帮助海龟在海洋里安全生活。"]
+    ]
+  },
+  {
+    "w": "wave",
+    "p": "/weɪv/",
+    "pos": "n.",
+    "zh": "海浪；波浪",
+    "e": "🏄",
+    "cat": "nature",
+    "grade": 3,
+    "ex": [
+      ["A foamy wave rolled up and washed away our footprints on the shore.", "一道带着白沫的海浪涌上来，冲走了我们留在岸上的脚印。"],
+      ["Surfers wait patiently on their boards for the next big wave.", "冲浪者们趴在冲浪板上，耐心地等待下一道大浪。"]
+    ]
+  },
+  {
+    "w": "tide",
+    "p": "/taɪd/",
+    "pos": "n.",
+    "zh": "潮汐；潮水",
+    "e": "🦀",
+    "cat": "nature",
+    "grade": 6,
+    "ex": [
+      ["When the tide goes out, shiny crabs scuttle across the wet sand.", "退潮的时候，亮晶晶的小螃蟹会在湿沙子上快步乱爬。"],
+      ["Let's move our beach towels higher before the evening tide rises.", "傍晚涨潮前，我们把沙滩巾往高处挪一挪吧。"]
+    ]
+  },
+  {
+    "w": "river",
+    "p": "/ˈrɪvə/",
+    "pos": "n.",
+    "zh": "河；江",
+    "e": "🛶",
+    "cat": "nature",
+    "grade": 2,
+    "ex": [
+      ["Wild ducks paddled lazily along the wide river near our town.", "野鸭在我们小镇旁宽阔的河面上悠闲地划水。"],
+      ["A sturdy stone arch carries bikes and walkers across the river.", "一座结实的石拱桥载着自行车和行人跨过大河。"]
+    ]
+  },
+  {
+    "w": "lake",
+    "p": "/leɪk/",
+    "pos": "n.",
+    "zh": "湖；湖泊",
+    "e": "🦢",
+    "cat": "nature",
+    "grade": 2,
+    "ex": [
+      ["Two graceful swans glided across the mirror-smooth lake.", "两只优雅的天鹅滑过镜面般平静的湖面。"],
+      ["Dad rented a yellow paddleboat so we could explore the park lake.", "爸爸租了一艘黄色脚踏船，带我们畅游公园的湖泊。"]
+    ]
+  },
+  {
+    "w": "pond",
+    "p": "/pɒnd/",
+    "pos": "n.",
+    "zh": "池塘",
+    "e": "🐸",
+    "cat": "nature",
+    "grade": 3,
+    "ex": [
+      ["Plump orange goldfish swam up whenever we tossed crumbs into the pond.", "只要我们往池塘里撒点面包屑，胖嘟嘟的橙色金鱼就会游过来。"],
+      ["Green frogs croaked a cheerful chorus around the lily pond at dusk.", "黄昏时，绿青蛙们在睡莲池塘边呱呱地大合唱。"]
+    ]
+  },
+  {
+    "w": "stream",
+    "p": "/striːm/",
+    "pos": "n.",
+    "zh": "小溪；溪流",
+    "e": "💧",
+    "cat": "nature",
+    "grade": 4,
+    "ex": [
+      ["We dipped our hot fingers into the icy clear mountain stream.", "我们把热乎乎的手指浸进了清凉透彻的山间小溪。"],
+      ["Little paper boats raced past mossy rocks down the bubbling stream.", "小纸船顺着潺潺流淌的小溪，绕过长满青苔的石头赛跑。"]
+    ]
+  },
+  {
+    "w": "waterfall",
+    "p": "/ˈwɔːtəfɔːl/",
+    "pos": "n.",
+    "zh": "瀑布",
+    "e": "💦",
+    "cat": "nature",
+    "grade": 4,
+    "ex": [
+      ["Silver water tumbled noisily over the tall waterfall into a deep pool.", "银白色的水流轰鸣着从高高的瀑布倾泻而下，落进深潭。"],
+      ["Sunlight created a tiny rainbow right inside the spray of the waterfall.", "阳光正好在瀑布溅起的水雾中变出了一道迷你彩虹。"]
+    ]
+  },
+  {
+    "w": "spring",
+    "p": "/sprɪŋ/",
+    "pos": "n.",
+    "zh": "泉水；山泉",
+    "e": "⛲",
+    "cat": "nature",
+    "grade": 4,
+    "ex": [
+      ["Cool sweet water bubbled gently out of a rocky hillside spring.", "清凉甘甜的水从岩石山坡的一眼泉水中咕嘟咕嘟冒出来。"],
+      ["Hikers stopped to refill their canteens beside the clear forest spring.", "徒步旅行者们停在清澈的林间山泉旁，把水壶重新装满。"]
+    ]
+  },
+  {
+    "w": "well",
+    "p": "/wel/",
+    "pos": "n.",
+    "zh": "水井",
+    "e": "🪣",
+    "cat": "nature",
+    "grade": 4,
+    "ex": [
+      ["Long ago, villagers pulled buckets of cold water from the stone well.", "很久以前，村民们用桶从石井里打上清凉的井水。"],
+      ["Chloe dropped a shiny penny into the wishing well and smiled.", "克洛伊把一枚亮晶晶的硬币丢进许愿井，露出了微笑。"]
+    ]
+  },
+  {
+    "w": "puddle",
+    "p": "/ˈpʌdl/",
+    "pos": "n.",
+    "zh": "小水坑",
+    "e": "🥾",
+    "cat": "nature",
+    "grade": 4,
+    "ex": [
+      ["After the shower, Max jumped with both feet into a big sidewalk puddle.", "阵雨过后，麦克斯双脚并拢跳进了人行道上的大水坑。"],
+      ["A thirsty sparrow hopped down to sip from a rain puddle.", "一只口渴的小麻雀蹦下来，从雨水坑里啄水喝。"]
+    ]
+  },
+  {
+    "w": "mud",
+    "p": "/mʌd/",
+    "pos": "n.",
+    "zh": "泥；泥巴",
+    "e": "🟤",
+    "cat": "nature",
+    "grade": 3,
+    "ex": [
+      ["Our excited puppy tracked funny paw prints of wet mud across the porch.", "我们兴奋的小狗在门廊上踩出了一串搞笑的湿泥爪印。"],
+      ["Swallows scoop up soft mud to shape sturdy little nests under the roof.", "燕子衔来软泥，在屋檐下筑起结实的小窝。"]
+    ]
+  },
+  {
+    "w": "soil",
+    "p": "/sɔɪl/",
+    "pos": "n.",
+    "zh": "土壤；泥土",
+    "e": "🪴",
+    "cat": "nature",
+    "grade": 4,
+    "ex": [
+      ["We filled three clay pots with rich dark soil before planting beans.", "种豆子前，我们往三个陶盆里装满了肥沃的黑土壤。"],
+      ["Healthy roots drink water and nutrients straight from the moist soil.", "健康的植物根系直接从湿润的土壤中吸收水分和养分。"]
+    ]
+  },
+  {
+    "w": "land",
+    "p": "/lænd/",
+    "pos": "n.",
+    "zh": "陆地；土地",
+    "e": "🗺️",
+    "cat": "nature",
+    "grade": 3,
+    "ex": [
+      ["Sailors cheered happily when they finally spotted green land ahead.", "当水手们终于望见前方绿色的陆地时，大家欢呼起来。"],
+      ["Turtles can swim gracefully in water and crawl slowly on land.", "乌龟既能在水里优雅地游泳，也能在陆地上慢慢爬行。"]
+    ]
+  },
+  {
+    "w": "ground",
+    "p": "/ɡraʊnd/",
+    "pos": "n.",
+    "zh": "地面；大地",
+    "e": "🍂",
+    "cat": "nature",
+    "grade": 3,
+    "ex": [
+      ["Golden autumn leaves rustled softly across the playground ground.", "金黄的秋叶在操场地面上沙沙地翻滚。"],
+      ["Squirrels bury crunchy acorns in the ground to save for winter.", "松鼠把脆脆的橡果埋进地里，留着冬天吃。"]
+    ]
+  },
+  {
+    "w": "field",
+    "p": "/fiːld/",
+    "pos": "n.",
+    "zh": "田野；旷野",
+    "e": "🌾",
+    "cat": "nature",
+    "grade": 3,
+    "ex": [
+      ["Rows of golden wheat swayed like waves across the sunny field.", "一排排金黄的麦穗在阳光灿烂的田野里像海浪一样摇曳。"],
+      ["We spotted a red kite soaring above the open clover field.", "我们看见一只红风筝在开阔的三叶草田野上空翱翔。"]
+    ]
+  },
+  {
+    "w": "meadow",
+    "p": "/ˈmedəʊ/",
+    "pos": "n.",
+    "zh": "草地；草甸",
+    "e": "🐑",
+    "cat": "nature",
+    "grade": 5,
+    "ex": [
+      ["Yellow butterflies fluttered from blossom to blossom in the sunny meadow.", "黄蝴蝶在阳光明媚的草甸上从一朵花翩翩飞向另一朵花。"],
+      ["Fluffy white lambs nibbled sweet grass across the quiet hillside meadow.", "毛茸茸的小白羊在安静的山坡草地上啃着香甜的青草。"]
+    ]
+  },
+  {
+    "w": "grassland",
+    "p": "/ˈɡrɑːslænd/",
+    "pos": "n.",
+    "zh": "草原；大草原",
+    "e": "🦓",
+    "cat": "nature",
+    "grade": 5,
+    "ex": [
+      ["Fast horses galloped freely across the endless green grassland.", "骏马在一望无际的绿色大草原上自由驰骋。"],
+      ["Zebras and giraffes live together on the warm African grassland.", "斑马和长颈鹿一起生活在温暖的非洲大草原上。"]
+    ]
+  },
+  {
+    "w": "forest",
+    "p": "/ˈfɒrɪst/",
+    "pos": "n.",
+    "zh": "森林",
+    "e": "🌲",
+    "cat": "nature",
+    "grade": 3,
+    "ex": [
+      ["Tall pine trees filled the cool forest with a fresh woody scent.", "高大的松树让凉爽的森林里充满了清新的木头香气。"],
+      ["A shy spotted deer peeked out between the ferns in the quiet forest.", "一只害羞的梅花鹿从安静森林的蕨草丛里探出头来。"]
+    ]
+  },
+  {
+    "w": "woods",
+    "p": "/wʊdz/",
+    "pos": "n.",
+    "zh": "树林；小森林",
+    "e": "🪵",
+    "cat": "nature",
+    "grade": 4,
+    "ex": [
+      ["Grandpa knows the secret berry bushes hidden behind the shady woods.", "爷爷知道阴凉小树林后面藏着哪些浆果丛。"],
+      ["Woodpeckers tapped a cheerful rhythm high up in the autumn woods.", "啄木鸟在秋日树林的高处敲出了欢快的节奏。"]
+    ]
+  },
+  {
+    "w": "jungle",
+    "p": "/ˈdʒʌŋɡl/",
+    "pos": "n.",
+    "zh": "丛林；热带雨林",
+    "e": "🐒",
+    "cat": "nature",
+    "grade": 4,
+    "ex": [
+      ["Playful monkeys swung from vine to vine in the leafy jungle.", "调皮的猴子在枝叶繁茂的丛林里抓着藤蔓荡来荡去。"],
+      ["Bright parrots called out noisily from the top of the tropical jungle.", "色彩艳丽的鹦鹉在热带丛林的树冠上叽叽喳喳地鸣叫。"]
+    ]
+  },
+  {
+    "w": "swamp",
+    "p": "/swɒmp/",
+    "pos": "n.",
+    "zh": "沼泽；湿地",
+    "e": "🐊",
+    "cat": "nature",
+    "grade": 6,
+    "ex": [
+      ["Tall cypress trees grow right out of the still water in a swamp.", "高大的柏树直接从沼泽平静的水面中生长出来。"],
+      ["We read a nature book about frogs and turtles living in a misty swamp.", "我们读了一本关于青蛙和乌龟生活在雾蒙蒙沼泽里的自然绘本。"]
+    ]
+  },
+  {
+    "w": "nature",
+    "p": "/ˈneɪtʃə/",
+    "pos": "n.",
+    "zh": "大自然；自然",
+    "e": "🍃",
+    "cat": "nature",
+    "grade": 4,
+    "ex": [
+      ["Going on a weekend hike is a wonderful way to enjoy nature.", "周末去徒步旅行是亲近大自然的好办法。"],
+      ["Every seashell and snowflake shows the amazing artistry of nature.", "每一枚贝壳和每一片雪花都展现着大自然的神奇巧思。"]
+    ]
+  },
+  {
+    "w": "environment",
+    "p": "/ɪnˈvaɪrənmənt/",
+    "pos": "n.",
+    "zh": "环境",
+    "e": "♻️",
+    "cat": "nature",
+    "grade": 6,
+    "ex": [
+      ["Turning off unused lights is an easy way to protect the environment.", "随手关掉不用的灯是保护环境的简单做法。"],
+      ["Our class planted ten young trees to make our school environment greener.", "我们班种了十棵小树苗，让校园环境变得更加翠绿。"]
+    ]
+  },
+  {
+    "w": "tree",
+    "p": "/triː/",
+    "pos": "n.",
+    "zh": "树；树木",
+    "e": "🌳",
+    "cat": "nature",
+    "grade": 1,
+    "ex": [
+      ["We hung a wooden tire swing from the old backyard tree.", "我们在后院的老大树上挂了一个木板秋千。"],
+      ["On hot days, everyone loves resting in the cool shade of a tree.", "天热的时候，大家都喜欢在大树凉爽的树荫下歇息。"]
+    ]
+  },
+  {
+    "w": "branch",
+    "p": "/brɑːntʃ/",
+    "pos": "n.",
+    "zh": "树枝",
+    "e": "🌿",
+    "cat": "nature",
+    "grade": 4,
+    "ex": [
+      ["Two little robins perched side by side on a flowering peach branch.", "两只小知更鸟并排停在开满花的桃树枝上。"],
+      ["Heavy snow bent the low evergreen branch almost down to the porch.", "厚厚的积雪把低矮的常青树枝压得几乎垂到了门廊上。"]
+    ]
+  },
+  {
+    "w": "trunk",
+    "p": "/trʌŋk/",
+    "pos": "n.",
+    "zh": "树干",
+    "e": "🌲",
+    "cat": "nature",
+    "grade": 4,
+    "ex": [
+      ["Four children holding hands could barely wrap around that ancient tree trunk.", "四个小朋友手拉手都差点抱不住那根古老的大树干。"],
+      ["Little black ants marched in a neat line up the rough trunk.", "小黑蚂蚁排着整齐的队伍沿着粗糙的树干往上爬。"]
+    ]
+  },
+  {
+    "w": "root",
+    "p": "/ruːt/",
+    "pos": "n.",
+    "zh": "树根；根部",
+    "e": "🌱",
+    "cat": "nature",
+    "grade": 4,
+    "ex": [
+      ["Deep roots hold tall trees steady even when strong winds howl.", "哪怕狂风呼啸，深扎的树根也能稳稳托住高大的树木。"],
+      ["Carrots and sweet potatoes are actually yummy roots that grow underground.", "胡萝卜和红薯其实都是长在地底下的美味植物根部。"]
+    ]
+  },
+  {
+    "w": "leaf",
+    "p": "/liːf/",
+    "pos": "n.",
+    "zh": "叶子；树叶",
+    "e": "🍁",
+    "cat": "nature",
+    "grade": 2,
+    "ex": [
+      ["A tiny red ladybug rested calmly on a dew-covered green leaf.", "一只小小的红瓢虫安安静静地停在沾满露珠的绿叶上。"],
+      ["Lily pressed a crisp yellow leaf inside her storybook as a bookmark.", "莉莉把一片平整的黄树叶夹进故事书里当书签。"]
+    ]
+  },
+  {
+    "w": "flower",
+    "p": "/ˈflaʊə/",
+    "pos": "n.",
+    "zh": "花；花朵",
+    "e": "🌸",
+    "cat": "nature",
+    "grade": 1,
+    "ex": [
+      ["Fuzzy bumblebees buzzed happily from one bright flower to another.", "毛茸茸的大黄蜂在一朵朵鲜艳的花朵间嗡嗡飞舞。"],
+      ["I picked a fragrant purple flower from Mom's windowsill box for Teacher's Day.", "教师节那天，我从妈妈窗台的花箱里摘了一朵芬芳的紫花。"]
+    ]
+  },
+  {
+    "w": "rose",
+    "p": "/rəʊz/",
+    "pos": "n.",
+    "zh": "玫瑰；蔷薇",
+    "e": "🌹",
+    "cat": "nature",
+    "grade": 3,
+    "ex": [
+      ["A velvety red rose bloomed beside our front gate this morning.", "今天早上，一朵天鹅绒般的红玫瑰在我们家大门旁绽放了。"],
+      ["Smell this pink rose gently—it smells just like sweet summer honey.", "轻轻闻闻这朵粉玫瑰，香得就像夏天的甜蜜蜂蜜。"]
+    ]
+  },
+  {
+    "w": "lily",
+    "p": "/ˈlɪli/",
+    "pos": "n.",
+    "zh": "百合花",
+    "e": "💐",
+    "cat": "nature",
+    "grade": 4,
+    "ex": [
+      ["A tall white lily filled our living room with a clean sweet scent.", "一枝高挑的白百合让我们的客厅充满了清甜的香气。"],
+      ["Yellow pollen dusted my nose when I leaned too close to the lily.", "我凑得离百合花太近，结果鼻尖上沾了点黄花粉。"]
+    ]
+  },
+  {
+    "w": "tulip",
+    "p": "/ˈtjuːlɪp/",
+    "pos": "n.",
+    "zh": "郁金香",
+    "e": "🌷",
+    "cat": "nature",
+    "grade": 4,
+    "ex": [
+      ["Each bright red tulip stood straight like a cheerful little teacup.", "每一朵鲜红的郁金香都笔直挺立，像一只开心的小茶杯。"],
+      ["The city park planted rows of orange and yellow tulips for spring.", "城市公园为春天种下了一排排橙色和黄色的郁金香。"]
+    ]
+  },
+  {
+    "w": "sunflower",
+    "p": "/ˈsʌnflaʊə/",
+    "pos": "n.",
+    "zh": "向日葵",
+    "e": "🌻",
+    "cat": "nature",
+    "grade": 3,
+    "ex": [
+      ["Our giant sunflower grew taller than my dad by the end of July!", "到了七月底，我们种的大向日葵长得比我爸爸还高！"],
+      ["Young sunflowers turn their sunny faces slowly to follow the daylight.", "嫩生生的向日葵会慢慢转动笑脸，追随着阳光。"]
+    ]
+  },
+  {
+    "w": "daisy",
+    "p": "/ˈdeɪzi/",
+    "pos": "n.",
+    "zh": "雏菊",
+    "e": "🌼",
+    "cat": "nature",
+    "grade": 4,
+    "ex": [
+      ["Ella wove a crown of tiny white daisies during our park picnic.", "在公园野餐时，艾拉用小白雏菊编了一顶花冠。"],
+      ["Cheerful daisies opened their petals as soon as the morning sun appeared.", "晨阳一露脸，活泼的雏菊就展开了花瓣。"]
+    ]
+  },
+  {
+    "w": "lotus",
+    "p": "/ˈləʊtəs/",
+    "pos": "n.",
+    "zh": "荷花；莲花",
+    "e": "🪷",
+    "cat": "nature",
+    "grade": 4,
+    "ex": [
+      ["Pink lotus blossoms rose gracefully above round green leaves in July.", "七月里，粉红的荷花从圆圆的绿荷叶间亭亭玉立。"],
+      ["Crystal raindrops rolled like pearls across the wide lotus leaf.", "晶莹的雨滴像珍珠一样在宽大的荷叶上滚来滚去。"]
+    ]
+  },
+  {
+    "w": "grass",
+    "p": "/ɡrɑːs/",
+    "pos": "n.",
+    "zh": "草；青草",
+    "e": "🌱",
+    "cat": "nature",
+    "grade": 2,
+    "ex": [
+      ["Freshly cut grass smells so clean after a sunny Saturday morning.", "晴朗的周六上午，刚修剪完的青草闻起来格外清爽。"],
+      ["Grasshoppers hid effortlessly inside the tall green grass by the fence.", "小蚱蜢轻轻松松地躲在栅栏边高高的绿草里。"]
+    ]
+  },
+  {
+    "w": "bush",
+    "p": "/bʊʃ/",
+    "pos": "n.",
+    "zh": "灌木；矮树丛",
+    "e": "🫐",
+    "cat": "nature",
+    "grade": 4,
+    "ex": [
+      ["A curious hedgehog waddled slowly out from behind the berry bush.", "一只好奇的小刺猬慢吞吞地从浆果灌木丛后面摇摆着走了出来。"],
+      ["Bluebirds love hiding their tiny twig nests inside a thick bush.", "蓝知更鸟喜欢把小小的树枝窝藏在茂密的灌木丛里。"]
+    ]
+  },
+  {
+    "w": "bamboo",
+    "p": "/ˌbæmˈbuː/",
+    "pos": "n.",
+    "zh": "竹子",
+    "e": "🎋",
+    "cat": "nature",
+    "grade": 3,
+    "ex": [
+      ["Giant pandas munch crunchy green bamboo shoots all afternoon.", "大熊猫整个下午都在咔嚓咔嚓地啃着脆嫩的绿竹笋。"],
+      ["Tall hollow bamboo stalks sway gracefully when the mountain breeze blows.", "山风吹过时，高大中空的竹竿优雅地随风摇摆。"]
+    ]
+  },
+  {
+    "w": "cactus",
+    "p": "/ˈkæktəs/",
+    "pos": "n.",
+    "zh": "仙人掌",
+    "e": "🌵",
+    "cat": "nature",
+    "grade": 4,
+    "ex": [
+      ["A desert cactus stores precious rainwater inside its thick green stem.", "沙漠里的仙人掌把珍贵的雨水储存在它厚实的绿茎里。"],
+      ["I keep a cute miniature cactus in a striped cup on my desk.", "我在书桌上的条纹小杯子里养了一盆可爱的迷你仙人掌。"]
+    ]
+  },
+  {
+    "w": "moss",
+    "p": "/mɒs/",
+    "pos": "n.",
+    "zh": "青苔；苔藓",
+    "e": "🟢",
+    "cat": "nature",
+    "grade": 5,
+    "ex": [
+      ["Soft green moss grew like a velvet carpet over the shady stone steps.", "柔软的绿青苔像天鹅绒地毯一样长在阴凉的石阶上。"],
+      ["Be careful near the waterfall because wet moss can be slippery.", "靠近瀑布时要小心，因为湿漉漉的青苔可能会很滑。"]
+    ]
+  },
+  {
+    "w": "seed",
+    "p": "/siːd/",
+    "pos": "n.",
+    "zh": "种子",
+    "e": "🌰",
+    "cat": "nature",
+    "grade": 3,
+    "ex": [
+      ["Each tiny tomato seed holds a whole sleeping plant inside.", "每一粒小小的番茄种子里面都沉睡着一整棵植物。"],
+      ["Dandelion seeds float away like little white parachutes in the breeze.", "蒲公英的种子乘着微风，像白色的小降落伞一样飘向远方。"]
+    ]
+  },
+  {
+    "w": "bud",
+    "p": "/bʌd/",
+    "pos": "n.",
+    "zh": "花蕾；嫩芽",
+    "e": "🌷",
+    "cat": "nature",
+    "grade": 5,
+    "ex": [
+      ["Every morning I check the tiny pink bud on our balcony to see if it opened.", "每天早上我都去看看阳台上那颗粉红的小花蕾开了没有。"],
+      ["Tight green buds appeared on the apple twigs right after the snow melted.", "积雪刚一融化，苹果树枝头就冒出了紧实的小绿芽。"]
+    ]
+  },
+  {
+    "w": "petal",
+    "p": "/ˈpetl/",
+    "pos": "n.",
+    "zh": "花瓣",
+    "e": "🌸",
+    "cat": "nature",
+    "grade": 5,
+    "ex": [
+      ["Pink cherry petals drifted down like warm spring snowflakes.", "粉红的樱花花瓣像温暖的春雪一样纷纷扬扬地飘落。"],
+      ["Look closely at this lily petal—it has tiny purple freckles inside!", "仔细瞧瞧这片百合花瓣，里面还有小小的紫色斑点呢！"]
+    ]
+  },
+  {
+    "w": "thorn",
+    "p": "/θɔːn/",
+    "pos": "n.",
+    "zh": "刺；荆棘",
+    "e": "🌹",
+    "cat": "nature",
+    "grade": 5,
+    "ex": [
+      ["Watch your fingers when trimming roses, because a sharp thorn can prick!", "修剪玫瑰时小心手指，锋利的刺可是会扎人的！"],
+      ["Sharp thorns help wild blackberry bushes protect their juicy fruit.", "尖尖的刺能帮助野生黑莓灌木保护自己多汁的果实。"]
+    ]
+  },
+  {
+    "w": "pine",
+    "p": "/paɪn/",
+    "pos": "n.",
+    "zh": "松树",
+    "e": "🌲",
+    "cat": "nature",
+    "grade": 4,
+    "ex": [
+      ["Even in snowy January, the sturdy pine stays bright green all winter.", "即使在白雪皑皑的一月，挺拔的松树也整个冬天保持翠绿。"],
+      ["We gathered brown pinecones beneath the tall pine trees for holiday crafts.", "我们在高大的松树下捡了棕色的松果来做节日手工。"]
+    ]
+  },
+  {
+    "w": "oak",
+    "p": "/əʊk/",
+    "pos": "n.",
+    "zh": "橡树",
+    "e": "🌳",
+    "cat": "nature",
+    "grade": 5,
+    "ex": [
+      ["A mighty oak tree grew in the village square for over two hundred years.", "一棵雄伟的橡树在村庄广场上生长了两百多年。"],
+      ["Every fall, shiny brown acorns drop down from the spreading oak.", "每年秋天，亮棕色的橡果就会从枝繁叶茂的橡树上掉下来。"]
+    ]
+  },
+  {
+    "w": "willow",
+    "p": "/ˈwɪləʊ/",
+    "pos": "n.",
+    "zh": "柳树",
+    "e": "🌿",
+    "cat": "nature",
+    "grade": 5,
+    "ex": [
+      ["Long slender branches of the willow dipped gently toward the park lake.", "柳树细长的枝条轻轻垂向公园的湖面。"],
+      ["In early spring, soft willow ribbons turn pale green first along the riverbank.", "早春时节，河岸边柔软的柳条最先泛起淡绿色。"]
+    ]
+  },
+  {
+    "w": "maple",
+    "p": "/ˈmeɪpl/",
+    "pos": "n.",
+    "zh": "枫树",
+    "e": "🍁",
+    "cat": "nature",
+    "grade": 5,
+    "ex": [
+      ["Each October, the maple outside our school glows fiery orange and red.", "每年十月，我们学校门外的枫树都会红橙似火。"],
+      ["Sweet maple syrup tastes delicious poured over warm weekend pancakes.", "香甜的枫糖浆淋在周末热乎乎的松饼上美味极了。"]
+    ]
+  },
+  {
+    "w": "palm",
+    "p": "/pɑːm/",
+    "pos": "n.",
+    "zh": "棕榈树",
+    "e": "🌴",
+    "cat": "nature",
+    "grade": 5,
+    "ex": [
+      ["Tall coconut palms leaned over the sunny white sands of Hainan.", "高大的椰子棕榈树斜倚在海南阳光明媚的白沙滩上。"],
+      ["Wide fan-shaped palm leaves rustled loudly in the warm seaside breeze.", "宽大的扇形棕榈叶在温暖的海风中哗哗作响。"]
+    ]
+  },
+  {
+    "w": "vine",
+    "p": "/vaɪn/",
+    "pos": "n.",
+    "zh": "藤；藤蔓",
+    "e": "🍇",
+    "cat": "nature",
+    "grade": 5,
+    "ex": [
+      ["Sweet purple grapes hung in heavy bunches along Grandpa's garden vine.", "甜甜的紫葡萄一串串沉甸甸地挂在爷爷花园的藤蔓上。"],
+      ["Curly green pumpkin vines crept right across the sunny vegetable patch.", "卷曲的绿色南瓜藤一直爬过了阳光充足的菜地。"]
+    ]
+  },
+  {
+    "w": "herb",
+    "p": "/hɜːb/",
+    "pos": "n.",
+    "zh": "香草；草本植物",
+    "e": "🌿",
+    "cat": "nature",
+    "grade": 6,
+    "ex": [
+      ["Mint is my favorite kitchen herb because its leaves smell cool and fresh.", "薄荷是我最喜欢的厨房香草，因为它的叶子闻起来清凉又提神。"],
+      ["Mom snipped a fresh green herb from her balcony pot to sprinkle on soup.", "妈妈从阳台的盆栽里剪了一点新鲜香草撒在汤里。"]
+    ]
+  },
+  {
+    "w": "weed",
+    "p": "/wiːd/",
+    "pos": "n.",
+    "zh": "杂草；野草",
+    "e": "🌾",
+    "cat": "nature",
+    "grade": 5,
+    "ex": [
+      ["We put on gardening gloves and pulled every stubborn weed from the flowerbed.", "我们戴上园艺手套，把花坛里每一棵顽固的杂草都拔掉了。"],
+      ["A tiny yellow weed even managed to sprout between two sidewalk bricks.", "一棵黄色小野草居然从两块人行道地砖的缝隙里钻了出来。"]
+    ]
+  },
+  {
+    "w": "garden",
+    "p": "/ˈɡɑːdn/",
+    "pos": "n.",
+    "zh": "花园；菜园",
+    "e": "🏡",
+    "cat": "nature",
+    "grade": 2,
+    "ex": [
+      ["Grandma's backyard garden bursts with red tomatoes, strawberries, and roses.", "奶奶的后院花园里长满了红番茄、草莓和玫瑰花。"],
+      ["Every evening I help water the thirsty marigolds in our little garden.", "每天傍晚我都会帮忙给小花园里口渴的万寿菊浇水。"]
+    ]
+  },
+  {
+    "w": "park",
+    "p": "/pɑːk/",
+    "pos": "n.",
+    "zh": "公园",
+    "e": "🏞️",
+    "cat": "nature",
+    "grade": 1,
+    "ex": [
+      ["Families spread checkered blankets under the shade trees at the park.", "一家家人在公园的大树荫下铺开了格子野餐垫。"],
+      ["After school, we met at the neighborhood park to practice roller-skating.", "放学后，我们在小区公园集合练习轮滑。"]
+    ]
+  },
+  {
+    "w": "farm",
+    "p": "/fɑːm/",
+    "pos": "n.",
+    "zh": "农场",
+    "e": "🚜",
+    "cat": "nature",
+    "grade": 2,
+    "ex": [
+      ["On our autumn class trip to the farm, we fed crunchy carrots to bunnies.", "秋天班级去农场秋游时，我们给小兔子喂了脆脆的胡萝卜。"],
+      ["Bright orange pumpkins ripened in neat rows across Uncle Joe's farm.", "亮橙色的大南瓜在乔叔叔的农场里排着整齐的队伍成熟了。"]
+    ]
+  },
+  {
+    "w": "fence",
+    "p": "/fens/",
+    "pos": "n.",
+    "zh": "栅栏；篱笆",
+    "e": "🚧",
+    "cat": "nature",
+    "grade": 4,
+    "ex": [
+      ["Morning glories climbed all the way up our white wooden garden fence.", "牵牛花一路爬上了我们家白色的木头花园栅栏。"],
+      ["A curious calf poked its wet nose through the farm fence to say hello.", "一头好奇的小牛把湿漉漉的鼻子探过农场篱笆跟我们打招呼。"]
+    ]
+  },
+  {
+    "w": "path",
+    "p": "/pɑːθ/",
+    "pos": "n.",
+    "zh": "小路；小径",
+    "e": "🛤️",
+    "cat": "nature",
+    "grade": 3,
+    "ex": [
+      ["Follow the winding pebble path to reach the hidden duck pond.", "沿着这条蜿蜒的鹅卵石小路走，就能找到藏起来的鸭子池塘。"],
+      ["Sunlight dappled the mossy forest path like golden stepping-stones.", "阳光透过树叶洒在长满青苔的林间小路上，像金色的垫脚石。"]
+    ]
+  },
+  {
+    "w": "trail",
+    "p": "/treɪl/",
+    "pos": "n.",
+    "zh": "山径；足迹",
+    "e": "🥾",
+    "cat": "nature",
+    "grade": 5,
+    "ex": [
+      ["Painted yellow arrows on the trees guided us safely along the mountain trail.", "树上画着的黄色箭头指引着我们安全走过这条山径。"],
+      ["A shiny snail left a silvery trail across the damp garden stone.", "一只亮晶晶的小蜗牛在潮湿的花园石头上留下了一条银色的足迹。"]
+    ]
+  },
+  {
+    "w": "bridge",
+    "p": "/brɪdʒ/",
+    "pos": "n.",
+    "zh": "桥；桥梁",
+    "e": "🌉",
+    "cat": "nature",
+    "grade": 3,
+    "ex": [
+      ["We leaned over the wooden bridge to watch minnows dart beneath us.", "我们趴在木桥栏杆上，看着小鱼在我们脚下嗖嗖地游来游去。"],
+      ["At night, golden lamps light up the grand cable bridge over the bay.", "夜晚，金色的灯光照亮了海湾上雄伟的斜拉桥。"]
+    ]
+  },
+  {
+    "w": "horizon",
+    "p": "/həˈraɪzn/",
+    "pos": "n.",
+    "zh": "地平线；海平线",
+    "e": "🌅",
+    "cat": "nature",
+    "grade": 6,
+    "ex": [
+      ["A tiny white sailboat slowly vanished over the distant blue horizon.", "一艘小小的白帆船缓缓消失在远方蓝色的海平线上。"],
+      ["Pink clouds stretched endlessly along the bright morning horizon.", "粉红色的云彩沿着明亮的清晨地平线无边无际地铺展开来。"]
+    ]
+  },
+  {
+    "w": "sunrise",
+    "p": "/ˈsʌnraɪz/",
+    "pos": "n.",
+    "zh": "日出；黎明",
+    "e": "🌄",
+    "cat": "nature",
+    "grade": 4,
+    "ex": [
+      ["We woke up early at the beach to watch the glowing orange sunrise.", "我们在海边起了个大早，观看灿烂的橙色日出。"],
+      ["Roosters crow loudly around the countryside right at sunrise.", "日出时分，乡间的公鸡都会响亮地喔喔啼叫。"]
+    ]
+  },
+  {
+    "w": "sunset",
+    "p": "/ˈsʌnset/",
+    "pos": "n.",
+    "zh": "日落；晚霞",
+    "e": "🌇",
+    "cat": "nature",
+    "grade": 4,
+    "ex": [
+      ["The evening sunset painted the quiet lake with ribbons of peach and gold.", "傍晚的日落给平静的湖面涂上了蜜桃色与金色的彩带。"],
+      ["We packed up our picnic basket just as the sunset faded into twilight.", "就在日落渐渐融入暮色时，我们收拾好了野餐篮。"]
+    ]
+  }
+]

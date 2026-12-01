@@ -1,0 +1,1432 @@
+[
+  {
+    "w": "sport",
+    "p": "/spɔːrt/",
+    "pos": "n.",
+    "zh": "运动；体育",
+    "e": "🏅",
+    "cat": "sports",
+    "grade": 2,
+    "ex": [
+      ["Playing a team sport helps us make new friends quickly.", "参加团队运动能帮我们很快交到新朋友。"],
+      ["What outdoor sport do you enjoy most on sunny weekends?", "晴朗的周末你最喜欢哪项户外运动？"]
+    ]
+  },
+  {
+    "w": "game",
+    "p": "/ɡeɪm/",
+    "pos": "n.",
+    "zh": "游戏；比赛",
+    "e": "🎮",
+    "cat": "sports",
+    "grade": 1,
+    "ex": [
+      ["Our class invented a funny word game during the rainy break.", "下雨的课间，我们班发明了一个有趣的猜词游戏。"],
+      ["The whole school cheered loudly during the final basketball game.", "最后一场篮球赛时，全校同学都在大声加油。"]
+    ]
+  },
+  {
+    "w": "match",
+    "p": "/mætʃ/",
+    "pos": "n.",
+    "zh": "比赛；竞赛",
+    "e": "🏟️",
+    "cat": "sports",
+    "grade": 3,
+    "ex": [
+      ["My cousin won his first tennis match on Saturday morning.", "我表哥周六早上赢了他的第一场网球比赛。"],
+      ["Both teams shook hands warmly after the exciting match ended.", "精彩的比赛结束后，两支队伍热情地握了手。"]
+    ]
+  },
+  {
+    "w": "race",
+    "p": "/reɪs/",
+    "pos": "n.",
+    "zh": "赛跑；竞速",
+    "e": "🏁",
+    "cat": "sports",
+    "grade": 3,
+    "ex": [
+      ["Mia sprinted like the wind and finished first in the short race.", "米娅像风一样冲刺，在短跑比赛中得了第一名。"],
+      ["The paper boats drifted side by side in our bathtub race.", "纸船在我们的浴缸赛艇里并排漂行。"]
+    ]
+  },
+  {
+    "w": "contest",
+    "p": "/ˈkɒntest/",
+    "pos": "n.",
+    "zh": "竞赛；比赛",
+    "e": "🎖️",
+    "cat": "sports",
+    "grade": 5,
+    "ex": [
+      ["Leo entered the autumn drawing contest with a bright picture of space.", "利奥带着一幅绚丽的太空画参加了秋季绘画比赛。"],
+      ["Every singer felt a little nervous before the talent contest began.", "才艺大赛开始前，每位小歌手都感到有点紧张。"]
+    ]
+  },
+  {
+    "w": "player",
+    "p": "/ˈpleɪər/",
+    "pos": "n.",
+    "zh": "运动员；选手",
+    "e": "🏃",
+    "cat": "sports",
+    "grade": 3,
+    "ex": [
+      ["The youngest player on the field passed the ball with great skill.", "球场上年纪最小的队员技术娴熟地传出了球。"],
+      ["Each player drank cold water and rested under the shady tree.", "每位选手都喝了凉水，在阴凉的树下休息。"]
+    ]
+  },
+  {
+    "w": "athlete",
+    "p": "/ˈæθliːt/",
+    "pos": "n.",
+    "zh": "运动员；体育健儿",
+    "e": "🤸",
+    "cat": "sports",
+    "grade": 5,
+    "ex": [
+      ["A dedicated athlete practices every morning, even in chilly weather.", "敬业的运动员每天清晨都会训练，即使在寒冷的天气里也是如此。"],
+      ["Hundreds of young athletes marched proudly into the bright stadium.", "数百名年轻运动员自豪地列队走进明亮的体育场。"]
+    ]
+  },
+  {
+    "w": "champion",
+    "p": "/ˈtʃæmpiən/",
+    "pos": "n.",
+    "zh": "冠军",
+    "e": "👑",
+    "cat": "sports",
+    "grade": 5,
+    "ex": [
+      ["Our neighborhood chess champion taught me three clever opening moves.", "我们小区的国际象棋冠军教了我三招聪明的开局走法。"],
+      ["The crowd clapped wildly as the swimming champion waved from the podium.", "当游泳冠军在领奖台上挥手时，观众们热烈鼓掌。"]
+    ]
+  },
+  {
+    "w": "winner",
+    "p": "/ˈwɪnər/",
+    "pos": "n.",
+    "zh": "获胜者；赢家",
+    "e": "🎉",
+    "cat": "sports",
+    "grade": 3,
+    "ex": [
+      ["The winner of the spelling bee received a golden sticker book.", "拼写比赛的获胜者得到了一本金色贴纸书。"],
+      ["Everyone smiled because having fun together makes every kid a winner.", "大家都笑了，因为一起玩得开心让每个孩子都是赢家。"]
+    ]
+  },
+  {
+    "w": "loser",
+    "p": "/ˈluːzər/",
+    "pos": "n.",
+    "zh": "失败者；输家",
+    "e": "🤝",
+    "cat": "sports",
+    "grade": 4,
+    "ex": [
+      ["A brave loser never gives up and tries even harder next time.", "勇敢的失败者从不放弃，下次会更加努力。"],
+      ["We never tease the loser after a board game at home.", "在家里玩完桌游后，我们从不嘲笑输了的人。"]
+    ]
+  },
+  {
+    "w": "fan",
+    "p": "/fæn/",
+    "pos": "n.",
+    "zh": "球迷；粉丝",
+    "e": "📣",
+    "cat": "sports",
+    "grade": 3,
+    "ex": [
+      ["My grandpa is a huge fan of the local red football team.", "我爷爷是本地红队足球队的铁杆球迷。"],
+      ["Excited fans waved colorful flags from the top row of seats.", "激动的球迷们从最高一排座位上挥舞着彩旗。"]
+    ]
+  },
+  {
+    "w": "goal",
+    "p": "/ɡoʊl/",
+    "pos": "n.",
+    "zh": "球门；进球",
+    "e": "🥅",
+    "cat": "sports",
+    "grade": 4,
+    "ex": [
+      ["Sam kicked the ball cleanly into the corner of the goal.", "山姆干脆利落地把球踢进了球门死角。"],
+      ["The clever goalkeeper jumped high to stop a tricky second goal.", "机灵的守门员高高跃起，扑出了一个刁钻的第二个进球。"]
+    ]
+  },
+  {
+    "w": "point",
+    "p": "/pɔɪnt/",
+    "pos": "n.",
+    "zh": "分数；得分",
+    "e": "💯",
+    "cat": "sports",
+    "grade": 4,
+    "ex": [
+      ["One more lucky point will tie the quiz right before the bell!", "再拿一个幸运得分，就能在响铃前把问答赛追平啦！"],
+      ["Our blue team earned ten extra points for clean teamwork.", "我们蓝队因为默契的团队合作赢得了十分加分。"]
+    ]
+  },
+  {
+    "w": "foul",
+    "p": "/faʊl/",
+    "pos": "n.",
+    "zh": "犯规",
+    "e": "🟥",
+    "cat": "sports",
+    "grade": 6,
+    "ex": [
+      ["The referee stopped the clock right away after a pushing foul.", "发生推人犯规后，裁判立刻按停了计时器。"],
+      ["Careful defenders learn how to steal the ball without making a foul.", "细心的防守队员学会了如何在不犯规的情况下断球。"]
+    ]
+  },
+  {
+    "w": "victory",
+    "p": "/ˈvɪktəri/",
+    "pos": "n.",
+    "zh": "胜利",
+    "e": "✌️",
+    "cat": "sports",
+    "grade": 6,
+    "ex": [
+      ["We celebrated our hard-earned victory with cold watermelon slices.", "我们用冰凉的西瓜片庆祝来之不易的胜利。"],
+      ["Kindness and steady practice led the junior team to a sweet victory.", "友善和坚持不懈的练习带领少年队走向了甜蜜的胜利。"]
+    ]
+  },
+  {
+    "w": "ball",
+    "p": "/bɔːl/",
+    "pos": "n.",
+    "zh": "球",
+    "e": "⚽",
+    "cat": "sports",
+    "grade": 1,
+    "ex": [
+      ["The shiny rubber ball bounced twice and rolled under the bench.", "亮闪闪的皮球弹了两下，滚到了长椅下面。"],
+      ["Toss the beach ball gently so your little sister can catch it.", "轻轻地把沙滩球抛过去，这样你妹妹就能接住它。"]
+    ]
+  },
+  {
+    "w": "football",
+    "p": "/ˈfʊtbɔːl/",
+    "pos": "n.",
+    "zh": "足球",
+    "e": "🏈",
+    "cat": "sports",
+    "grade": 2,
+    "ex": [
+      ["After homework, the twins love kicking a football on the green lawn.", "写完作业后，双胞胎喜欢在绿草坪上踢足球。"],
+      ["Muddy boots showed how hard they played football in the drizzle.", "沾满泥巴的球鞋说明他们在细雨里踢球有多投入。"]
+    ]
+  },
+  {
+    "w": "soccer",
+    "p": "/ˈsɒkər/",
+    "pos": "n.",
+    "zh": "英式足球",
+    "e": "⚽",
+    "cat": "sports",
+    "grade": 3,
+    "ex": [
+      ["Emma joined the girls' soccer club and got her own striped jersey.", "艾玛加入了女子足球俱乐部，拿到了属于自己的条纹球衣。"],
+      ["We drew chalk lines on the yard for an afternoon soccer game.", "我们在院子里用粉笔画好界线，准备下午踢一场足球赛。"]
+    ]
+  },
+  {
+    "w": "basketball",
+    "p": "/ˈbæskɪtbɔːl/",
+    "pos": "n.",
+    "zh": "篮球",
+    "e": "🏀",
+    "cat": "sports",
+    "grade": 2,
+    "ex": [
+      ["Can you spin a basketball on one fingertip for five full seconds?", "你能用一根指尖把篮球转上整整五秒钟吗？"],
+      ["Our tall uncle showed us how to dribble a basketball smoothly.", "高个子叔叔教我们怎样流畅地运篮球。"]
+    ]
+  },
+  {
+    "w": "volleyball",
+    "p": "/ˈvɒlibɔːl/",
+    "pos": "n.",
+    "zh": "排球",
+    "e": "🏐",
+    "cat": "sports",
+    "grade": 4,
+    "ex": [
+      ["We played barefoot volleyball on the warm golden sand all afternoon.", "我们整个下午都光着脚在暖暖的金沙滩上打排球。"],
+      ["Nora leaped up and tapped the soft volleyball cleanly over the top.", "诺拉高高跳起，把软排球利落地拍过了网顶。"]
+    ]
+  },
+  {
+    "w": "baseball",
+    "p": "/ˈbeɪsbɔːl/",
+    "pos": "n.",
+    "zh": "棒球",
+    "e": "⚾",
+    "cat": "sports",
+    "grade": 4,
+    "ex": [
+      ["Dad caught the fast baseball inside his big brown leather glove.", "爸爸用他棕色的大皮手套接住了飞快的棒球。"],
+      ["Tom wears his lucky blue cap to every weekend baseball practice.", "汤姆每次周末去练棒球都要戴上他的幸运蓝帽子。"]
+    ]
+  },
+  {
+    "w": "tennis",
+    "p": "/ˈtenɪs/",
+    "pos": "n.",
+    "zh": "网球",
+    "e": "🎾",
+    "cat": "sports",
+    "grade": 3,
+    "ex": [
+      ["A fuzzy yellow tennis ball flew right over the garden fence.", "一颗毛茸茸的黄色网球径直飞过了花园篱笆。"],
+      ["My older sister takes tennis lessons every Tuesday after school.", "我姐姐每周二放学后都会去上网球课。"]
+    ]
+  },
+  {
+    "w": "badminton",
+    "p": "/ˈbædmɪntən/",
+    "pos": "n.",
+    "zh": "羽毛球",
+    "e": "🏸",
+    "cat": "sports",
+    "grade": 4,
+    "ex": [
+      ["When the evening breeze stops, badminton is our favorite backyard activity.", "傍晚微风停歇时，打羽毛球是我们最喜欢的后院活动。"],
+      ["The white shuttlecock sailed back and forth across our badminton game.", "白色的羽毛球在我们的对打中来回飞舞。"]
+    ]
+  },
+  {
+    "w": "ping-pong",
+    "p": "/ˈpɪŋpɒŋ/",
+    "pos": "n.",
+    "zh": "乒乓球",
+    "e": "🏓",
+    "cat": "sports",
+    "grade": 2,
+    "ex": [
+      ["Grandpa still beats everyone in our family at fast ping-pong.", "在快节奏的乒乓球比赛里，爷爷依然能打败我们全家人。"],
+      ["The tiny orange ping-pong ball clicked briskly across the blue table.", "橘色的小乒乓球在蓝色球桌上发出清脆轻快的弹跳声。"]
+    ]
+  },
+  {
+    "w": "golf",
+    "p": "/ɡɒlf/",
+    "pos": "n.",
+    "zh": "高尔夫球",
+    "e": "⛳",
+    "cat": "sports",
+    "grade": 5,
+    "ex": [
+      ["We tried mini golf on holiday and laughed at the tiny windmill.", "假期里我们玩了迷你高尔夫，对着小风车障碍哈哈大笑。"],
+      ["In golf, players walk across wide green hills aiming for small holes.", "打高尔夫时，球手走过宽阔的绿草坡，瞄准小小的球洞。"]
+    ]
+  },
+  {
+    "w": "hockey",
+    "p": "/ˈhɒki/",
+    "pos": "n.",
+    "zh": "曲棍球；冰球",
+    "e": "🏒",
+    "cat": "sports",
+    "grade": 5,
+    "ex": [
+      ["In winter, Canadian kids love playing ice hockey on frozen ponds.", "冬天，加拿大的孩子们喜欢在结冰的池塘上打冰球。"],
+      ["He wore a sturdy helmet and thick pads for his hockey game.", "他戴上结实的头盔、穿好厚护具去参加冰球赛。"]
+    ]
+  },
+  {
+    "w": "bowling",
+    "p": "/ˈboʊlɪŋ/",
+    "pos": "n.",
+    "zh": "保龄球",
+    "e": "🎳",
+    "cat": "sports",
+    "grade": 5,
+    "ex": [
+      ["All ten white pins crashed down on my very first bowling turn!", "我第一次打保龄球，就把十个白色球瓶全都撞倒了！"],
+      ["We rented funny two-color shoes at the cozy bowling alley.", "我们在热闹舒适的保龄球馆租了有趣的双色球鞋。"]
+    ]
+  },
+  {
+    "w": "dodgeball",
+    "p": "/ˈdɒdʒbɔːl/",
+    "pos": "n.",
+    "zh": "躲避球",
+    "e": "🤾",
+    "cat": "sports",
+    "grade": 5,
+    "ex": [
+      ["Quick feet and sharp eyes help you stay in a dodgeball round.", "敏捷的脚步和敏锐的目光能帮你在躲避球回合中留到最后。"],
+      ["Our gym teacher brought out six soft foam balls for dodgeball.", "体育老师拿出六个软海绵球让我们玩躲避球。"]
+    ]
+  },
+  {
+    "w": "frisbee",
+    "p": "/ˈfrɪzbi/",
+    "pos": "n.",
+    "zh": "飞盘",
+    "e": "🥏",
+    "cat": "sports",
+    "grade": 4,
+    "ex": [
+      ["Our playful puppy leaped into the air to grab the flying frisbee.", "我们爱玩的小狗纵身跃起，叼住了空中的飞盘。"],
+      ["Give your wrist a gentle flick so the frisbee glides straight.", "轻轻甩一下手腕，飞盘就能笔直地滑翔出去。"]
+    ]
+  },
+  {
+    "w": "swimming",
+    "p": "/ˈswɪmɪŋ/",
+    "pos": "n.",
+    "zh": "游泳",
+    "e": "🏊",
+    "cat": "sports",
+    "grade": 2,
+    "ex": [
+      ["Cool swimming on a hot July afternoon makes me feel like a dolphin.", "在炎热的七月午后畅快游泳，让我感觉自己像只海豚。"],
+      ["Pack your goggles and towel before our Saturday swimming class.", "周六去上游泳课之前，记得装好泳镜和毛巾。"]
+    ]
+  },
+  {
+    "w": "skating",
+    "p": "/ˈskeɪtɪŋ/",
+    "pos": "n.",
+    "zh": "滑冰；溜冰",
+    "e": "⛸️",
+    "cat": "sports",
+    "grade": 3,
+    "ex": [
+      ["At first skating felt wobbly, but soon I glided smoothly in circles.", "一开始滑冰感觉摇摇晃晃的，但很快我就顺畅地滑起圈来。"],
+      ["Roller skating along the flat park path feels super breezy.", "沿着平坦的公园小路玩轮滑感觉超级凉爽惬意。"]
+    ]
+  },
+  {
+    "w": "skiing",
+    "p": "/ˈskiːɪŋ/",
+    "pos": "n.",
+    "zh": "滑雪",
+    "e": "⛷️",
+    "cat": "sports",
+    "grade": 4,
+    "ex": [
+      ["Fresh white snow made our family skiing trip unforgettable.", "松软的新雪让我们全家的滑雪之旅难以忘怀。"],
+      ["She learned the pizza-shape stop on her first day of skiing.", "她在滑雪第一天就学会了像披萨一样的刹车姿势。"]
+    ]
+  },
+  {
+    "w": "surfing",
+    "p": "/ˈsɜːrfɪŋ/",
+    "pos": "n.",
+    "zh": "冲浪",
+    "e": "🏄",
+    "cat": "sports",
+    "grade": 5,
+    "ex": [
+      ["Watching surfers balance on tall ocean waves made me curious about surfing.", "看冲浪手在高高的海浪上保持平衡，让我对冲浪充满了好奇。"],
+      ["Strong balance is the secret to standing up during beginner surfing.", "良好的平衡感是初学者冲浪时站起来的秘诀。"]
+    ]
+  },
+  {
+    "w": "cycling",
+    "p": "/ˈsaɪklɪŋ/",
+    "pos": "n.",
+    "zh": "骑行运动",
+    "e": "🚴",
+    "cat": "sports",
+    "grade": 5,
+    "ex": [
+      ["Sunday cycling beside the silver river is my dad's favorite exercise.", "周日沿着银亮的河畔骑行是我爸爸最喜欢的锻炼方式。"],
+      ["Always buckle your bright helmet tightly before going cycling.", "去骑行之前，一定要把亮色头盔的扣带系紧。"]
+    ]
+  },
+  {
+    "w": "hiking",
+    "p": "/ˈhaɪkɪŋ/",
+    "pos": "n.",
+    "zh": "徒步旅行；远足",
+    "e": "🥾",
+    "cat": "sports",
+    "grade": 4,
+    "ex": [
+      ["During our autumn hiking trip, we spotted three curious squirrels.", "在秋天的徒步旅行中，我们发现了三只好奇的小松鼠。"],
+      ["Comfortable boots and a full water bottle are must-haves for hiking.", "舒适的徒步鞋和装满水的水壶是远足的必备品。"]
+    ]
+  },
+  {
+    "w": "camping",
+    "p": "/ˈkæmpɪŋ/",
+    "pos": "n.",
+    "zh": "露营",
+    "e": "⛺",
+    "cat": "sports",
+    "grade": 4,
+    "ex": [
+      ["While camping in the valley, we counted shooting stars above our tent.", "在山谷里露营时，我们在帐篷外数着划过夜空的流星。"],
+      ["Mom packed cozy sleeping bags and a lantern for weekend camping.", "妈妈为周末露营装好了暖和的睡袋和一盏露营灯。"]
+    ]
+  },
+  {
+    "w": "fishing",
+    "p": "/ˈfɪʃɪŋ/",
+    "pos": "n.",
+    "zh": "钓鱼",
+    "e": "🎣",
+    "cat": "sports",
+    "grade": 3,
+    "ex": [
+      ["Quiet morning fishing by the misty lake teaches us to be patient.", "清晨在薄雾缭绕的湖边安静钓鱼教会了我们要有耐心。"],
+      ["Grandpa showed me how to tie a hook before we went fishing.", "去钓鱼前，爷爷教我怎样把鱼钩系好。"]
+    ]
+  },
+  {
+    "w": "climbing",
+    "p": "/ˈklaɪmɪŋ/",
+    "pos": "n.",
+    "zh": "攀岩；登山",
+    "e": "🧗",
+    "cat": "sports",
+    "grade": 4,
+    "ex": [
+      ["Indoor wall climbing lets kids reach the ceiling safely with a harness.", "室内攀岩能让孩子们系着安全带安全地爬到高处。"],
+      ["My hands felt strong after trying colorful rock climbing grips.", "试过五颜六色的攀岩岩点后，我觉得自己的双手很有力量。"]
+    ]
+  },
+  {
+    "w": "boxing",
+    "p": "/ˈbɒksɪŋ/",
+    "pos": "n.",
+    "zh": "拳击",
+    "e": "🥊",
+    "cat": "sports",
+    "grade": 6,
+    "ex": [
+      ["Big padded gloves protect fighters' hands during boxing practice.", "厚实的大手套能在拳击训练时保护选手的双手。"],
+      ["Jumping rope is a classic warm-up for boxing footwork.", "跳绳是练习拳击步法的经典热身运动。"]
+    ]
+  },
+  {
+    "w": "judo",
+    "p": "/ˈdʒuːdoʊ/",
+    "pos": "n.",
+    "zh": "柔道",
+    "e": "🥋",
+    "cat": "sports",
+    "grade": 6,
+    "ex": [
+      ["In judo class, students bow politely to show respect before sparring.", "在柔道课上，学员们对练前会礼貌鞠躬以示尊重。"],
+      ["Kenji earned his shiny yellow belt after six months of judo.", "健二练了六个月柔道后，获得了亮丽的黄带。"]
+    ]
+  },
+  {
+    "w": "yoga",
+    "p": "/ˈjoʊɡə/",
+    "pos": "n.",
+    "zh": "瑜伽",
+    "e": "🧘",
+    "cat": "sports",
+    "grade": 5,
+    "ex": [
+      ["We stretched like tall trees and sleepy cats during kids' yoga.", "在儿童瑜伽课上，我们像高大的树和慵懒的小猫一样舒展身体。"],
+      ["Ten minutes of calm yoga helps my body relax before bedtime.", "睡前做十分钟平静的瑜伽能帮我的身体放松下来。"]
+    ]
+  },
+  {
+    "w": "dance",
+    "p": "/dæns/",
+    "pos": "n.",
+    "zh": "舞蹈",
+    "e": "💃",
+    "cat": "sports",
+    "grade": 2,
+    "ex": [
+      ["Our class performed a cheerful ribbon dance for Children's Day.", "我们班在儿童节表演了一段欢快的彩带舞。"],
+      ["That lively folk dance made everyone clap along to the music.", "那支活泼的民族舞让大家跟着音乐拍起手来。"]
+    ]
+  },
+  {
+    "w": "ballet",
+    "p": "/bæˈleɪ/",
+    "pos": "n.",
+    "zh": "芭蕾舞",
+    "e": "🩰",
+    "cat": "sports",
+    "grade": 5,
+    "ex": [
+      ["Lily tied her pink satin slippers tightly before ballet rehearsal.", "莉莉在芭蕾彩排前把粉色缎面舞鞋系得紧紧的。"],
+      ["The graceful swans spun gently across the stage in the ballet.", "芭蕾舞剧中，优雅的天鹅们在舞台上轻盈旋转。"]
+    ]
+  },
+  {
+    "w": "marathon",
+    "p": "/ˈmærəθɒn/",
+    "pos": "n.",
+    "zh": "马拉松赛跑",
+    "e": "🏃‍♀️",
+    "cat": "sports",
+    "grade": 6,
+    "ex": [
+      ["My aunt trained all spring to finish her first city marathon.", "我阿姨整个春天都在刻苦训练，为了跑完她的第一场城市马拉松。"],
+      ["Volunteers handed out paper cups of water along the marathon route.", "志愿者们在马拉松沿途给选手递上纸杯装的饮用水。"]
+    ]
+  },
+  {
+    "w": "relay",
+    "p": "/ˈriːleɪ/",
+    "pos": "n.",
+    "zh": "接力赛",
+    "e": "⚡",
+    "cat": "sports",
+    "grade": 6,
+    "ex": [
+      ["Do not drop the wooden baton when passing it in the relay!", "在接力赛里传木头接力棒时千万别掉啦！"],
+      ["Four speedy classmates teamed up to win the grade-five relay.", "四位跑得飞快的同学组队赢得了五年级接力赛冠军。"]
+    ]
+  },
+  {
+    "w": "racket",
+    "p": "/ˈrækɪt/",
+    "pos": "n.",
+    "zh": "球拍",
+    "e": "🎾",
+    "cat": "sports",
+    "grade": 4,
+    "ex": [
+      ["Check the tight strings on your badminton racket before we start.", "开始之前，先检查一下你羽毛球拍的拍线紧不紧。"],
+      ["He swung the light racket smoothly and sent the ball soaring.", "他顺畅地挥动轻巧的球拍，把球高高打了出去。"]
+    ]
+  },
+  {
+    "w": "paddle",
+    "p": "/ˈpædl/",
+    "pos": "n.",
+    "zh": "球拍；船桨",
+    "e": "🏓",
+    "cat": "sports",
+    "grade": 5,
+    "ex": [
+      ["My red ping-pong paddle has grippy rubber on both sides.", "我的红色乒乓球拍两面都贴着防滑胶皮。"],
+      ["We dipped each wooden paddle into the stream to steer our kayak.", "我们把木桨划入溪水中，控制着皮划艇的方向。"]
+    ]
+  },
+  {
+    "w": "net",
+    "p": "/net/",
+    "pos": "n.",
+    "zh": "球网；网",
+    "e": "🥅",
+    "cat": "sports",
+    "grade": 3,
+    "ex": [
+      ["The tennis ball clipped the white top of the net and dropped in.", "网球擦过白色的球网上沿，落进了界内。"],
+      ["Everyone cheered as the soccer ball rippled the back of the net.", "足球踢进网窝、掀起球网时，大家都欢呼起来。"]
+    ]
+  },
+  {
+    "w": "hoop",
+    "p": "/huːp/",
+    "pos": "n.",
+    "zh": "篮筐；呼啦圈",
+    "e": "⭕",
+    "cat": "sports",
+    "grade": 4,
+    "ex": [
+      ["The orange basketball swished cleanly through the high metal hoop.", "橘色篮球“唰”的一声干脆利落地穿过高高的金属篮筐。"],
+      ["Can you keep a rainbow hula hoop spinning around your waist?", "你能让彩虹呼啦圈一直在腰间转个不停吗？"]
+    ]
+  },
+  {
+    "w": "court",
+    "p": "/kɔːrt/",
+    "pos": "n.",
+    "zh": "球场",
+    "e": "🏟️",
+    "cat": "sports",
+    "grade": 5,
+    "ex": [
+      ["Our school repainted the outdoor basketball court in bright blue.", "我们学校把室外篮球场重新刷成了亮蓝色。"],
+      ["Sneakers squeaked across the polished wooden court during practice.", "训练时，运动鞋在光滑的木地板球场上发出吱吱声。"]
+    ]
+  },
+  {
+    "w": "track",
+    "p": "/træk/",
+    "pos": "n.",
+    "zh": "跑道；轨道",
+    "e": "🛤️",
+    "cat": "sports",
+    "grade": 5,
+    "ex": [
+      ["Every morning our class jogs two laps around the red rubber track.", "每天早上，我们班都会绕着红色塑胶跑道慢跑两圈。"],
+      ["We snapped twenty plastic pieces together to build a toy train track.", "我们把二十块塑料拼片扣在一起，搭出了一条玩具火车轨道。"]
+    ]
+  },
+  {
+    "w": "pool",
+    "p": "/puːl/",
+    "pos": "n.",
+    "zh": "游泳池；水池",
+    "e": "🏊‍♂️",
+    "cat": "sports",
+    "grade": 3,
+    "ex": [
+      ["Sunlight sparkled like diamonds across the clear blue swimming pool.", "阳光洒在清澈蔚蓝的游泳池面上，像钻石一样闪闪发光。"],
+      ["Always walk slowly around the wet edge of the pool.", "在湿滑的泳池边一定要慢慢走。"]
+    ]
+  },
+  {
+    "w": "rink",
+    "p": "/rɪŋk/",
+    "pos": "n.",
+    "zh": "溜冰场；滑冰场",
+    "e": "🧊",
+    "cat": "sports",
+    "grade": 5,
+    "ex": [
+      ["Cheerful winter music echoed across the chilly indoor skating rink.", "欢快的冬日乐曲在凉爽的室内滑冰场里回荡。"],
+      ["A big machine smoothed the ice rink until it shone like a mirror.", "一台大机器把冰场磨平，直到冰面像镜子一样发亮。"]
+    ]
+  },
+  {
+    "w": "whistle",
+    "p": "/ˈwɪsl/",
+    "pos": "n.",
+    "zh": "口哨；哨子",
+    "e": "😗",
+    "cat": "sports",
+    "grade": 4,
+    "ex": [
+      ["Coach blew his silver whistle to gather everyone at midfield.", "教练吹响银色哨子，把大家召集到球场中央。"],
+      ["At the final whistle, teammates hugged each other and jumped for joy.", "终场哨声一响，队友们互相拥抱，高兴得跳了起来。"]
+    ]
+  },
+  {
+    "w": "toy",
+    "p": "/tɔɪ/",
+    "pos": "n.",
+    "zh": "玩具",
+    "e": "🧸",
+    "cat": "sports",
+    "grade": 1,
+    "ex": [
+      ["Please tuck every plastic toy back into the yellow bin before dinner.", "晚饭前请把每个塑料玩具都放回黄色收纳箱里。"],
+      ["The wooden wind-up toy waddled bravely across the kitchen floor.", "那个木头上弦玩具摇摇摆摆、勇敢地走过厨房地板。"]
+    ]
+  },
+  {
+    "w": "doll",
+    "p": "/dɒl/",
+    "pos": "n.",
+    "zh": "洋娃娃；玩偶",
+    "e": "🪆",
+    "cat": "sports",
+    "grade": 1,
+    "ex": [
+      ["Grandma sewed a tiny starry dress for my favorite cloth doll.", "奶奶给我最喜欢的布娃娃缝了一条小小的星空裙。"],
+      ["Inside the largest wooden nesting doll hid four smaller painted dolls.", "最大的木头套娃里面藏着四个更小的彩绘娃娃。"]
+    ]
+  },
+  {
+    "w": "teddy",
+    "p": "/ˈtedi/",
+    "pos": "n.",
+    "zh": "泰迪熊",
+    "e": "🧸",
+    "cat": "sports",
+    "grade": 1,
+    "ex": [
+      ["My fluffy brown teddy sits right beside my pillow every night.", "我毛茸茸的棕色泰迪熊每天晚上都坐在我的枕头旁边。"],
+      ["Ben packed his old teddy in his backpack for the sleepover.", "本去朋友家过夜时，把他的旧泰迪熊装进了书包里。"]
+    ]
+  },
+  {
+    "w": "puppet",
+    "p": "/ˈpʌpɪt/",
+    "pos": "n.",
+    "zh": "木偶；手偶",
+    "e": "🧦",
+    "cat": "sports",
+    "grade": 3,
+    "ex": [
+      ["We glued googly eyes onto a green sock to make a dragon puppet.", "我们在绿袜子上粘了会动的眼睛，做了一只恐龙手偶。"],
+      ["Behind the cardboard box, the clever fox puppet told funny jokes.", "在纸箱子后面，机灵的狐狸手偶讲着好笑的笑话。"]
+    ]
+  },
+  {
+    "w": "kite",
+    "p": "/kaɪt/",
+    "pos": "n.",
+    "zh": "风筝",
+    "e": "🪁",
+    "cat": "sports",
+    "grade": 1,
+    "ex": [
+      ["A long butterfly kite danced high among the puffy spring clouds.", "一只长长的蝴蝶风筝在蓬松的春云间高高起舞。"],
+      ["Hold the wooden spool tightly when the wind tugs on your kite!", "风拉动你的风筝时，可要紧紧握住木头线轴哦！"]
+    ]
+  },
+  {
+    "w": "yo-yo",
+    "p": "/ˈjoʊjoʊ/",
+    "pos": "n.",
+    "zh": "溜溜球",
+    "e": "🪀",
+    "cat": "sports",
+    "grade": 2,
+    "ex": [
+      ["My glowing red yo-yo zipped down its string and snapped right back up.", "我发光的红色溜溜球顺着绳子嗖地滑下去，又立刻弹了上来。"],
+      ["Uncle Jack amazed us by walking the dog with his shiny yo-yo.", "杰克叔叔用他亮晶晶的溜溜球表演“遛狗”招式，让我们惊叹不已。"]
+    ]
+  },
+  {
+    "w": "marble",
+    "p": "/ˈmɑːrbl/",
+    "pos": "n.",
+    "zh": "玻璃弹珠",
+    "e": "🔮",
+    "cat": "sports",
+    "grade": 4,
+    "ex": [
+      ["Each glass marble in the jar swirled with tiny ribbons of blue and gold.", "罐子里的每颗玻璃弹珠里都盘旋着细小的蓝金色丝带。"],
+      ["We drew a chalk circle on the sidewalk for a friendly marble game.", "我们在人行道上用粉笔画了个圆圈，玩起了友好的弹珠游戏。"]
+    ]
+  },
+  {
+    "w": "block",
+    "p": "/blɒk/",
+    "pos": "n.",
+    "zh": "积木；方块",
+    "e": "🧱",
+    "cat": "sports",
+    "grade": 2,
+    "ex": [
+      ["My little brother stacked every wooden block into a wobbly castle tower.", "我弟弟把每块木头积木叠成了一座摇摇晃晃的城堡高塔。"],
+      ["Carefully pull one block from the middle without tumbling the whole stack!", "小心地从中间抽出一块积木，别把整摞积木弄倒啦！"]
+    ]
+  },
+  {
+    "w": "puzzle",
+    "p": "/ˈpʌzl/",
+    "pos": "n.",
+    "zh": "拼图；谜题",
+    "e": "🧩",
+    "cat": "sports",
+    "grade": 3,
+    "ex": [
+      ["Finding the four flat corner pieces makes a big jigsaw puzzle much easier.", "先找出四个平直的边角块，拼大型拼图就会容易很多。"],
+      ["It took us two cozy rainy evenings to finish the dinosaur puzzle.", "我们花了两个舒适的雨夜，终于拼完了恐龙拼图。"]
+    ]
+  },
+  {
+    "w": "riddle",
+    "p": "/ˈrɪdl/",
+    "pos": "n.",
+    "zh": "谜语",
+    "e": "❓",
+    "cat": "sports",
+    "grade": 4,
+    "ex": [
+      ["During the Lantern Festival, kids love guessing each colorful paper riddle.", "元宵节的时候，孩子们最喜欢猜彩纸上的灯谜了。"],
+      ["Here is a fun riddle: what has hands on its face yet cannot clap?", "给你出个有趣的谜语：什么东西脸上长着手，却不能拍手？"]
+    ]
+  },
+  {
+    "w": "chess",
+    "p": "/tʃes/",
+    "pos": "n.",
+    "zh": "国际象棋",
+    "e": "♟️",
+    "cat": "sports",
+    "grade": 3,
+    "ex": [
+      ["The knight is my favorite piece in chess because it hops in an L-shape.", "骑士是国际象棋里我最喜欢的棋子，因为它走“日”字步。"],
+      ["Two quiet friends thought carefully over their wooden chess board.", "两位安静的小伙伴对着木头国际象棋棋盘认真思考着。"]
+    ]
+  },
+  {
+    "w": "checkers",
+    "p": "/ˈtʃekərz/",
+    "pos": "n.",
+    "zh": "西洋跳棋",
+    "e": "🔴",
+    "cat": "sports",
+    "grade": 5,
+    "ex": [
+      ["In checkers, my red piece made a double jump across the dark squares.", "玩西洋跳棋时，我的红棋在深色格子里完成了一次连跳。"],
+      ["When your checker reaches the far row, crown it king to move backward!", "当你的跳棋走到最远一排时，给它加冕成王就能往回走啦！"]
+    ]
+  },
+  {
+    "w": "dice",
+    "p": "/daɪs/",
+    "pos": "n.",
+    "zh": "骰子",
+    "e": "🎲",
+    "cat": "sports",
+    "grade": 4,
+    "ex": [
+      ["Shake the cup and roll the dice to see how many steps you climb.", "摇一摇杯子掷出骰子，看看你能向前走几步。"],
+      ["Rolling two sixes on the spotted dice let Maya escape the dragon cave!", "在带圆点的骰子上掷出两个六，让玛雅逃出了恶龙洞穴！"]
+    ]
+  },
+  {
+    "w": "magic",
+    "p": "/ˈmædʒɪk/",
+    "pos": "n.",
+    "zh": "魔术；魔法",
+    "e": "🪄",
+    "cat": "sports",
+    "grade": 3,
+    "ex": [
+      ["With a tap of his wand, the stage magician pulled silk scarves by magic.", "舞台魔术师轻点魔杖，仿佛施了魔法一样拉出一条条丝巾。"],
+      ["Watching fireflies blink in the summer grass felt like pure magic.", "看着萤火虫在夏夜草丛里闪烁，感觉就像真正的魔法一样。"]
+    ]
+  },
+  {
+    "w": "trick",
+    "p": "/trɪk/",
+    "pos": "n.",
+    "zh": "戏法；把戏",
+    "e": "🎩",
+    "cat": "sports",
+    "grade": 4,
+    "ex": [
+      ["My cousin practiced a clever coin trick until it vanished behind my ear.", "我表哥练了一个巧妙的硬币戏法，竟让硬币从我耳后变不见了。"],
+      ["Our smart poodle learned a new trick and rolled over for a biscuit.", "我们聪明的贵宾犬学会了新把戏，为了小饼干打了个滚。"]
+    ]
+  },
+  {
+    "w": "bubble",
+    "p": "/ˈbʌbl/",
+    "pos": "n.",
+    "zh": "泡泡",
+    "e": "🫧",
+    "cat": "sports",
+    "grade": 2,
+    "ex": [
+      ["A giant rainbow bubble floated gently past the porch before popping.", "一个巨大的彩虹泡泡轻轻飘过门廊，然后“啪”地破了。"],
+      ["Blow slowly through the soap wand to make the biggest bubble of all.", "对着泡泡棒慢慢吹气，就能吹出最大的一个泡泡。"]
+    ]
+  },
+  {
+    "w": "swing",
+    "p": "/swɪŋ/",
+    "pos": "n.",
+    "zh": "秋千",
+    "e": "🛝",
+    "cat": "sports",
+    "grade": 2,
+    "ex": [
+      ["Kick your legs forward and back to pump the playground swing higher!", "双腿一前一后用力蹬，就能把游乐场的秋千荡得更高！"],
+      ["On the rope swing under the oak tree, my toes almost brushed the leaves.", "在橡树下的绳索秋千上，我的脚尖差点蹭到树叶。"]
+    ]
+  },
+  {
+    "w": "slide",
+    "p": "/slaɪd/",
+    "pos": "n.",
+    "zh": "滑梯",
+    "e": "🎢",
+    "cat": "sports",
+    "grade": 2,
+    "ex": [
+      ["We zoomed down the twisty yellow slide with our arms raised high.", "我们高举双手，从弯弯曲曲的黄色滑梯上呼啸着滑了下来。"],
+      ["Wait until your friend steps off the bottom of the slide first.", "等你的小伙伴先从滑梯底端走开再往下滑哦。"]
+    ]
+  },
+  {
+    "w": "seesaw",
+    "p": "/ˈsiːsɔː/",
+    "pos": "n.",
+    "zh": "跷跷板",
+    "e": "⚖️",
+    "cat": "sports",
+    "grade": 3,
+    "ex": [
+      ["When Anna went up on the seesaw, Oliver bounced gently down.", "安娜在跷跷板上翘高时，奥利弗就轻轻落了下来。"],
+      ["We balanced right in the middle of the wooden seesaw for five seconds.", "我们在木头跷跷板正中间保持平衡足足五秒钟。"]
+    ]
+  },
+  {
+    "w": "trampoline",
+    "p": "/ˈtræmpəliːn/",
+    "pos": "n.",
+    "zh": "蹦床",
+    "e": "🤸‍♂️",
+    "cat": "sports",
+    "grade": 5,
+    "ex": [
+      ["Bouncing on the springy trampoline made me feel as light as a cloud.", "在弹性十足的蹦床上跳跃，让我感觉自己像云朵一样轻盈。"],
+      ["The safety net around the backyard trampoline keeps every jumper secure.", "后院蹦床周围的防护网保护着每个蹦跳的孩子。"]
+    ]
+  },
+  {
+    "w": "hobby",
+    "p": "/ˈhɒbi/",
+    "pos": "n.",
+    "zh": "爱好；业余兴趣",
+    "e": "🎨",
+    "cat": "sports",
+    "grade": 3,
+    "ex": [
+      ["Collecting colorful autumn leaves in a scrapbook is my favorite hobby.", "把五彩斑斓的秋叶夹进剪贴簿是我最喜欢的爱好。"],
+      ["Do you share a fun hobby with your best friend at school?", "你在学校里和最好的朋友有共同的有趣爱好吗？"]
+    ]
+  },
+  {
+    "w": "craft",
+    "p": "/krɑːft/",
+    "pos": "n.",
+    "zh": "手工艺；手工",
+    "e": "✂️",
+    "cat": "sports",
+    "grade": 4,
+    "ex": [
+      ["Every Friday afternoon we make a paper craft with glue and bright yarn.", "每周五下午，我们都用胶水和亮色毛线做纸艺手工。"],
+      ["The local craft fair was full of hand-painted mugs and woven baskets.", "当地的手工艺品集市上摆满了手绘马克杯和编织篮子。"]
+    ]
+  },
+  {
+    "w": "origami",
+    "p": "/ˌɒrɪˈɡɑːmi/",
+    "pos": "n.",
+    "zh": "折纸",
+    "e": "🦢",
+    "cat": "sports",
+    "grade": 5,
+    "ex": [
+      ["With ten neat folds, Yuna turned a square sheet into an origami crane.", "优奈工整地折了十下，就把一张正方形纸变成了一只折纸千纸鹤。"],
+      ["Origami jumping frogs hopped across our classroom desk during recess.", "课间休息时，折纸跳跳蛙在我们的课桌上蹦来蹦去。"]
+    ]
+  },
+  {
+    "w": "clay",
+    "p": "/kleɪ/",
+    "pos": "n.",
+    "zh": "黏土；陶土",
+    "e": "🏺",
+    "cat": "sports",
+    "grade": 3,
+    "ex": [
+      ["Soft blue clay squished between my fingers as I shaped a tiny whale.", "我捏一只小鲸鱼时，柔软的蓝色黏土在指缝间软绵绵的。"],
+      ["Once the clay bowl dries overnight, we can paint daisies on its rim.", "黏土小碗晾干一夜后，我们就能在碗口画上小雏菊。"]
+    ]
+  },
+  {
+    "w": "paint",
+    "p": "/peɪnt/",
+    "pos": "n.",
+    "zh": "颜料；油漆",
+    "e": "🎨",
+    "cat": "sports",
+    "grade": 2,
+    "ex": [
+      ["Mixing yellow paint with blue paint creates a bright grassy green.", "把黄色颜料和蓝色颜料调在一起，就能调出鲜亮的草绿色。"],
+      ["Wear an old apron so red watercolor paint does not splash your shirt.", "穿上旧围裙，免得红色水彩颜料溅到你的衬衫上。"]
+    ]
+  },
+  {
+    "w": "sketch",
+    "p": "/sketʃ/",
+    "pos": "n.",
+    "zh": "素描；速写",
+    "e": "✏️",
+    "cat": "sports",
+    "grade": 5,
+    "ex": [
+      ["I drew a quick pencil sketch of the sleeping tabby cat on my porch.", "我用铅笔快速画了一张门廊上熟睡虎斑猫的速写。"],
+      ["Before using bright markers, start with a light sketch in your notebook.", "在使用彩色马克笔之前，先在笔记本上轻轻打个草图。"]
+    ]
+  },
+  {
+    "w": "cartoon",
+    "p": "/kɑːrˈtuːn/",
+    "pos": "n.",
+    "zh": "卡通片；漫画",
+    "e": "📺",
+    "cat": "sports",
+    "grade": 3,
+    "ex": [
+      ["On Saturday mornings, we giggle at a classic cartoon about a clever mouse.", "周六早上，我们会看着一部讲机灵小老鼠的经典卡通片咯咯直笑。"],
+      ["Max sketched a funny cartoon superhero wearing oversized rain boots.", "麦克斯画了一个穿着超大号雨靴的搞笑卡通超级英雄。"]
+    ]
+  },
+  {
+    "w": "comic",
+    "p": "/ˈkɒmɪk/",
+    "pos": "n.",
+    "zh": "连环漫画",
+    "e": "💬",
+    "cat": "sports",
+    "grade": 4,
+    "ex": [
+      ["Zoe created a four-panel comic starring her mischievous golden hamster.", "佐伊创作了一篇四格连环漫画，主角是她调皮的金丝熊仓鼠。"],
+      ["I borrowed a thick space adventure comic from the neighborhood library.", "我从社区图书馆借了一本厚厚的太空冒险漫画书。"]
+    ]
+  },
+  {
+    "w": "movie",
+    "p": "/ˈmuːvi/",
+    "pos": "n.",
+    "zh": "电影",
+    "e": "🎬",
+    "cat": "sports",
+    "grade": 3,
+    "ex": [
+      ["On Friday movie night, we pop warm buttered corn and dim the lamps.", "周五家庭电影之夜，我们会爆上热腾腾的黄油爆米花并调暗灯光。"],
+      ["That heartwarming movie about a lost panda made everyone smile.", "那部讲迷路小熊猫的暖心电影让所有人都露出了微笑。"]
+    ]
+  },
+  {
+    "w": "video",
+    "p": "/ˈvɪdioʊ/",
+    "pos": "n.",
+    "zh": "视频；录像",
+    "e": "📹",
+    "cat": "sports",
+    "grade": 4,
+    "ex": [
+      ["We recorded a cheerful birthday video message for Grandma in Beijing.", "我们给在北京的奶奶录了一段欢快的生日祝福视频。"],
+      ["Our science teacher played a slow-motion video of a blooming flower.", "科学老师播放了一段花朵绽放的慢动作视频。"]
+    ]
+  },
+  {
+    "w": "photo",
+    "p": "/ˈfoʊtoʊ/",
+    "pos": "n.",
+    "zh": "照片",
+    "e": "📷",
+    "cat": "sports",
+    "grade": 2,
+    "ex": [
+      ["Say cheese so Dad can snap a bright family photo by the waterfall!", "喊“茄子”，让爸爸在瀑布旁边拍一张明亮的全家福照片吧！"],
+      ["This framed photo shows my gap-toothed smile on my first day of school.", "这张装框的照片拍的是我第一天上学时缺了颗门牙的笑容。"]
+    ]
+  },
+  {
+    "w": "carnival",
+    "p": "/ˈkɑːrnɪvl/",
+    "pos": "n.",
+    "zh": "嘉年华；狂欢节",
+    "e": "🎡",
+    "cat": "sports",
+    "grade": 6,
+    "ex": [
+      ["Colored lights twinkled over every booth at our school spring carnival.", "学校春季嘉年华的每个摊位上方都闪烁着彩灯。"],
+      ["At the carnival, I tossed three rings and won a plush smiling star.", "在嘉年华上，我扔了三个套圈，赢回了一颗毛绒微笑星星。"]
+    ]
+  },
+  {
+    "w": "parade",
+    "p": "/pəˈreɪd/",
+    "pos": "n.",
+    "zh": "游行；列队表演",
+    "e": "🎺",
+    "cat": "sports",
+    "grade": 5,
+    "ex": [
+      ["A giant golden dragon bobbed up and down through the New Year parade.", "一条巨大的金龙在新年游行队伍中上下翻腾。"],
+      ["We stood on tiptoe along Main Street to watch the marching parade.", "我们在大街边踮起脚尖，观看行进中的游行表演。"]
+    ]
+  },
+  {
+    "w": "firework",
+    "p": "/ˈfaɪərwɜːrk/",
+    "pos": "n.",
+    "zh": "烟花；烟火",
+    "e": "🎆",
+    "cat": "sports",
+    "grade": 4,
+    "ex": [
+      ["A sparkling purple firework blossomed like a giant dandelion in the sky.", "一朵璀璨的紫色烟花在夜空中像巨大的蒲公英一样绽放。"],
+      ["We covered our ears and gasped as bright fireworks lit up the harbor.", "当绚丽的烟花照亮海港时，我们捂着耳朵发出了赞叹。"]
+    ]
+  },
+  {
+    "w": "party",
+    "p": "/ˈpɑːrti/",
+    "pos": "n.",
+    "zh": "派对；聚会",
+    "e": "🥳",
+    "cat": "sports",
+    "grade": 2,
+    "ex": [
+      ["We hung paper stars across the living room for Leo's ninth birthday party.", "为了利奥的九岁生日派对，我们在客厅里挂满了纸星星。"],
+      ["Every guest wore a silly paper crown at our afternoon tea party.", "在我们的下午茶聚会上，每位小客人都戴着一顶逗趣的纸皇冠。"]
+    ]
+  },
+  {
+    "w": "song",
+    "p": "/sɒŋ/",
+    "pos": "n.",
+    "zh": "歌曲",
+    "e": "🎵",
+    "cat": "sports",
+    "grade": 1,
+    "ex": [
+      ["Our whole bus sang a happy travel song all the way to the zoo.", "去动物园的路上，整车同学一路唱着欢快的旅行歌曲。"],
+      ["Mom hummed a gentle lullaby song until the baby closed his eyes.", "妈妈轻声哼着温柔的摇篮曲，直到小宝宝闭上了眼睛。"]
+    ]
+  },
+  {
+    "w": "melody",
+    "p": "/ˈmelədi/",
+    "pos": "n.",
+    "zh": "旋律；曲调",
+    "e": "🎶",
+    "cat": "sports",
+    "grade": 5,
+    "ex": [
+      ["A sweet music-box melody drifted softly from the top wooden shelf.", "一阵甜美的八音盒旋律从高高的木书架上轻轻飘落。"],
+      ["I still remember the cheerful melody from our third-grade autumn concert.", "我至今还记得三年级秋季音乐会那段欢快的旋律。"]
+    ]
+  },
+  {
+    "w": "rhythm",
+    "p": "/ˈrɪðəm/",
+    "pos": "n.",
+    "zh": "节奏；韵律",
+    "e": "🥁",
+    "cat": "sports",
+    "grade": 6,
+    "ex": [
+      ["Tap your knees softly to feel the steady rhythm of the march.", "轻轻拍打膝盖，感受进行曲平稳的节奏。"],
+      ["Raindrops drumming on the tin roof made a cozy natural rhythm.", "雨点敲打在铁皮屋顶上，奏出令人舒适的自然韵律。"]
+    ]
+  },
+  {
+    "w": "beat",
+    "p": "/biːt/",
+    "pos": "n.",
+    "zh": "节拍；鼓点",
+    "e": "💓",
+    "cat": "sports",
+    "grade": 5,
+    "ex": [
+      ["Our music teacher clapped four crisp counts to keep everyone on the beat.", "音乐老师清脆地拍了四下手，让大家都跟准节拍。"],
+      ["The lively drum beat got every foot tapping across the auditorium.", "活泼的鼓点让礼堂里每个人的脚都忍不住跟着打起拍子。"]
+    ]
+  },
+  {
+    "w": "tune",
+    "p": "/tjuːn/",
+    "pos": "n.",
+    "zh": "曲子；调子",
+    "e": "🎼",
+    "cat": "sports",
+    "grade": 5,
+    "ex": [
+      ["Grandpa whistled a merry old tune while watering the porch tomatoes.", "爷爷给门廊上的番茄浇水时，吹着一首欢快的老调子。"],
+      ["Can you recognize this famous tune after hearing just five notes?", "只听五个音符，你能认出这首著名的曲子吗？"]
+    ]
+  },
+  {
+    "w": "chorus",
+    "p": "/ˈkɔːrəs/",
+    "pos": "n.",
+    "zh": "副歌；合唱团",
+    "e": "🎤",
+    "cat": "sports",
+    "grade": 6,
+    "ex": [
+      ["Everyone in the audience joined in loudly when the catchy chorus began.", "朗朗上口的副歌一响起，台下所有观众都大声跟着唱了起来。"],
+      ["Morning birds filled the park with a lively chorus of chirps.", "清晨的小鸟用一阵欢快的啾啾合唱填满了整个公园。"]
+    ]
+  },
+  {
+    "w": "band",
+    "p": "/bænd/",
+    "pos": "n.",
+    "zh": "乐队",
+    "e": "🎸",
+    "cat": "sports",
+    "grade": 4,
+    "ex": [
+      ["Four sixth-graders formed a garage band with drums and two guitars.", "四名六年级学生带着鼓和两把吉他，组建了一支车库乐队。"],
+      ["The school brass band played proudly as the bright flag rose.", "鲜艳的旗帜升起时，学校管乐队自豪地奏响乐曲。"]
+    ]
+  },
+  {
+    "w": "choir",
+    "p": "/ˈkwaɪər/",
+    "pos": "n.",
+    "zh": "合唱团；唱诗班",
+    "e": "🎶",
+    "cat": "sports",
+    "grade": 6,
+    "ex": [
+      ["Our children's choir practiced clear harmonies every Wednesday afternoon.", "我们童声合唱团每周三下午都会练习清澈的和声。"],
+      ["Thirty young voices blended smoothly when the choir sang in the hall.", "合唱团在大厅里演唱时，三十个稚嫩的嗓音融洽地交织在一起。"]
+    ]
+  },
+  {
+    "w": "concert",
+    "p": "/ˈkɒnsərt/",
+    "pos": "n.",
+    "zh": "音乐会；演唱会",
+    "e": "🎟️",
+    "cat": "sports",
+    "grade": 4,
+    "ex": [
+      ["Parents filled every seat for our school's winter evening concert.", "学校冬日晚间音乐会上，家长们坐满了每一个座位。"],
+      ["My heart thumped happily when the summer park concert began at sunset.", "日落时分公园夏日音乐会拉开帷幕，我的心开心得砰砰直跳。"]
+    ]
+  },
+  {
+    "w": "stage",
+    "p": "/steɪdʒ/",
+    "pos": "n.",
+    "zh": "舞台",
+    "e": "🎭",
+    "cat": "sports",
+    "grade": 4,
+    "ex": [
+      ["Red velvet curtains parted slowly to reveal the glowing wooden stage.", "红丝绒幕布缓缓拉开，露出了灯火通明的木头舞台。"],
+      ["She took a deep breath, stepped onto the stage, and smiled brightly.", "她深吸一口气，走上舞台，露出了灿烂的笑容。"]
+    ]
+  },
+  {
+    "w": "show",
+    "p": "/ʃoʊ/",
+    "pos": "n.",
+    "zh": "表演；演出",
+    "e": "🎪",
+    "cat": "sports",
+    "grade": 2,
+    "ex": [
+      ["Our class put on a hilarious shadow puppet show about three little pigs.", "我们班上演了一场关于三只小猪的超搞笑皮影戏表演。"],
+      ["Thank you for clapping so warmly at the end of our magic show!", "谢谢大家在我们的魔术演出结束时给予这么热烈的掌声！"]
+    ]
+  },
+  {
+    "w": "piano",
+    "p": "/piˈænoʊ/",
+    "pos": "n.",
+    "zh": "钢琴",
+    "e": "🎹",
+    "cat": "sports",
+    "grade": 2,
+    "ex": [
+      ["My fingers danced lightly across the black and white keys of the piano.", "我的手指在钢琴的黑白琴键上轻盈起舞。"],
+      ["After practicing for a month, Tim played Twinkle Little Star on the piano.", "练习了一个月后，蒂姆在钢琴上弹出了《一闪一闪亮晶晶》。"]
+    ]
+  },
+  {
+    "w": "guitar",
+    "p": "/ɡɪˈtɑːr/",
+    "pos": "n.",
+    "zh": "吉他",
+    "e": "🎸",
+    "cat": "sports",
+    "grade": 3,
+    "ex": [
+      ["Uncle Sam strummed his warm wooden guitar beside our glowing campfire.", "山姆叔叔在温暖的篝火旁拨动着他的木吉他。"],
+      ["Plucking each nylon guitar string made a soft, sunny sound.", "拨动每一根尼龙吉他弦都会发出柔和明快的声音。"]
+    ]
+  },
+  {
+    "w": "violin",
+    "p": "/ˌvaɪəˈlɪn/",
+    "pos": "n.",
+    "zh": "小提琴",
+    "e": "🎻",
+    "cat": "sports",
+    "grade": 3,
+    "ex": [
+      ["Clara tucked her small violin under her chin and raised the horsehair bow.", "克拉拉把小提琴夹在下巴下，举起了马尾琴弓。"],
+      ["The singing tone of the violin sounded like a bird soaring over hills.", "小提琴如歌般的音色听起来就像一只飞越山丘的小鸟。"]
+    ]
+  },
+  {
+    "w": "drum",
+    "p": "/drʌm/",
+    "pos": "n.",
+    "zh": "鼓",
+    "e": "🥁",
+    "cat": "sports",
+    "grade": 2,
+    "ex": [
+      ["Boom, boom, tap went the big red drum at the front of our school parade.", "校园游行队伍最前面，那面大红鼓发出“咚咚哒”的响声。"],
+      ["He tapped a playful pattern on his tin drum with two wooden sticks.", "他用两根木头鼓槌在铁皮小鼓上敲出欢快的节奏。"]
+    ]
+  },
+  {
+    "w": "flute",
+    "p": "/fluːt/",
+    "pos": "n.",
+    "zh": "长笛；笛子",
+    "e": "🪈",
+    "cat": "sports",
+    "grade": 4,
+    "ex": [
+      ["A silvery flute poured airy, sparkling notes across the quiet music room.", "一支银色的长笛在安静的音乐教室里吹出轻灵清脆的音符。"],
+      ["You blow gently across the mouthpiece of a bamboo flute to make music.", "对着竹笛的吹孔轻轻吹气，就能吹出美妙的音乐。"]
+    ]
+  },
+  {
+    "w": "trumpet",
+    "p": "/ˈtrʌmpɪt/",
+    "pos": "n.",
+    "zh": "小号",
+    "e": "🎺",
+    "cat": "sports",
+    "grade": 5,
+    "ex": [
+      ["The shiny brass trumpet sounded a bright fanfare before the sports day began.", "运动会开始前，亮晶晶的黄铜小号吹响了嘹亮的开场号角。"],
+      ["Pressing three little valves on the trumpet changes every musical pitch.", "按下小号上的三个小活塞就能改变每个音高。"]
+    ]
+  },
+  {
+    "w": "harp",
+    "p": "/hɑːrp/",
+    "pos": "n.",
+    "zh": "竖琴",
+    "e": "🪕",
+    "cat": "sports",
+    "grade": 6,
+    "ex": [
+      ["Golden strings shimmered on the tall harp like beams of morning sunlight.", "高大竖琴上的金色琴弦像清晨的阳光一样微微闪烁。"],
+      ["When the musician swept her fingers across the harp, the room went hushed.", "当音乐家的手指拂过竖琴时，整个房间都安静了下来。"]
+    ]
+  },
+  {
+    "w": "cello",
+    "p": "/ˈtʃeloʊ/",
+    "pos": "n.",
+    "zh": "大提琴",
+    "e": "🎻",
+    "cat": "sports",
+    "grade": 6,
+    "ex": [
+      ["Because a cello is so tall, the player sits down and rests it on the floor.", "因为大提琴很高大，演奏者需要坐下来把它立在地板上拉。"],
+      ["The deep, warm voice of the cello reminded me of a gentle bear humming.", "大提琴深沉温暖的声音让我想起一只温柔小熊的低声哼唱。"]
+    ]
+  },
+  {
+    "w": "microphone",
+    "p": "/ˈmaɪkrəfoʊn/",
+    "pos": "n.",
+    "zh": "麦克风；话筒",
+    "e": "🎙️",
+    "cat": "sports",
+    "grade": 5,
+    "ex": [
+      ["Hold the microphone close to your chin so the back row hears your poem.", "把话筒拿近下巴一点，这样后排观众也能听清你朗诵的诗。"],
+      ["When the class host tapped the microphone, a funny echo rang out.", "班里的小主持人轻拍了一下麦克风，传出一声有趣的回音。"]
+    ]
+  },
+  {
+    "w": "headphones",
+    "p": "/ˈhedfoʊnz/",
+    "pos": "n.",
+    "zh": "头戴式耳机",
+    "e": "🎧",
+    "cat": "sports",
+    "grade": 4,
+    "ex": [
+      ["I put on my soft green headphones to listen to an audiobook on the train.", "我在火车上戴上柔软的绿色头戴式耳机听有声故事书。"],
+      ["Keep the volume gentle inside your headphones to protect your young ears.", "用耳机听声音时要把音量调柔和些，保护好自己的小耳朵。"]
+    ]
+  }
+]

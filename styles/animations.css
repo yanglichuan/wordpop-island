@@ -1,0 +1,50 @@
+@keyframes driftCloud {
+  0% { transform: translateX(0px); }
+  100% { transform: translateX(42px); }
+}
+
+@keyframes gentleBob {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes popIn {
+  0% { opacity: 0; transform: scale(0.86) translateY(8px); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+@keyframes shakeX {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-8px); }
+  50% { transform: translateX(8px); }
+  75% { transform: translateX(-5px); }
+}
+
+@keyframes mascotBounce {
+  0%, 100% { transform: translateY(0) scale(1); }
+  45% { transform: translateY(-9px) scale(1.04); }
+}
+
+.mochi-mascot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  animation: gentleBob 3.2s ease-in-out infinite;
+}
+
+.mochi-mascot.mood-cheer,
+.mochi-mascot.mood-eat {
+  animation: mascotBounce 0.7s ease-in-out infinite;
+}
+
+.view-enter {
+  animation: popIn 0.25s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

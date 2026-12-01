@@ -1,0 +1,1432 @@
+[
+  {
+    "w": "go",
+    "p": "/ɡəʊ/",
+    "pos": "v.",
+    "zh": "去；走",
+    "e": "🚶",
+    "cat": "actions1",
+    "grade": 1,
+    "ex": [
+      ["We go to the park every Sunday morning.", "我们每个星期天早上都去公园。"],
+      ["My sister goes to school by bus.", "我姐姐每天坐公交车去上学。"]
+    ]
+  },
+  {
+    "w": "come",
+    "p": "/kʌm/",
+    "pos": "v.",
+    "zh": "来；来到",
+    "e": "👋",
+    "cat": "actions1",
+    "grade": 1,
+    "ex": [
+      ["Please come to my birthday party this Saturday.", "这个星期六请来参加我的生日派对吧。"],
+      ["The little puppy always comes when I call its name.", "我一叫名字，小狗就会跑过来。"]
+    ]
+  },
+  {
+    "w": "walk",
+    "p": "/wɔːk/",
+    "pos": "v.",
+    "zh": "走路；步行",
+    "e": "🥾",
+    "cat": "actions1",
+    "grade": 1,
+    "ex": [
+      ["Grandpa and I walk along the river after dinner.", "晚饭后，我和爷爷沿着河边散步。"],
+      ["Ducklings walk in a neat line behind their mother.", "小鸭子排着整齐的队跟在妈妈后面走。"]
+    ]
+  },
+  {
+    "w": "run",
+    "p": "/rʌn/",
+    "pos": "v.",
+    "zh": "跑；奔跑",
+    "e": "🏃",
+    "cat": "actions1",
+    "grade": 1,
+    "ex": [
+      ["Cheetahs can run faster than any other land animal.", "猎豹跑得比其他任何陆地动物都快。"],
+      ["Let us run across the grassy field to fly our kite.", "我们跑过草地去放风筝吧。"]
+    ]
+  },
+  {
+    "w": "jog",
+    "p": "/dʒɒɡ/",
+    "pos": "v.",
+    "zh": "慢跑",
+    "e": "👟",
+    "cat": "actions1",
+    "grade": 4,
+    "ex": [
+      ["My uncle jogs around the lake to stay healthy.", "我叔叔每天绕着湖慢跑来保持健康。"],
+      ["We love to jog together in the cool autumn breeze.", "我们喜欢在凉爽的秋风里一起慢跑。"]
+    ]
+  },
+  {
+    "w": "hop",
+    "p": "/hɒp/",
+    "pos": "v.",
+    "zh": "单脚跳；蹦跳",
+    "e": "🐇",
+    "cat": "actions1",
+    "grade": 2,
+    "ex": [
+      ["A white rabbit hopped across the garden path.", "一只小白兔蹦蹦跳跳地穿过了花园小路。"],
+      ["Can you hop on your left foot ten times?", "你能用左脚单脚跳十下吗？"]
+    ]
+  },
+  {
+    "w": "skip",
+    "p": "/skɪp/",
+    "pos": "v.",
+    "zh": "跳绳；轻快地跳",
+    "e": "🤸",
+    "cat": "actions1",
+    "grade": 3,
+    "ex": [
+      ["Lily can skip fifty times without stopping.", "莉莉可以一口气跳绳五十下不停。"],
+      ["The joyful children skipped down the sunny sidewalk.", "开心的小朋友们蹦蹦跳跳地走在阳光明媚的人行道上。"]
+    ]
+  },
+  {
+    "w": "leap",
+    "p": "/liːp/",
+    "pos": "v.",
+    "zh": "跳跃；飞跃",
+    "e": "🐸",
+    "cat": "actions1",
+    "grade": 5,
+    "ex": [
+      ["A green frog leaped from one lily pad to another.", "一只青蛙从一片荷叶跳到了另一片荷叶上。"],
+      ["The playful dolphin leaped high out of the blue sea.", "活泼的海豚从蔚蓝的海面高高跃起。"]
+    ]
+  },
+  {
+    "w": "crawl",
+    "p": "/krɔːl/",
+    "pos": "v.",
+    "zh": "爬；爬行",
+    "e": "🐛",
+    "cat": "actions1",
+    "grade": 4,
+    "ex": [
+      ["A tiny ladybug is crawling slowly up the leaf.", "一只小小的瓢虫正顺着树叶慢慢往上爬。"],
+      ["My baby brother just learned how to crawl on the rug.", "我小弟弟刚学会在地毯上爬行。"]
+    ]
+  },
+  {
+    "w": "climb",
+    "p": "/klaɪm/",
+    "pos": "v.",
+    "zh": "爬；攀登",
+    "e": "🧗",
+    "cat": "actions1",
+    "grade": 2,
+    "ex": [
+      ["Monkeys can climb tall trees in just a few seconds.", "猴子几秒钟就能爬上高高的大树。"],
+      ["Our family plans to climb the hill to watch the sunrise.", "我们一家人打算爬上小山去看日出。"]
+    ]
+  },
+  {
+    "w": "march",
+    "p": "/mɑːtʃ/",
+    "pos": "v.",
+    "zh": "行进；齐步走",
+    "e": "🥁",
+    "cat": "actions1",
+    "grade": 5,
+    "ex": [
+      ["The school band marched proudly across the playground.", "校乐队神气地列队走过操场。"],
+      ["Little ants march in a long row to carry breadcrumbs home.", "小蚂蚁排成长队齐步走，把面包屑搬回家。"]
+    ]
+  },
+  {
+    "w": "wander",
+    "p": "/ˈwɒndə/",
+    "pos": "v.",
+    "zh": "漫步；闲逛",
+    "e": "🗺️",
+    "cat": "actions1",
+    "grade": 6,
+    "ex": [
+      ["We wandered through the flower market and smelled the roses.", "我们在花市里悠闲地逛着，闻着玫瑰花香。"],
+      ["Do not wander too far from the campsite after dark.", "天黑后不要离开营地太远四处乱逛。"]
+    ]
+  },
+  {
+    "w": "hurry",
+    "p": "/ˈhʌri/",
+    "pos": "v.",
+    "zh": "赶快；匆忙",
+    "e": "⏰",
+    "cat": "actions1",
+    "grade": 4,
+    "ex": [
+      ["Hurry up, or we will miss the puppet show!", "快点，不然我们就赶不上木偶戏了！"],
+      ["People hurried inside when the sudden rain began to fall.", "突然下起雨来，大家赶紧跑进屋里。"]
+    ]
+  },
+  {
+    "w": "rush",
+    "p": "/rʌʃ/",
+    "pos": "v.",
+    "zh": "冲；急速奔去",
+    "e": "💨",
+    "cat": "actions1",
+    "grade": 5,
+    "ex": [
+      ["The students rushed out to the yard when the bell rang.", "下课铃一响，同学们就冲出了教室来到院子里。"],
+      ["Clear water rushes down the rocky mountain stream.", "清澈的溪水沿着多石的山涧奔流而下。"]
+    ]
+  },
+  {
+    "w": "chase",
+    "p": "/tʃeɪs/",
+    "pos": "v.",
+    "zh": "追逐；追赶",
+    "e": "🐕",
+    "cat": "actions1",
+    "grade": 4,
+    "ex": [
+      ["My playful kitten loves to chase bright soap bubbles.", "我爱玩的小猫最喜欢追逐亮晶晶的肥皂泡。"],
+      ["We chased each other around the big oak tree.", "我们围着大橡树互相追逐嬉戏。"]
+    ]
+  },
+  {
+    "w": "follow",
+    "p": "/ˈfɒləʊ/",
+    "pos": "v.",
+    "zh": "跟随；听从",
+    "e": "👣",
+    "cat": "actions1",
+    "grade": 3,
+    "ex": [
+      ["Please follow the guide through the dinosaur hall.", "请跟着讲解员参观恐龙展厅。"],
+      ["Always follow the traffic rules when you cross the street.", "过马路时一定要遵守交通规则。"]
+    ]
+  },
+  {
+    "w": "lead",
+    "p": "/liːd/",
+    "pos": "v.",
+    "zh": "带领；引导",
+    "e": "🧭",
+    "cat": "actions1",
+    "grade": 5,
+    "ex": [
+      ["Our class monitor led the team onto the stage.", "班长带领全队走上了舞台。"],
+      ["This narrow stone trail leads straight to a hidden waterfall.", "这条窄窄的石子路直接通向一处隐秘的瀑布。"]
+    ]
+  },
+  {
+    "w": "stop",
+    "p": "/stɒp/",
+    "pos": "v.",
+    "zh": "停止；停下",
+    "e": "🛑",
+    "cat": "actions1",
+    "grade": 1,
+    "ex": [
+      ["All cars must stop when the traffic light turns red.", "红灯亮起时，所有的车都必须停下。"],
+      ["The train stopped at the small village station.", "火车在小村庄的车站停了下来。"]
+    ]
+  },
+  {
+    "w": "stay",
+    "p": "/steɪ/",
+    "pos": "v.",
+    "zh": "停留；待着",
+    "e": "🏠",
+    "cat": "actions1",
+    "grade": 3,
+    "ex": [
+      ["We stayed indoors and played board games on the rainy day.", "下雨天我们待在屋里玩桌游。"],
+      ["Please stay in your seat until the school bus stops.", "校车停稳之前，请留在座位上。"]
+    ]
+  },
+  {
+    "w": "wait",
+    "p": "/weɪt/",
+    "pos": "v.",
+    "zh": "等待；等候",
+    "e": "⏳",
+    "cat": "actions1",
+    "grade": 2,
+    "ex": [
+      ["Let us wait quietly in line for our ice cream cones.", "我们安静地排队等冰淇淋蛋筒吧。"],
+      ["My dog waits by the front door every afternoon.", "我的小狗每天下午都在大门口等我。"]
+    ]
+  },
+  {
+    "w": "arrive",
+    "p": "/əˈraɪv/",
+    "pos": "v.",
+    "zh": "到达；抵达",
+    "e": "🚉",
+    "cat": "actions1",
+    "grade": 4,
+    "ex": [
+      ["Our school bus arrived at the science museum at nine.", "我们的校车九点到达了科学博物馆。"],
+      ["Spring arrives with warm sunshine and blooming peach trees.", "春天伴随着温暖的阳光和盛开的桃花到来了。"]
+    ]
+  },
+  {
+    "w": "leave",
+    "p": "/liːv/",
+    "pos": "v.",
+    "zh": "离开；留下",
+    "e": "🚪",
+    "cat": "actions1",
+    "grade": 4,
+    "ex": [
+      ["Remember to turn off the lights before you leave the room.", "离开房间前记得关灯。"],
+      ["The colorful hot-air balloon left the ground gently.", "五彩的热气球轻轻地离开了地面。"]
+    ]
+  },
+  {
+    "w": "return",
+    "p": "/rɪˈtɜːn/",
+    "pos": "v.",
+    "zh": "返回；归还",
+    "e": "🔄",
+    "cat": "actions1",
+    "grade": 5,
+    "ex": [
+      ["I must return these picture books to the library today.", "我今天必须把这些绘本还给图书馆。"],
+      ["Wild geese return to the north when winter ends.", "冬天结束时，大雁会飞回北方。"]
+    ]
+  },
+  {
+    "w": "enter",
+    "p": "/ˈentə/",
+    "pos": "v.",
+    "zh": "进入；走进",
+    "e": "🏛️",
+    "cat": "actions1",
+    "grade": 4,
+    "ex": [
+      ["Please knock gently before you enter the teacher's office.", "进老师办公室之前请轻轻敲门。"],
+      ["We entered the glowing aquarium tunnel with wide eyes.", "我们睁大眼睛走进了闪闪发光的水族馆隧道。"]
+    ]
+  },
+  {
+    "w": "cross",
+    "p": "/krɒs/",
+    "pos": "v.",
+    "zh": "穿过；横过",
+    "e": "🚸",
+    "cat": "actions1",
+    "grade": 3,
+    "ex": [
+      ["Look left and right before you cross the zebra crossing.", "走斑马线过马路前要先左右看。"],
+      ["A wooden bridge helps hikers cross the clear creek.", "一座木桥帮助徒步者跨过清澈的小溪。"]
+    ]
+  },
+  {
+    "w": "pass",
+    "p": "/pɑːs/",
+    "pos": "v.",
+    "zh": "传递；经过",
+    "e": "🤝",
+    "cat": "actions1",
+    "grade": 3,
+    "ex": [
+      ["Could you please pass me the jar of honey?", "你能把那罐蜂蜜递给我吗？"],
+      ["We pass a cheerful bakery on our way to school.", "我们上学路上会经过一家温馨的面包店。"]
+    ]
+  },
+  {
+    "w": "turn",
+    "p": "/tɜːn/",
+    "pos": "v.",
+    "zh": "转动；转弯",
+    "e": "↪️",
+    "cat": "actions1",
+    "grade": 2,
+    "ex": [
+      ["Turn left at the bookstore and you will see the zoo.", "在书店向左转，你就能看到动物园了。"],
+      ["Maple leaves turn bright red and gold in October.", "十月的枫叶会变成鲜红色和金黄色。"]
+    ]
+  },
+  {
+    "w": "spin",
+    "p": "/spɪn/",
+    "pos": "v.",
+    "zh": "旋转；纺丝",
+    "e": "🌀",
+    "cat": "actions1",
+    "grade": 4,
+    "ex": [
+      ["The colorful wooden top can spin for a whole minute.", "这个彩色的木陀螺能转整整一分钟。"],
+      ["A clever spider spun a shiny web between two branches.", "一只聪明的蜘蛛在两根树枝间织了一张亮晶晶的网。"]
+    ]
+  },
+  {
+    "w": "roll",
+    "p": "/rəʊl/",
+    "pos": "v.",
+    "zh": "滚动；卷起",
+    "e": "🎳",
+    "cat": "actions1",
+    "grade": 3,
+    "ex": [
+      ["The giant snowball rolled down the snowy slope.", "大雪球顺着雪坡滚了下去。"],
+      ["Let us roll up our sleeves before we make dumplings.", "包饺子前我们把袖子卷起来吧。"]
+    ]
+  },
+  {
+    "w": "slip",
+    "p": "/slɪp/",
+    "pos": "v.",
+    "zh": "滑倒；溜走",
+    "e": "🧊",
+    "cat": "actions1",
+    "grade": 5,
+    "ex": [
+      ["Be careful not to slip on the wet bathroom floor.", "小心别在湿滑的浴室地板上滑倒。"],
+      ["A shiny coin slipped out of my coat pocket.", "一枚亮闪闪的硬币从我的外套口袋里滑了出来。"]
+    ]
+  },
+  {
+    "w": "drop",
+    "p": "/drɒp/",
+    "pos": "v.",
+    "zh": "掉落；放下",
+    "e": "💧",
+    "cat": "actions1",
+    "grade": 3,
+    "ex": [
+      ["Oops! I accidentally dropped my eraser under the desk.", "哎呀！我不小心把橡皮掉在课桌底下了。"],
+      ["Squirrels sometimes drop acorns from the high branches.", "松鼠有时会把橡果从高高的树枝上掉下来。"]
+    ]
+  },
+  {
+    "w": "sit",
+    "p": "/sɪt/",
+    "pos": "v.",
+    "zh": "坐；坐下",
+    "e": "🪑",
+    "cat": "actions1",
+    "grade": 1,
+    "ex": [
+      ["Come and sit beside me on the cozy picnic blanket.", "过来坐在我旁边舒服的野餐垫上吧。"],
+      ["Three plump sparrows are sitting on the garden fence.", "三只胖乎乎的麻雀正停在花园篱笆上。"]
+    ]
+  },
+  {
+    "w": "stand",
+    "p": "/stænd/",
+    "pos": "v.",
+    "zh": "站；站立",
+    "e": "🧍",
+    "cat": "actions1",
+    "grade": 1,
+    "ex": [
+      ["Please stand up and greet our guest speaker.", "请起立向我们的特邀嘉宾问好。"],
+      ["A tall lighthouse stands bravely on the rocky cliff.", "一座高大的灯塔巍然矗立在岩石峭壁上。"]
+    ]
+  },
+  {
+    "w": "lie",
+    "p": "/laɪ/",
+    "pos": "v.",
+    "zh": "躺；平放",
+    "e": "🛌",
+    "cat": "actions1",
+    "grade": 4,
+    "ex": [
+      ["We lay on the soft grass and looked at fluffy clouds.", "我们躺在柔软的草地上看蓬松的白云。"],
+      ["My lazy cat loves to lie in a warm patch of sunlight.", "我懒洋洋的猫咪最爱躺在暖暖的阳光里。"]
+    ]
+  },
+  {
+    "w": "stretch",
+    "p": "/stretʃ/",
+    "pos": "v.",
+    "zh": "伸展；拉伸",
+    "e": "🙆",
+    "cat": "actions1",
+    "grade": 5,
+    "ex": [
+      ["Stretch your arms high to the ceiling every morning.", "每天早上把双臂高高伸向天花板舒展一下。"],
+      ["The sleepy puppy stretched its legs after a long nap.", "困倦的小狗美美睡了一觉后伸了个懒腰。"]
+    ]
+  },
+  {
+    "w": "bend",
+    "p": "/bend/",
+    "pos": "v.",
+    "zh": "弯曲；弯腰",
+    "e": "🤸",
+    "cat": "actions1",
+    "grade": 5,
+    "ex": [
+      ["Bend your knees gently when you pick up a heavy box.", "搬起沉重的箱子时要轻轻弯下膝盖。"],
+      ["Young bamboo stems bend in the wind without breaking.", "嫩竹竿在风中弯下腰却不会折断。"]
+    ]
+  },
+  {
+    "w": "nod",
+    "p": "/nɒd/",
+    "pos": "v.",
+    "zh": "点头",
+    "e": "😌",
+    "cat": "actions1",
+    "grade": 4,
+    "ex": [
+      ["Emma nodded with a bright smile when I asked for help.", "我请艾玛帮忙时，她面带灿烂的微笑点了点头。"],
+      ["Yellow daffodils seem to nod gently in the spring breeze.", "黄色的水仙花在春风中好像轻轻点着头。"]
+    ]
+  },
+  {
+    "w": "shake",
+    "p": "/ʃeɪk/",
+    "pos": "v.",
+    "zh": "摇动；握手",
+    "e": "🤝",
+    "cat": "actions1",
+    "grade": 3,
+    "ex": [
+      ["Shake the bottle of orange juice well before pouring.", "倒橙汁前先把瓶子摇匀。"],
+      ["The two friendly captains shook hands before the match.", "两位友好的队长在比赛前握了握手。"]
+    ]
+  },
+  {
+    "w": "clap",
+    "p": "/klæp/",
+    "pos": "v.",
+    "zh": "拍手；鼓掌",
+    "e": "👏",
+    "cat": "actions1",
+    "grade": 2,
+    "ex": [
+      ["Everyone clapped loudly after the magic show ended.", "魔术表演结束后，大家都热烈地鼓掌。"],
+      ["Let us clap our hands to the lively rhythm of the song.", "我们跟着欢快的歌曲节奏一起拍手吧。"]
+    ]
+  },
+  {
+    "w": "knock",
+    "p": "/nɒk/",
+    "pos": "v.",
+    "zh": "敲；撞击",
+    "e": "✊",
+    "cat": "actions1",
+    "grade": 3,
+    "ex": [
+      ["Someone is knocking on the front door right now.", "现在有人正在敲前门。"],
+      ["My wagging dog accidentally knocked over the plastic bucket.", "我的小狗摇尾巴时不小心撞倒了塑料桶。"]
+    ]
+  },
+  {
+    "w": "hit",
+    "p": "/hɪt/",
+    "pos": "v.",
+    "zh": "击打；撞上",
+    "e": "🏓",
+    "cat": "actions1",
+    "grade": 3,
+    "ex": [
+      ["Tom hit the ping-pong ball cleanly over the net.", "汤姆利落地把乒乓球击过了球网。"],
+      ["Raindrops hit the windowpane with a soft tapping sound.", "雨滴敲打在窗玻璃上，发出轻柔的嗒嗒声。"]
+    ]
+  },
+  {
+    "w": "kick",
+    "p": "/kɪk/",
+    "pos": "v.",
+    "zh": "踢；踹",
+    "e": "⚽",
+    "cat": "actions1",
+    "grade": 2,
+    "ex": [
+      ["Leo kicked the soccer ball straight into the goal.", "利奥一脚把足球直接踢进了球门。"],
+      ["Swimmers kick their feet rapidly to move through the water.", "游泳的人快速打水来在水中前进。"]
+    ]
+  },
+  {
+    "w": "push",
+    "p": "/pʊʃ/",
+    "pos": "v.",
+    "zh": "推；按",
+    "e": "🛒",
+    "cat": "actions1",
+    "grade": 2,
+    "ex": [
+      ["I helped Mom push the shopping cart down the aisle.", "我帮妈妈推着购物车走过超市过道。"],
+      ["Push the green button to start the toy train.", "按下绿色按钮就可以启动玩具小火车。"]
+    ]
+  },
+  {
+    "w": "pull",
+    "p": "/pʊl/",
+    "pos": "v.",
+    "zh": "拉；拔",
+    "e": "🪢",
+    "cat": "actions1",
+    "grade": 2,
+    "ex": [
+      ["Both teams pulled the thick rope with all their strength.", "两支队伍都使出全身力气拉那根粗绳子。"],
+      ["Grandpa pulled a huge orange carrot out of the soil.", "爷爷从土里拔出了一根大大的橙色胡萝卜。"]
+    ]
+  },
+  {
+    "w": "lift",
+    "p": "/lɪft/",
+    "pos": "v.",
+    "zh": "举起；抬起",
+    "e": "🏋️",
+    "cat": "actions1",
+    "grade": 4,
+    "ex": [
+      ["Two strong boys lifted the basket of melons together.", "两个力气大的男孩一起抬起了装满瓜的篮子。"],
+      ["A tiny ant can lift a pebble much heavier than itself.", "一只小蚂蚁能举起比自己重得多的石子。"]
+    ]
+  },
+  {
+    "w": "carry",
+    "p": "/ˈkæri/",
+    "pos": "v.",
+    "zh": "搬运；携带",
+    "e": "🎒",
+    "cat": "actions1",
+    "grade": 3,
+    "ex": [
+      ["Always carry a water bottle when you go hiking.", "去徒步旅行时一定要随身带一个水壶。"],
+      ["The friendly postman carries letters to every house.", "友善的邮递员把信件送到家家户户。"]
+    ]
+  },
+  {
+    "w": "hold",
+    "p": "/həʊld/",
+    "pos": "v.",
+    "zh": "握住；拿着",
+    "e": "🤲",
+    "cat": "actions1",
+    "grade": 2,
+    "ex": [
+      ["Hold my hand tightly when we walk through the crowd.", "穿过人群时紧紧拉着我的手。"],
+      ["This glass pitcher can hold two liters of fresh lemonade.", "这个玻璃水壶能装两升新鲜柠檬水。"]
+    ]
+  },
+  {
+    "w": "grab",
+    "p": "/ɡræb/",
+    "pos": "v.",
+    "zh": "抓住；抓取",
+    "e": "🦀",
+    "cat": "actions1",
+    "grade": 5,
+    "ex": [
+      ["Grab your umbrella before you dash out into the rain.", "冲进雨里前赶紧拿上你的雨伞。"],
+      ["The nimble squirrel grabbed the peanut and darted away.", "敏捷的小松鼠一把抓住花生就飞快溜走了。"]
+    ]
+  },
+  {
+    "w": "catch",
+    "p": "/kætʃ/",
+    "pos": "v.",
+    "zh": "接住；赶上",
+    "e": "⚾",
+    "cat": "actions1",
+    "grade": 2,
+    "ex": [
+      ["Mia jumped high and caught the flying frisbee!", "米娅高高跳起，接住了飞盘！"],
+      ["We left early to catch the morning ferry across the bay.", "我们早早出发去赶早班渡轮横渡海湾。"]
+    ]
+  },
+  {
+    "w": "throw",
+    "p": "/θrəʊ/",
+    "pos": "v.",
+    "zh": "扔；投掷",
+    "e": "🥏",
+    "cat": "actions1",
+    "grade": 2,
+    "ex": [
+      ["Throw the red ball to your partner across the circle.", "把红球扔给圆圈对面的搭档。"],
+      ["Please throw empty wrappers into the recycling bin.", "请把空包装纸扔进回收垃圾桶里。"]
+    ]
+  },
+  {
+    "w": "bounce",
+    "p": "/baʊns/",
+    "pos": "v.",
+    "zh": "弹跳；拍球",
+    "e": "🏀",
+    "cat": "actions1",
+    "grade": 4,
+    "ex": [
+      ["Ben practiced bouncing the basketball with both hands.", "本练习用双手轮流拍篮球。"],
+      ["The bright rubber ball bounced joyfully down the stairs.", "亮闪闪的橡胶球欢快地顺着楼梯弹跳下去。"]
+    ]
+  },
+  {
+    "w": "eat",
+    "p": "/iːt/",
+    "pos": "v.",
+    "zh": "吃",
+    "e": "🍽️",
+    "cat": "actions1",
+    "grade": 1,
+    "ex": [
+      ["Giant pandas eat fresh green bamboo shoots every day.", "大熊猫每天都吃新鲜的嫩绿竹笋。"],
+      ["We ate warm noodles and sweet watermelon for lunch.", "我们午饭吃了热腾腾的面条和甜甜的西瓜。"]
+    ]
+  },
+  {
+    "w": "drink",
+    "p": "/drɪŋk/",
+    "pos": "v.",
+    "zh": "喝；饮用",
+    "e": "🥤",
+    "cat": "actions1",
+    "grade": 1,
+    "ex": [
+      ["Remember to drink plenty of clean water after running.", "跑完步后记得多喝干净的水。"],
+      ["A tiny hummingbird drinks sweet nectar from red blossoms.", "小小的蜂鸟从红花里吸食甜甜的花蜜。"]
+    ]
+  },
+  {
+    "w": "chew",
+    "p": "/tʃuː/",
+    "pos": "v.",
+    "zh": "咀嚼；嚼",
+    "e": "🥕",
+    "cat": "actions1",
+    "grade": 5,
+    "ex": [
+      ["Always chew your food slowly before you finish a bite.", "每一口食物都要细嚼慢咽。"],
+      ["Cows peacefully chew sweet clover in the sunny meadow.", "奶牛在阳光明媚的草地上悠闲地嚼着三叶草。"]
+    ]
+  },
+  {
+    "w": "bite",
+    "p": "/baɪt/",
+    "pos": "v.",
+    "zh": "咬；叮",
+    "e": "🍎",
+    "cat": "actions1",
+    "grade": 4,
+    "ex": [
+      ["She bit happily into the crisp, juicy green pear.", "她开心地咬了一口清脆多汁的青梨。"],
+      ["Mosquitoes often bite people near ponds on summer evenings.", "夏天的傍晚，池塘边的蚊子经常叮人。"]
+    ]
+  },
+  {
+    "w": "lick",
+    "p": "/lɪk/",
+    "pos": "v.",
+    "zh": "舔",
+    "e": "🍦",
+    "cat": "actions1",
+    "grade": 4,
+    "ex": [
+      ["Hurry and lick your strawberry ice cream before it melts!", "快点舔你的草莓冰淇淋，不然就要化啦！"],
+      ["The clean kitten carefully licks its soft white paws.", "爱干净的小猫仔细地舔着自己软软的白爪子。"]
+    ]
+  },
+  {
+    "w": "cook",
+    "p": "/kʊk/",
+    "pos": "v.",
+    "zh": "做饭；烹饪",
+    "e": "🍳",
+    "cat": "actions1",
+    "grade": 2,
+    "ex": [
+      ["Dad cooks delicious tomato egg soup on chilly evenings.", "爸爸会在微凉的傍晚煮美味的番茄鸡蛋汤。"],
+      ["On weekends, we love to cook breakfast together in the kitchen.", "周末我们喜欢在厨房里一起做早饭。"]
+    ]
+  },
+  {
+    "w": "bake",
+    "p": "/beɪk/",
+    "pos": "v.",
+    "zh": "烘烤；烘焙",
+    "e": "🍪",
+    "cat": "actions1",
+    "grade": 4,
+    "ex": [
+      ["Grandma baked twenty golden chocolate chip cookies for us.", "奶奶为我们烤了二十块金黄的巧克力豆曲奇。"],
+      ["The whole house smells wonderful when we bake banana bread.", "我们烤香蕉面包的时候，满屋子都香喷喷的。"]
+    ]
+  },
+  {
+    "w": "boil",
+    "p": "/bɔɪl/",
+    "pos": "v.",
+    "zh": "煮沸；烧开",
+    "e": "🫖",
+    "cat": "actions1",
+    "grade": 5,
+    "ex": [
+      ["Wait for the kettle to boil before making hot cocoa.", "等水壶把水烧开再冲热可可。"],
+      ["Mom boiled fresh corn cobs for our afternoon snack.", "妈妈煮了新鲜的玉米棒当我们的下午点心。"]
+    ]
+  },
+  {
+    "w": "mix",
+    "p": "/mɪks/",
+    "pos": "v.",
+    "zh": "混合；搅拌",
+    "e": "🥣",
+    "cat": "actions1",
+    "grade": 4,
+    "ex": [
+      ["If you mix blue and yellow paint, you get bright green.", "把蓝色和黄色颜料混在一起，就能得到鲜亮的绿色。"],
+      ["First mix the flour, milk, and eggs in a large bowl.", "先把面粉、牛奶和鸡蛋倒在大碗里拌匀。"]
+    ]
+  },
+  {
+    "w": "stir",
+    "p": "/stɜː/",
+    "pos": "v.",
+    "zh": "搅拌；搅动",
+    "e": "🥄",
+    "cat": "actions1",
+    "grade": 5,
+    "ex": [
+      ["Stir the warm milk gently until the honey melts away.", "轻轻搅拌温牛奶，直到蜂蜜完全融化。"],
+      ["Use a wooden spoon to stir the bubbling vegetable soup.", "用木勺搅动咕嘟咕嘟冒泡的蔬菜汤。"]
+    ]
+  },
+  {
+    "w": "peel",
+    "p": "/piːl/",
+    "pos": "v.",
+    "zh": "削皮；剥皮",
+    "e": "🍌",
+    "cat": "actions1",
+    "grade": 4,
+    "ex": [
+      ["My little brother can peel a sweet banana all by himself.", "我小弟弟已经能自己剥甜甜的香蕉了。"],
+      ["Dad peeled four oranges and shared the juicy slices with us.", "爸爸剥了四个橙子，把多汁的果瓣分给我们吃。"]
+    ]
+  },
+  {
+    "w": "pour",
+    "p": "/pɔː/",
+    "pos": "v.",
+    "zh": "倒；倾泻",
+    "e": "🫗",
+    "cat": "actions1",
+    "grade": 5,
+    "ex": [
+      ["Pour the cool apple juice carefully into each glass.", "小心地把冰凉的苹果汁倒进每个杯子里。"],
+      ["Heavy rain poured down from the dark summer clouds.", "夏日乌云中倾盆大雨哗哗落下。"]
+    ]
+  },
+  {
+    "w": "spill",
+    "p": "/spɪl/",
+    "pos": "v.",
+    "zh": "洒出；溢出",
+    "e": "🥛",
+    "cat": "actions1",
+    "grade": 5,
+    "ex": [
+      ["Walk slowly with that full bowl so you do not spill it.", "端着装满的碗慢慢走，别把汤洒出来了。"],
+      ["Oh no, a few drops of milk spilled onto the tablecloth.", "哎呀，几滴牛奶洒在桌布上了。"]
+    ]
+  },
+  {
+    "w": "wash",
+    "p": "/wɒʃ/",
+    "pos": "v.",
+    "zh": "洗；清洗",
+    "e": "🧼",
+    "cat": "actions1",
+    "grade": 1,
+    "ex": [
+      ["Always wash your hands with soap before every meal.", "每顿饭前都要用肥皂洗手。"],
+      ["We washed the muddy bicycle with a sponge and hose.", "我们用海绵和水管把沾满泥的自行车洗干净了。"]
+    ]
+  },
+  {
+    "w": "wipe",
+    "p": "/waɪp/",
+    "pos": "v.",
+    "zh": "擦；擦拭",
+    "e": "🧽",
+    "cat": "actions1",
+    "grade": 4,
+    "ex": [
+      ["Please wipe the blackboard clean before math class starts.", "数学课开始前请把黑板擦干净。"],
+      ["She wiped the fog off the window to watch the falling snow.", "她擦掉窗户上的雾气，欣赏飘落的雪花。"]
+    ]
+  },
+  {
+    "w": "sweep",
+    "p": "/swiːp/",
+    "pos": "v.",
+    "zh": "打扫；清扫",
+    "e": "🧹",
+    "cat": "actions1",
+    "grade": 3,
+    "ex": [
+      ["Every Friday afternoon, our team sweeps the classroom floor.", "每个星期五下午，我们小组都会清扫教室地板。"],
+      ["Uncle Chen swept the fallen yellow leaves into a neat pile.", "陈叔叔把飘落的黄叶扫成了整齐的一堆。"]
+    ]
+  },
+  {
+    "w": "tidy",
+    "p": "/ˈtaɪdi/",
+    "pos": "v.",
+    "zh": "整理；收拾",
+    "e": "🧺",
+    "cat": "actions1",
+    "grade": 4,
+    "ex": [
+      ["Let us tidy up the art corner after painting.", "画完画后我们一起把美术角收拾整齐吧。"],
+      ["Noah tidies his bookshelf every Sunday evening.", "诺亚每个星期天晚上都会整理自己的书架。"]
+    ]
+  },
+  {
+    "w": "fold",
+    "p": "/fəʊld/",
+    "pos": "v.",
+    "zh": "折叠；对折",
+    "e": "🦢",
+    "cat": "actions1",
+    "grade": 4,
+    "ex": [
+      ["My cousin taught me how to fold a paper crane.", "表姐教我怎么折纸鹤。"],
+      ["After breakfast, I neatly fold my warm quilt.", "吃完早饭后，我把暖和的被子叠得整整齐齐。"]
+    ]
+  },
+  {
+    "w": "sew",
+    "p": "/səʊ/",
+    "pos": "v.",
+    "zh": "缝；缝补",
+    "e": "🪡",
+    "cat": "actions1",
+    "grade": 6,
+    "ex": [
+      ["Grandma sewed a shiny yellow button back onto my coat.", "奶奶帮我把一颗亮黄色的扣子重新缝回了外套上。"],
+      ["In craft club, we learned to sew cute felt keychains.", "在手工社团，我们学会了缝制可爱的毛毡钥匙扣。"]
+    ]
+  },
+  {
+    "w": "wear",
+    "p": "/weə/",
+    "pos": "v.",
+    "zh": "穿；戴",
+    "e": "🧥",
+    "cat": "actions1",
+    "grade": 2,
+    "ex": [
+      ["Wear your knitted scarf because the wind feels chilly today.", "今天风有点冷，戴上你的毛线围巾吧。"],
+      ["Astronauts wear special white suits when they explore space.", "宇航员探索太空时会穿着特制的白色宇航服。"]
+    ]
+  },
+  {
+    "w": "wake",
+    "p": "/weɪk/",
+    "pos": "v.",
+    "zh": "醒来；叫醒",
+    "e": "🌅",
+    "cat": "actions1",
+    "grade": 2,
+    "ex": [
+      ["Singing birds outside my window wake me up at seven.", "窗外唱歌的小鸟每天七点把我叫醒。"],
+      ["I woke up early and felt excited for the field trip.", "我一大早就醒了，对郊游感到特别兴奋。"]
+    ]
+  },
+  {
+    "w": "sleep",
+    "p": "/sliːp/",
+    "pos": "v.",
+    "zh": "睡觉；睡眠",
+    "e": "😴",
+    "cat": "actions1",
+    "grade": 1,
+    "ex": [
+      ["Koalas sleep peacefully in eucalyptus trees for many hours.", "考拉每天在桉树上安安静静地睡好几个小时。"],
+      ["Did you sleep soundly in our cozy camping tent last night?", "昨晚你在我们舒服的露营帐篷里睡得香吗？"]
+    ]
+  },
+  {
+    "w": "yawn",
+    "p": "/jɔːn/",
+    "pos": "v.",
+    "zh": "打哈欠",
+    "e": "🥱",
+    "cat": "actions1",
+    "grade": 5,
+    "ex": [
+      ["The sleepy lion opened its big mouth and yawned.", "困倦的狮子张开大嘴打了个哈欠。"],
+      ["When my brother yawns at bedtime, I always yawn too!", "睡前只要哥哥打哈欠，我也会跟着打哈欠！"]
+    ]
+  },
+  {
+    "w": "blink",
+    "p": "/blɪŋk/",
+    "pos": "v.",
+    "zh": "眨眼；闪烁",
+    "e": "👀",
+    "cat": "actions1",
+    "grade": 5,
+    "ex": [
+      ["The wise owl blinked its round golden eyes in the dark.", "聪明的猫头鹰在黑暗中眨了眨圆圆的金眼睛。"],
+      ["Tiny fireflies blinked like magical stars over the pond.", "小萤火虫在池塘上空像神奇的星星一样闪烁。"]
+    ]
+  },
+  {
+    "w": "breathe",
+    "p": "/briːð/",
+    "pos": "v.",
+    "zh": "呼吸",
+    "e": "🌬️",
+    "cat": "actions1",
+    "grade": 6,
+    "ex": [
+      ["Step onto the balcony and breathe the fresh pine air.", "走到阳台上，呼吸一下清新的松林空气吧。"],
+      ["Take a moment to breathe deeply before giving your speech.", "演讲前花点时间深呼吸一下。"]
+    ]
+  },
+  {
+    "w": "blow",
+    "p": "/bləʊ/",
+    "pos": "v.",
+    "zh": "吹；刮风",
+    "e": "🎂",
+    "cat": "actions1",
+    "grade": 3,
+    "ex": [
+      ["Make a sweet wish and blow out all nine birthday candles!", "许个甜甜的愿望，吹灭这九根生日蜡烛吧！"],
+      ["The crisp autumn wind blew colorful kites high into the sky.", "爽朗的秋风把五颜六色的风筝吹上了高空。"]
+    ]
+  },
+  {
+    "w": "dive",
+    "p": "/daɪv/",
+    "pos": "v.",
+    "zh": "跳水；潜水",
+    "e": "🤿",
+    "cat": "actions1",
+    "grade": 5,
+    "ex": [
+      ["Hungry penguins dive swiftly into the icy ocean to catch fish.", "饥饿的企鹅迅速潜入冰冷的大海捕鱼。"],
+      ["She loves to dive beneath the clear waves and watch coral.", "她喜欢潜入清澈的海浪下观察珊瑚。"]
+    ]
+  },
+  {
+    "w": "float",
+    "p": "/fləʊt/",
+    "pos": "v.",
+    "zh": "漂浮；飘动",
+    "e": "🎈",
+    "cat": "actions1",
+    "grade": 5,
+    "ex": [
+      ["Our paper boats floated gently down the sparkling brook.", "我们的纸船顺着波光粼粼的小溪轻轻漂走。"],
+      ["Puffy white clouds float slowly across the bright blue sky.", "蓬松的白云在湛蓝的天空中缓缓飘动。"]
+    ]
+  },
+  {
+    "w": "row",
+    "p": "/rəʊ/",
+    "pos": "v.",
+    "zh": "划船",
+    "e": "🚣",
+    "cat": "actions1",
+    "grade": 4,
+    "ex": [
+      ["Dad and I rowed a wooden boat around the quiet lake.", "我和爸爸划着木船绕着安静的湖面游玩。"],
+      ["We sang cheerful boating songs as we rowed together.", "我们一边齐心协力划船，一边唱着欢快的船歌。"]
+    ]
+  },
+  {
+    "w": "sail",
+    "p": "/seɪl/",
+    "pos": "v.",
+    "zh": "航行；扬帆",
+    "e": "⛵",
+    "cat": "actions1",
+    "grade": 4,
+    "ex": [
+      ["White sailboats glided and sailed smoothly across the harbor.", "白色的帆船平稳地扬帆驶过港湾。"],
+      ["Brave explorers sailed across wide oceans hundreds of years ago.", "几百年前，勇敢的探险家们扬帆穿越了宽广的大海。"]
+    ]
+  },
+  {
+    "w": "ride",
+    "p": "/raɪd/",
+    "pos": "v.",
+    "zh": "骑；乘坐",
+    "e": "🚲",
+    "cat": "actions1",
+    "grade": 2,
+    "ex": [
+      ["I learned to ride my bright blue bicycle without training wheels.", "我学会了不带辅助轮骑我的亮蓝色自行车。"],
+      ["Have you ever ridden a gentle pony at a farm?", "你在农场里骑过温顺的小马吗？"]
+    ]
+  },
+  {
+    "w": "drive",
+    "p": "/draɪv/",
+    "pos": "v.",
+    "zh": "驾驶；开车",
+    "e": "🚗",
+    "cat": "actions1",
+    "grade": 3,
+    "ex": [
+      ["Mom drives carefully whenever the mountain road gets foggy.", "山路起雾时，妈妈总是小心翼翼地开车。"],
+      ["Tomorrow we will drive to the seaside to build sandcastles.", "明天我们开车去海边堆沙堡。"]
+    ]
+  },
+  {
+    "w": "open",
+    "p": "/ˈəʊpən/",
+    "pos": "v.",
+    "zh": "打开；开启",
+    "e": "🎁",
+    "cat": "actions1",
+    "grade": 1,
+    "ex": [
+      ["Please open the window to let the sweet spring air in.", "请打开窗户，让清甜的春风吹进来。"],
+      ["Sam excitedly opened the silver box and found a robot toy.", "萨姆兴奋地打开银色盒子，发现了一个机器人玩具。"]
+    ]
+  },
+  {
+    "w": "close",
+    "p": "/kləʊz/",
+    "pos": "v.",
+    "zh": "关闭；合上",
+    "e": "📕",
+    "cat": "actions1",
+    "grade": 1,
+    "ex": [
+      ["Close your eyes and guess which fruit I am holding.", "闭上眼睛，猜猜我手里拿着什么水果。"],
+      ["Remember to close the garden gate so the puppy stays safe.", "记得关好花园的门，这样小狗才安全。"]
+    ]
+  },
+  {
+    "w": "unlock",
+    "p": "/ʌnˈlɒk/",
+    "pos": "v.",
+    "zh": "开锁；解开",
+    "e": "🔓",
+    "cat": "actions1",
+    "grade": 6,
+    "ex": [
+      ["She used a tiny brass key to unlock her secret diary.", "她用一把小小的铜钥匙打开了她的秘密日记本。"],
+      ["Reading great books can unlock amazing new worlds of knowledge.", "读好书能为我们打开奇妙的知识新世界。"]
+    ]
+  },
+  {
+    "w": "pack",
+    "p": "/pæk/",
+    "pos": "v.",
+    "zh": "打包；收拾行李",
+    "e": "🧳",
+    "cat": "actions1",
+    "grade": 4,
+    "ex": [
+      ["I always pack my schoolbag before going to bed.", "我每天睡觉前都会收拾好书包。"],
+      ["Mom packed crunchy sandwiches and apples for our picnic.", "妈妈为我们野餐打包了酥脆的三明治和苹果。"]
+    ]
+  },
+  {
+    "w": "wrap",
+    "p": "/ræp/",
+    "pos": "v.",
+    "zh": "包；裹",
+    "e": "🎀",
+    "cat": "actions1",
+    "grade": 5,
+    "ex": [
+      ["We wrapped Teacher's Day gifts in sparkly star paper.", "我们用闪亮的星星包装纸包好了教师节礼物。"],
+      ["Wrap yourself in a soft wool blanket after coming in from the snow.", "从雪地里回来后，用柔软的羊毛毯把自己裹起来吧。"]
+    ]
+  },
+  {
+    "w": "build",
+    "p": "/bɪld/",
+    "pos": "v.",
+    "zh": "建造；搭建",
+    "e": "🧱",
+    "cat": "actions1",
+    "grade": 3,
+    "ex": [
+      ["Busy swallows build cozy mud nests under the roof.", "忙碌的燕子在屋檐下搭建舒适的泥窝。"],
+      ["Let us build a giant rainbow bridge out of wooden blocks.", "我们用木积木搭一座大大的彩虹桥吧。"]
+    ]
+  },
+  {
+    "w": "make",
+    "p": "/meɪk/",
+    "pos": "v.",
+    "zh": "制作；做",
+    "e": "🎨",
+    "cat": "actions1",
+    "grade": 1,
+    "ex": [
+      ["Our class made colorful paper lanterns for the Lantern Festival.", "我们班为元宵节做了五颜六色的纸灯笼。"],
+      ["Can you make a cute snowman with a carrot nose?", "你能堆一个长着胡萝卜鼻子的可爱雪人吗？"]
+    ]
+  },
+  {
+    "w": "fix",
+    "p": "/fɪks/",
+    "pos": "v.",
+    "zh": "修理；固定",
+    "e": "🔧",
+    "cat": "actions1",
+    "grade": 3,
+    "ex": [
+      ["My clever dad fixed the wobbly wheel on my scooter.", "聪明的爸爸修好了我滑板车上晃动的轮子。"],
+      ["We used clear tape to fix the torn page of the storybook.", "我们用透明胶带粘好了故事书撕破的那一页。"]
+    ]
+  },
+  {
+    "w": "repair",
+    "p": "/rɪˈpeə/",
+    "pos": "v.",
+    "zh": "修复；修补",
+    "e": "🛠️",
+    "cat": "actions1",
+    "grade": 6,
+    "ex": [
+      ["The friendly shoemaker repaired my favorite hiking boots.", "友善的修鞋匠帮我修补好了最喜欢的登山靴。"],
+      ["Workers arrived early to repair the wooden park bench.", "工人们一大早就来修理公园里的木长椅了。"]
+    ]
+  },
+  {
+    "w": "break",
+    "p": "/breɪk/",
+    "pos": "v.",
+    "zh": "打破；折断",
+    "e": "🥚",
+    "cat": "actions1",
+    "grade": 3,
+    "ex": [
+      ["Be gentle with that teacup so it does not break.", "拿那个茶杯要轻一点，别摔碎了。"],
+      ["A fluffy yellow chick broke out of its speckled shell.", "一只毛茸茸的小黄鸡破壳而出了。"]
+    ]
+  },
+  {
+    "w": "cut",
+    "p": "/kʌt/",
+    "pos": "v.",
+    "zh": "剪；切",
+    "e": "✂️",
+    "cat": "actions1",
+    "grade": 1,
+    "ex": [
+      ["Use safety scissors to cut out shiny paper snowflakes.", "用安全剪刀剪出闪闪发光的纸雪花吧。"],
+      ["Mom cut the birthday cake into twelve neat slices.", "妈妈把生日蛋糕切成了十二块整齐的小块。"]
+    ]
+  },
+  {
+    "w": "dig",
+    "p": "/dɪɡ/",
+    "pos": "v.",
+    "zh": "挖；掘",
+    "e": "⛏️",
+    "cat": "actions1",
+    "grade": 4,
+    "ex": [
+      ["We dug a deep moat around our sandcastle at the beach.", "我们在海滩上绕着沙堡挖了一条深深的护城河。"],
+      ["The excited puppy dug a small hole to hide its favorite bone.", "兴奋的小狗挖了个小洞来藏它最爱的骨头。"]
+    ]
+  },
+  {
+    "w": "pick",
+    "p": "/pɪk/",
+    "pos": "v.",
+    "zh": "采摘；挑选",
+    "e": "🍓",
+    "cat": "actions1",
+    "grade": 3,
+    "ex": [
+      ["Last Saturday we picked baskets of sweet red strawberries.", "上周六我们摘了好几篮甜甜的红草莓。"],
+      ["Please pick up any stray crayons from the classroom floor.", "请把掉在教室地板上的蜡笔捡起来。"]
+    ]
+  },
+  {
+    "w": "gather",
+    "p": "/ˈɡæðə/",
+    "pos": "v.",
+    "zh": "聚集；收集",
+    "e": "🌰",
+    "cat": "actions1",
+    "grade": 6,
+    "ex": [
+      ["Busy squirrels gather tasty nuts before winter arrives.", "忙碌的小松鼠在冬天到来前收集美味的坚果。"],
+      ["All the campers gathered around the crackling fire to sing.", "所有露营的小伙伴围聚在噼啪作响的篝火旁唱歌。"]
+    ]
+  },
+  {
+    "w": "collect",
+    "p": "/kəˈlekt/",
+    "pos": "v.",
+    "zh": "收集；收藏",
+    "e": "🐚",
+    "cat": "actions1",
+    "grade": 6,
+    "ex": [
+      ["My friend Grace collects colorful seashells from every beach.", "我的朋友格蕾丝在每片海滩上都会收集五彩的贝壳。"],
+      ["Our class collected gently used books for rural schools.", "我们班收集了许多整洁的二手书捐给乡村学校。"]
+    ]
+  },
+  {
+    "w": "hide",
+    "p": "/haɪd/",
+    "pos": "v.",
+    "zh": "藏；躲藏",
+    "e": "🙈",
+    "cat": "actions1",
+    "grade": 2,
+    "ex": [
+      ["Let us hide behind the big pine tree during hide-and-seek.", "玩捉迷藏时我们躲在大松树后面吧。"],
+      ["The shy turtle hid its head inside its patterned shell.", "害羞的小乌龟把脑袋缩进了带花纹的壳里。"]
+    ]
+  },
+  {
+    "w": "find",
+    "p": "/faɪnd/",
+    "pos": "v.",
+    "zh": "找到；发现",
+    "e": "🔍",
+    "cat": "actions1",
+    "grade": 2,
+    "ex": [
+      ["Hooray! I finally found my missing purple mitten under the sofa.", "太棒了！我终于在沙发底下找到了弄丢的紫色手套。"],
+      ["Can you find the four-leaf clover hidden in this patch?", "你能在这片草丛里找到藏着的四叶草吗？"]
+    ]
+  },
+  {
+    "w": "lose",
+    "p": "/luːz/",
+    "pos": "v.",
+    "zh": "丢失；输掉",
+    "e": "🔑",
+    "cat": "actions1",
+    "grade": 3,
+    "ex": [
+      ["Write your name on your ruler so you will not lose it.", "把你的名字写在尺子上，这样就不容易弄丢了。"],
+      ["Even if we lose a game, we still learn and have fun.", "就算输了一场比赛，我们依然能学到东西并玩得开心。"]
+    ]
+  },
+  {
+    "w": "give",
+    "p": "/ɡɪv/",
+    "pos": "v.",
+    "zh": "给；赠送",
+    "e": "💐",
+    "cat": "actions1",
+    "grade": 1,
+    "ex": [
+      ["I gave Mom a handmade card filled with bright drawings.", "我送给妈妈一张画满鲜艳图画的手工贺卡。"],
+      ["Sharing snacks gives everyone a big smile at break time.", "课间分享零食会让每个人都露出灿烂的笑容。"]
+    ]
+  },
+  {
+    "w": "take",
+    "p": "/teɪk/",
+    "pos": "v.",
+    "zh": "拿；带走；拍",
+    "e": "📷",
+    "cat": "actions1",
+    "grade": 1,
+    "ex": [
+      ["Let us take a cheerful group photo beside the waterfall.", "我们在瀑布旁边拍一张开心的合照吧。"],
+      ["Take a raincoat with you because gray clouds are rolling in.", "带上雨衣吧，乌云正飘过来呢。"]
+    ]
+  },
+  {
+    "w": "bring",
+    "p": "/brɪŋ/",
+    "pos": "v.",
+    "zh": "带来；拿来",
+    "e": "🍱",
+    "cat": "actions1",
+    "grade": 2,
+    "ex": [
+      ["Please bring your colored pencils to tomorrow's art workshop.", "明天的美术课请带上你的彩色铅笔。"],
+      ["Warm spring showers bring thousands of blooming wildflowers.", "温暖的春雨带来了成千上万朵盛开的野花。"]
+    ]
+  },
+  {
+    "w": "send",
+    "p": "/send/",
+    "pos": "v.",
+    "zh": "寄；发送",
+    "e": "✉️",
+    "cat": "actions1",
+    "grade": 3,
+    "ex": [
+      ["I sent a sunny postcard from Hainan to my pen pal.", "我从海南给笔友寄了一张充满阳光的明信片。"],
+      ["Grandpa sends us funny kitten videos every weekend.", "爷爷每个周末都会给我们发有趣的小猫视频。"]
+    ]
+  },
+  {
+    "w": "put",
+    "p": "/pʊt/",
+    "pos": "v.",
+    "zh": "放；放置",
+    "e": "📦",
+    "cat": "actions1",
+    "grade": 1,
+    "ex": [
+      ["Put the shiny red apples into the woven fruit bowl.", "把亮晶晶的红苹果放进编织果篮里。"],
+      ["Please put on your sunhat before playing in the yard.", "在院子里玩耍前请戴上你的遮阳帽。"]
+    ]
+  },
+  {
+    "w": "hang",
+    "p": "/hæŋ/",
+    "pos": "v.",
+    "zh": "挂；悬挂",
+    "e": "🏮",
+    "cat": "actions1",
+    "grade": 4,
+    "ex": [
+      ["We hung glowing red lanterns along the front porch.", "我们在前廊上挂起了亮堂堂的红灯笼。"],
+      ["Remember to hang your wet raincoat on the wooden hook.", "记得把湿雨衣挂在木衣钩上。"]
+    ]
+  },
+  {
+    "w": "draw",
+    "p": "/drɔː/",
+    "pos": "v.",
+    "zh": "画；绘画",
+    "e": "🖍️",
+    "cat": "actions1",
+    "grade": 1,
+    "ex": [
+      ["Olivia loves to draw friendly dragons and starry skies.", "奥利维亚最喜欢画友善的小龙和星空。"],
+      ["Let us draw a treasure map for our backyard adventure.", "我们为后院探险画一张藏宝图吧。"]
+    ]
+  },
+  {
+    "w": "write",
+    "p": "/raɪt/",
+    "pos": "v.",
+    "zh": "写；写作",
+    "e": "✏️",
+    "cat": "actions1",
+    "grade": 1,
+    "ex": [
+      ["I write three happy things in my notebook every night.", "我每天晚上都在笔记本里写下三件开心的事。"],
+      ["She wrote a funny poem about a dancing penguin.", "她写了一首关于会跳舞的企鹅的有趣小诗。"]
+    ]
+  },
+  {
+    "w": "read",
+    "p": "/riːd/",
+    "pos": "v.",
+    "zh": "读；阅读",
+    "e": "📖",
+    "cat": "actions1",
+    "grade": 1,
+    "ex": [
+      ["Dad reads exciting adventure stories to us before bedtime.", "爸爸每天睡前都会给我们读精彩的探险故事。"],
+      ["I love to read comic books under the shady willow tree.", "我喜欢在阴凉的柳树下看漫画书。"]
+    ]
+  }
+]

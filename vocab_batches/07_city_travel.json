@@ -1,0 +1,1432 @@
+[
+  {
+    "w": "city",
+    "p": "/ˈsɪti/",
+    "pos": "n.",
+    "zh": "城市",
+    "e": "🏙️",
+    "cat": "city",
+    "grade": 3,
+    "ex": [
+      ["Tall buildings shine brightly in our city at night.", "夜晚，我们城市里的高楼闪耀着明亮的灯光。"],
+      ["My uncle moved to a big seaside city last summer.", "去年夏天，我叔叔搬到了一座海滨大城市。"]
+    ]
+  },
+  {
+    "w": "town",
+    "p": "/taʊn/",
+    "pos": "n.",
+    "zh": "城镇；小镇",
+    "e": "🏘️",
+    "cat": "city",
+    "grade": 4,
+    "ex": [
+      ["Everyone knows each other in this quiet little town.", "在这个安静的小镇里，大家彼此都认识。"],
+      ["We rode bikes to the bakery in the center of town.", "我们骑自行车去了镇中心的面包店。"]
+    ]
+  },
+  {
+    "w": "village",
+    "p": "/ˈvɪlɪdʒ/",
+    "pos": "n.",
+    "zh": "村庄；乡村",
+    "e": "🏡",
+    "cat": "city",
+    "grade": 4,
+    "ex": [
+      ["Green hills surround my grandparents' peaceful village.", "青山环绕着我爷爷奶奶居住的宁静村庄。"],
+      ["Clear water flows through a stream beside the village.", "清澈的溪水从村庄旁边潺潺流过。"]
+    ]
+  },
+  {
+    "w": "country",
+    "p": "/ˈkʌntri/",
+    "pos": "n.",
+    "zh": "国家；乡村",
+    "e": "🗺️",
+    "cat": "city",
+    "grade": 4,
+    "ex": [
+      ["Pandas are a beloved treasure of our country.", "大熊猫是我们国家深受喜爱的珍宝。"],
+      ["Which country would you like to visit on your next trip?", "下次旅行你想去哪个国家看看呢？"]
+    ]
+  },
+  {
+    "w": "nation",
+    "p": "/ˈneɪʃn/",
+    "pos": "n.",
+    "zh": "国家；民族",
+    "e": "🚩",
+    "cat": "city",
+    "grade": 6,
+    "ex": [
+      ["Athletes from every nation waved happily at the opening show.", "来自各国的运动员在开幕式上开心地挥手致意。"],
+      ["People across the nation celebrated the lantern festival together.", "全国人民一起欢度了元宵节。"]
+    ]
+  },
+  {
+    "w": "capital",
+    "p": "/ˈkæpɪtl/",
+    "pos": "n.",
+    "zh": "首都",
+    "e": "🏛️",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["Beijing is the lively capital of China.", "北京是充满活力的中国首都。"],
+      ["Our class learned the names of ten world capitals today.", "今天我们班学了十个世界首都的名字。"]
+    ]
+  },
+  {
+    "w": "downtown",
+    "p": "/ˌdaʊnˈtaʊn/",
+    "pos": "n.",
+    "zh": "市中心；商业区",
+    "e": "🌆",
+    "cat": "city",
+    "grade": 6,
+    "ex": [
+      ["Mom took me downtown to pick out a birthday gift.", "妈妈带我去市中心挑选了一份生日礼物。"],
+      ["Buses run every five minutes through the busy downtown area.", "公交车每五分钟就穿过一次繁华的市中心。"]
+    ]
+  },
+  {
+    "w": "suburb",
+    "p": "/ˈsʌbɜːrb/",
+    "pos": "n.",
+    "zh": "郊区",
+    "e": "🏡",
+    "cat": "city",
+    "grade": 6,
+    "ex": [
+      ["Many families enjoy gardening in the quiet suburbs.", "许多家庭喜欢在安静的郊区种花种草。"],
+      ["Dad drives forty minutes from our suburb to his office.", "爸爸从我们住的郊区开车到办公室要四十分钟。"]
+    ]
+  },
+  {
+    "w": "north",
+    "p": "/nɔːrθ/",
+    "pos": "n.",
+    "zh": "北方；北面",
+    "e": "⬆️",
+    "cat": "city",
+    "grade": 4,
+    "ex": [
+      ["Wild geese fly back to the north when spring arrives.", "春天到来时，大雁会飞回北方。"],
+      ["Walk north for two blocks and you will spot the museum.", "往北走两个街区，你就能看见博物馆了。"]
+    ]
+  },
+  {
+    "w": "south",
+    "p": "/saʊθ/",
+    "pos": "n.",
+    "zh": "南方；南面",
+    "e": "⬇️",
+    "cat": "city",
+    "grade": 4,
+    "ex": [
+      ["Warm rain falls often in the south during summer.", "夏天南方常常下起温暖的雨。"],
+      ["Our classroom windows face south so sunlight pours in.", "我们教室的窗户朝南，阳光洒满屋内。"]
+    ]
+  },
+  {
+    "w": "east",
+    "p": "/iːst/",
+    "pos": "n.",
+    "zh": "东方；东面",
+    "e": "➡️",
+    "cat": "city",
+    "grade": 4,
+    "ex": [
+      ["The morning sun rises slowly in the east.", "清晨的太阳从东方缓缓升起。"],
+      ["A small garden sits on the east side of the station.", "车站的东侧有一个小花园。"]
+    ]
+  },
+  {
+    "w": "west",
+    "p": "/west/",
+    "pos": "n.",
+    "zh": "西方；西面",
+    "e": "⬅️",
+    "cat": "city",
+    "grade": 4,
+    "ex": [
+      ["Orange clouds glowed in the west as the sun went down.", "太阳西沉时，西边的橙色云朵闪闪发光。"],
+      ["Turn west at the bakery to reach the riverfront.", "在面包店处往西转就能到达河畔。"]
+    ]
+  },
+  {
+    "w": "China",
+    "p": "/ˈtʃaɪnə/",
+    "pos": "n.",
+    "zh": "中国",
+    "e": "🇨🇳",
+    "cat": "city",
+    "grade": 3,
+    "ex": [
+      ["The Great Wall is a famous wonder in China.", "长城是中国举世闻名的奇迹。"],
+      ["High-speed trains connect many cities across China.", "高铁把中国许多城市紧密连在一起。"]
+    ]
+  },
+  {
+    "w": "America",
+    "p": "/əˈmerɪkə/",
+    "pos": "n.",
+    "zh": "美国；美洲",
+    "e": "🇺🇸",
+    "cat": "city",
+    "grade": 3,
+    "ex": [
+      ["My pen pal lives near a big lake in America.", "我的笔友住在美国一个大湖附近。"],
+      ["We saw exciting dinosaur fossils from America at the exhibition.", "我们在展览上看到了来自美国的神奇恐龙化石。"]
+    ]
+  },
+  {
+    "w": "Britain",
+    "p": "/ˈbrɪtn/",
+    "pos": "n.",
+    "zh": "英国；不列颠",
+    "e": "🇬🇧",
+    "cat": "city",
+    "grade": 4,
+    "ex": [
+      ["Red double-decker buses are a famous sight in Britain.", "红色双层巴士是英国著名的风景线。"],
+      ["Our new English teacher comes from a coastal town in Britain.", "我们的新英语老师来自英国的一座海滨小镇。"]
+    ]
+  },
+  {
+    "w": "France",
+    "p": "/fræns/",
+    "pos": "n.",
+    "zh": "法国",
+    "e": "🇫🇷",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["France is famous for its delicious bread and art museums.", "法国以美味的面包和艺术博物馆闻名。"],
+      ["My sister drew purple lavender fields in southern France.", "我姐姐画了法国南部紫色的薰衣草田。"]
+    ]
+  },
+  {
+    "w": "Japan",
+    "p": "/dʒəˈpæn/",
+    "pos": "n.",
+    "zh": "日本",
+    "e": "🇯🇵",
+    "cat": "city",
+    "grade": 4,
+    "ex": [
+      ["Pink cherry blossoms bloom across Japan every spring.", "每年春天，粉色的樱花在日本各地绽放。"],
+      ["Fast bullet trains zoom past snowy mountains in Japan.", "飞驰的新干线列车从日本的雪山旁掠过。"]
+    ]
+  },
+  {
+    "w": "Australia",
+    "p": "/ɔːˈstreɪliə/",
+    "pos": "n.",
+    "zh": "澳大利亚",
+    "e": "🇦🇺",
+    "cat": "city",
+    "grade": 4,
+    "ex": [
+      ["Kangaroos hop across sunny grasslands in Australia.", "袋鼠在澳大利亚阳光明媚的草地上欢快跳跃。"],
+      ["December is warm summer weather in Australia.", "澳大利亚的十二月正是温暖的夏天。"]
+    ]
+  },
+  {
+    "w": "Canada",
+    "p": "/ˈkænədə/",
+    "pos": "n.",
+    "zh": "加拿大",
+    "e": "🇨🇦",
+    "cat": "city",
+    "grade": 4,
+    "ex": [
+      ["Bright red maple leaves cover the hills of Canada in autumn.", "秋天，火红的枫叶铺满加拿大的山坡。"],
+      ["My cousin sent me sweet maple syrup from Canada.", "我表哥从加拿大给我寄来了甜甜的枫糖浆。"]
+    ]
+  },
+  {
+    "w": "Beijing",
+    "p": "/ˌbeɪˈdʒɪŋ/",
+    "pos": "n.",
+    "zh": "北京",
+    "e": "🏮",
+    "cat": "city",
+    "grade": 3,
+    "ex": [
+      ["We visited the Palace Museum during our holiday in Beijing.", "假期去北京时，我们参观了故宫博物院。"],
+      ["Golden ginkgo leaves line the streets of Beijing in October.", "十月，金黄的银杏叶装点着北京的大街小巷。"]
+    ]
+  },
+  {
+    "w": "London",
+    "p": "/ˈlʌndən/",
+    "pos": "n.",
+    "zh": "伦敦",
+    "e": "🎡",
+    "cat": "city",
+    "grade": 4,
+    "ex": [
+      ["Big Ben chimes loudly near the river in London.", "大本钟在伦敦的河畔敲响洪亮的钟声。"],
+      ["You can see the whole skyline of London from the giant wheel.", "坐上摩天轮，你可以俯瞰伦敦整片城市天际线。"]
+    ]
+  },
+  {
+    "w": "Paris",
+    "p": "/ˈpærɪs/",
+    "pos": "n.",
+    "zh": "巴黎",
+    "e": "🗼",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["The Eiffel Tower sparkles like stars over Paris every evening.", "每天傍晚，埃菲尔铁塔在巴黎上空像星辰般闪耀。"],
+      ["Little boats glide smoothly along the Seine River in Paris.", "游船沿着巴黎的塞纳河平稳滑行。"]
+    ]
+  },
+  {
+    "w": "street",
+    "p": "/striːt/",
+    "pos": "n.",
+    "zh": "街道",
+    "e": "🛣️",
+    "cat": "city",
+    "grade": 3,
+    "ex": [
+      ["Colorful flags hung above the street for the spring parade.", "为了春季游行，街道上方挂满了五颜六色的彩旗。"],
+      ["Always look left and right before stepping onto the street.", "踏上马路前，一定要先左右看看。"]
+    ]
+  },
+  {
+    "w": "road",
+    "p": "/roʊd/",
+    "pos": "n.",
+    "zh": "道路；马路",
+    "e": "🛤️",
+    "cat": "city",
+    "grade": 3,
+    "ex": [
+      ["This winding mountain road leads to a crystal lake.", "这条蜿蜒的山路通往一片清澈的湖泊。"],
+      ["Workers paved the bumpy road with smooth new asphalt.", "工人们用平整的新沥青把坑洼的道路铺好了。"]
+    ]
+  },
+  {
+    "w": "avenue",
+    "p": "/ˈævənuː/",
+    "pos": "n.",
+    "zh": "林荫大道；大街",
+    "e": "🌳",
+    "cat": "city",
+    "grade": 6,
+    "ex": [
+      ["Tall plane trees shade the wide avenue on hot days.", "炎热的日子里，高大的梧桐树为宽阔的大道撑起浓荫。"],
+      ["The public library stands at the end of Maple Avenue.", "公共图书馆坐落在枫树大道的尽头。"]
+    ]
+  },
+  {
+    "w": "lane",
+    "p": "/leɪn/",
+    "pos": "n.",
+    "zh": "小巷；车道",
+    "e": "🚲",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["Cyclists ride safely inside the painted bike lane.", "骑车人在划好线的自行车道上安全骑行。"],
+      ["A friendly cat napped on a stone wall in the narrow lane.", "一只友善的小猫在窄巷的石墙上打盹。"]
+    ]
+  },
+  {
+    "w": "highway",
+    "p": "/ˈhaɪweɪ/",
+    "pos": "n.",
+    "zh": "高速公路；公路",
+    "e": "🛣️",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["Cars travel smoothly along the coastal highway.", "汽车沿着海滨高速公路平稳飞驰。"],
+      ["We stopped at a rest area beside the highway for snacks.", "我们在高速公路旁的服务区停下来买了点心。"]
+    ]
+  },
+  {
+    "w": "sidewalk",
+    "p": "/ˈsaɪdwɔːk/",
+    "pos": "n.",
+    "zh": "人行道",
+    "e": "🚶",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["Children drew hopscotch squares with chalk on the sidewalk.", "孩子们用粉笔在人行道上画了跳房子格子。"],
+      ["Please keep your puppy close while walking on the sidewalk.", "在人行道上散步时，请牵紧你的小狗。"]
+    ]
+  },
+  {
+    "w": "crosswalk",
+    "p": "/ˈkrɔːswɔːk/",
+    "pos": "n.",
+    "zh": "斑马线；人行横道",
+    "e": "🦓",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["Drivers slowed down politely at the white crosswalk.", "司机们在白色的斑马线前礼貌地减速停下。"],
+      ["A crossing guard guided students across the busy crosswalk.", "交通协管员护送学生们走过繁忙的人行横道。"]
+    ]
+  },
+  {
+    "w": "corner",
+    "p": "/ˈkɔːrnər/",
+    "pos": "n.",
+    "zh": "拐角；街角",
+    "e": "↪️",
+    "cat": "city",
+    "grade": 4,
+    "ex": [
+      ["A cozy flower stand sits right on the street corner.", "街角处正好有一个温馨的小花摊。"],
+      ["Turn right at the next corner to find the ice cream shop.", "在下个拐角右转就能找到冰淇淋店。"]
+    ]
+  },
+  {
+    "w": "square",
+    "p": "/skwer/",
+    "pos": "n.",
+    "zh": "广场",
+    "e": "⛲",
+    "cat": "city",
+    "grade": 4,
+    "ex": [
+      ["White pigeons fluttered down onto the sunny town square.", "白鸽振翅落到阳光灿烂的城镇广场上。"],
+      ["Kids flew kite dragons across the open square on Sunday.", "周日，孩子们在开阔的广场上放飞了长龙风筝。"]
+    ]
+  },
+  {
+    "w": "plaza",
+    "p": "/ˈplɑːzə/",
+    "pos": "n.",
+    "zh": "商业广场；露天广场",
+    "e": "🏛️",
+    "cat": "city",
+    "grade": 6,
+    "ex": [
+      ["Street musicians played cheerful violins in the plaza.", "街头音乐家在广场上拉起欢快的小提琴。"],
+      ["Lanterns lit up the shopping plaza before the New Year.", "新年前夕，红灯笼把商业广场照得通明。"]
+    ]
+  },
+  {
+    "w": "overpass",
+    "p": "/ˈoʊvərpæs/",
+    "pos": "n.",
+    "zh": "天桥；立交桥",
+    "e": "🌉",
+    "cat": "city",
+    "grade": 6,
+    "ex": [
+      ["We walked safely across the foot overpass above the traffic.", "我们安全地走过车水马龙上方的人行天桥。"],
+      ["From the overpass, toy-sized buses rolled underneath us.", "从天桥上往下看，像玩具一样小的公交车在脚下驶过。"]
+    ]
+  },
+  {
+    "w": "tunnel",
+    "p": "/ˈtʌnl/",
+    "pos": "n.",
+    "zh": "隧道；地道",
+    "e": "🚇",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["The train headlights switched on inside the dark mountain tunnel.", "火车驶入漆黑的山洞隧道时亮起了车头灯。"],
+      ["We cheered when our car popped out of the long tunnel into sunlight.", "当汽车冲出长长的隧道重见阳光时，我们欢呼起来。"]
+    ]
+  },
+  {
+    "w": "fountain",
+    "p": "/ˈfaʊntn/",
+    "pos": "n.",
+    "zh": "喷泉",
+    "e": "⛲",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["Water danced to classical music in the glowing fountain.", "发光喷泉里的水柱随着古典音乐翩翩起舞。"],
+      ["A tiny rainbow appeared in the cool mist above the fountain.", "喷泉上方清凉的水雾中出现了一道小小彩虹。"]
+    ]
+  },
+  {
+    "w": "statue",
+    "p": "/ˈstætʃuː/",
+    "pos": "n.",
+    "zh": "雕像；雕塑",
+    "e": "🗽",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["Tourists snapped photos beside the bronze lion statue.", "游客们在铜狮子雕像旁边拍下了合影。"],
+      ["A sparrow perched playfully on the hat of the old statue.", "一只麻雀调皮地停在古老雕像的帽子上。"]
+    ]
+  },
+  {
+    "w": "bench",
+    "p": "/bentʃ/",
+    "pos": "n.",
+    "zh": "长椅",
+    "e": "🪑",
+    "cat": "city",
+    "grade": 4,
+    "ex": [
+      ["Grandpa sat on a wooden bench reading his morning newspaper.", "爷爷坐在木长椅上看早报。"],
+      ["Let's rest on that shady bench and share our orange slices.", "我们去那张阴凉的长椅上歇歇脚，分橘子吃吧。"]
+    ]
+  },
+  {
+    "w": "streetlight",
+    "p": "/ˈstriːtlaɪt/",
+    "pos": "n.",
+    "zh": "路灯",
+    "e": "💡",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["Warm streetlights blinked on one by one at dusk.", "黄昏时分，温暖的路灯一盏接一盏地亮了起来。"],
+      ["Snowflakes swirled gently under the yellow glow of the streetlight.", "雪花在路灯昏黄的光晕下轻盈飞舞。"]
+    ]
+  },
+  {
+    "w": "traffic",
+    "p": "/ˈtræfɪk/",
+    "pos": "n.",
+    "zh": "交通；车流",
+    "e": "🚦",
+    "cat": "city",
+    "grade": 4,
+    "ex": [
+      ["Morning traffic moves slowly near the school gate.", "早高峰时，校门口附近的车流走得很慢。"],
+      ["Obeying traffic rules keeps every child safe on the way home.", "遵守交通规则能让每个孩子平安回家。"]
+    ]
+  },
+  {
+    "w": "sign",
+    "p": "/saɪn/",
+    "pos": "n.",
+    "zh": "标志；指示牌",
+    "e": "🛑",
+    "cat": "city",
+    "grade": 4,
+    "ex": [
+      ["The bright red stop sign tells every driver to pause.", "鲜红的停车标志提醒每位司机停下来。"],
+      ["Follow the green arrow sign to find the subway platform.", "跟着绿色箭头指示牌就能找到地铁站台。"]
+    ]
+  },
+  {
+    "w": "market",
+    "p": "/ˈmɑːrkɪt/",
+    "pos": "n.",
+    "zh": "市场；集市",
+    "e": "🧺",
+    "cat": "city",
+    "grade": 4,
+    "ex": [
+      ["Fresh strawberries and crisp greens fill the morning market.", "早市上摆满了新鲜的草莓和脆嫩的青菜。"],
+      ["Farmers brought sweet honey and handmade baskets to the weekend market.", "农夫们带着香甜的蜂蜜和手工竹篮来到周末集市。"]
+    ]
+  },
+  {
+    "w": "supermarket",
+    "p": "/ˈsuːpərmɑːrkɪt/",
+    "pos": "n.",
+    "zh": "超市",
+    "e": "🛒",
+    "cat": "city",
+    "grade": 3,
+    "ex": [
+      ["I helped Mom push the shiny cart around the supermarket.", "我帮妈妈在超市里推着亮晶晶的购物车。"],
+      ["We bought milk, eggs, and yogurt at the neighborhood supermarket.", "我们在社区超市买了牛奶、鸡蛋和酸奶。"]
+    ]
+  },
+  {
+    "w": "mall",
+    "p": "/mɔːl/",
+    "pos": "n.",
+    "zh": "大型购物中心",
+    "e": "🏬",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["The glass roof of the shopping mall lets in bright daylight.", "大型购物中心的玻璃屋顶透进明亮的日光。"],
+      ["We went skating inside the winter rink at the new mall.", "我们去新商场里的室内冰场滑了冰。"]
+    ]
+  },
+  {
+    "w": "shop",
+    "p": "/ʃɑːp/",
+    "pos": "n.",
+    "zh": "商店；小铺",
+    "e": "🏪",
+    "cat": "city",
+    "grade": 2,
+    "ex": [
+      ["A tiny bell chimes whenever you open the candy shop door.", "每当你推开糖果店的门，小铃铛就会叮当作响。"],
+      ["My neighbor runs a tidy repair shop for bicycles.", "我的邻居开了一家整洁的修车铺。"]
+    ]
+  },
+  {
+    "w": "store",
+    "p": "/stɔːr/",
+    "pos": "n.",
+    "zh": "商店；百货店",
+    "e": "🛍️",
+    "cat": "city",
+    "grade": 3,
+    "ex": [
+      ["The corner convenience store stays open late for travelers.", "街角的便利店营业到很晚，方便过路旅客。"],
+      ["Let's visit the art store to buy colorful watercolor pencils.", "咱们去美术用品店买彩色水彩笔吧。"]
+    ]
+  },
+  {
+    "w": "bookstore",
+    "p": "/ˈbʊkstɔːr/",
+    "pos": "n.",
+    "zh": "书店",
+    "e": "📚",
+    "cat": "city",
+    "grade": 4,
+    "ex": [
+      ["The cozy bookstore has soft beanbags for young readers.", "这家温馨的书店为小读者准备了软绵绵的懒人沙发。"],
+      ["I found an exciting space adventure novel at the bookstore.", "我在书店里找到了一本精彩的太空探险小说。"]
+    ]
+  },
+  {
+    "w": "pharmacy",
+    "p": "/ˈfɑːrməsi/",
+    "pos": "n.",
+    "zh": "药店；药房",
+    "e": "💊",
+    "cat": "city",
+    "grade": 6,
+    "ex": [
+      ["Dad stopped by the pharmacy to pick up cough syrup and bandages.", "爸爸顺路去药店买了止咳糖浆和创可贴。"],
+      ["A glowing green cross marks the entrance of the pharmacy.", "一个发光的绿十字标出了药店的入口。"]
+    ]
+  },
+  {
+    "w": "bank",
+    "p": "/bæŋk/",
+    "pos": "n.",
+    "zh": "银行",
+    "e": "🏦",
+    "cat": "city",
+    "grade": 4,
+    "ex": [
+      ["Mom opened a tiny savings account for me at the bank.", "妈妈在银行帮我开了个小小的储蓄账户。"],
+      ["The tall stone bank sits right across from the post office.", "那座高大的石砌银行正好在邮局对面。"]
+    ]
+  },
+  {
+    "w": "hospital",
+    "p": "/ˈhɑːspɪtl/",
+    "pos": "n.",
+    "zh": "医院",
+    "e": "🏥",
+    "cat": "city",
+    "grade": 3,
+    "ex": [
+      ["Kind doctors and nurses care for patients at the children's hospital.", "善良的医生和护士在儿童医院照料小病人。"],
+      ["We brought cheerful sunflowers to visit Grandpa in the hospital.", "我们带着明媚的向日葵去医院看望爷爷。"]
+    ]
+  },
+  {
+    "w": "clinic",
+    "p": "/ˈklɪnɪk/",
+    "pos": "n.",
+    "zh": "诊所；医务室",
+    "e": "🩺",
+    "cat": "city",
+    "grade": 6,
+    "ex": [
+      ["Our puppy got his yearly checkup at the neighborhood pet clinic.", "我们的小狗在附近的宠物诊所做了年度体检。"],
+      ["The friendly dentist at the clinic gave me a shiny gold sticker.", "诊所里友善的牙医送了我一张闪闪发光的金贴纸。"]
+    ]
+  },
+  {
+    "w": "hotel",
+    "p": "/hoʊˈtel/",
+    "pos": "n.",
+    "zh": "旅馆；酒店",
+    "e": "🏨",
+    "cat": "city",
+    "grade": 4,
+    "ex": [
+      ["Our hotel room had a balcony overlooking the sparkling ocean.", "我们的酒店房间有个阳台，能俯瞰波光粼粼的大海。"],
+      ["Fluffy pancakes were waiting in the hotel breakfast hall.", "松软的煎饼正在酒店早餐厅等着我们。"]
+    ]
+  },
+  {
+    "w": "museum",
+    "p": "/mjuˈziːəm/",
+    "pos": "n.",
+    "zh": "博物馆",
+    "e": "🏛️",
+    "cat": "city",
+    "grade": 4,
+    "ex": [
+      ["A giant whale skeleton hangs from the ceiling of the science museum.", "自然科技博物馆的天花板上悬挂着一具巨大的鲸鱼骨架。"],
+      ["Our class spent all afternoon exploring ancient pottery at the museum.", "我们班在博物馆探索古代陶器，整整逛了一下午。"]
+    ]
+  },
+  {
+    "w": "theater",
+    "p": "/ˈθiːətər/",
+    "pos": "n.",
+    "zh": "剧院；戏院",
+    "e": "🎭",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["The red velvet curtains rose slowly inside the puppet theater.", "木偶剧院里，红丝绒大幕缓缓升起。"],
+      ["Everyone clapped loudly when the musical ended at the theater.", "剧院里的音乐剧落幕时，全场响起了热烈的掌声。"]
+    ]
+  },
+  {
+    "w": "cinema",
+    "p": "/ˈsɪnəmə/",
+    "pos": "n.",
+    "zh": "电影院",
+    "e": "🎬",
+    "cat": "city",
+    "grade": 4,
+    "ex": [
+      ["Warm buttered popcorn smells amazing in the cinema lobby.", "电影院大厅里，热乎乎的黄油爆米花闻起来香极了。"],
+      ["We watched a funny cartoon adventure together at the cinema.", "我们一起在电影院看了一场搞笑的卡通冒险片。"]
+    ]
+  },
+  {
+    "w": "stadium",
+    "p": "/ˈsteɪdiəm/",
+    "pos": "n.",
+    "zh": "体育场；运动场",
+    "e": "🏟️",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["Thousands of fans cheered loudly inside the glowing stadium.", "成千上万名球迷在灯火通明的体育场里高声欢呼。"],
+      ["The Bird's Nest is a famous Olympic stadium in Beijing.", "鸟巢是北京一座著名的奥林匹克体育场。"]
+    ]
+  },
+  {
+    "w": "circus",
+    "p": "/ˈsɜːrkəs/",
+    "pos": "n.",
+    "zh": "马戏团",
+    "e": "🎪",
+    "cat": "city",
+    "grade": 4,
+    "ex": [
+      ["Juggling clowns made the whole circus tent burst into laughter.", "杂耍小丑让整座马戏团大帐篷爆发出阵阵笑声。"],
+      ["Acrobats flipped gracefully high above the circus ring.", "杂技演员在马戏场地的高空优雅地翻着跟头。"]
+    ]
+  },
+  {
+    "w": "aquarium",
+    "p": "/əˈkweriəm/",
+    "pos": "n.",
+    "zh": "水族馆；海洋馆",
+    "e": "🐠",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["Silver sharks swam right over our heads in the aquarium glass tunnel.", "在海洋馆的玻璃隧道里，银色鲨鱼从我们头顶游过。"],
+      ["Glowing jellyfish drifted like tiny umbrellas inside the aquarium.", "发光的水母像小伞一样在水族馆里轻轻漂浮。"]
+    ]
+  },
+  {
+    "w": "church",
+    "p": "/tʃɜːrtʃ/",
+    "pos": "n.",
+    "zh": "教堂",
+    "e": "⛪",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["The old stone church has colorful stained glass windows.", "这座古老的石砌教堂拥有五彩斑斓的彩绘玻璃窗。"],
+      ["Sweet bells rang out from the church tower on Sunday morning.", "星期天早晨，教堂塔楼上传来悠扬的钟声。"]
+    ]
+  },
+  {
+    "w": "temple",
+    "p": "/ˈtempl/",
+    "pos": "n.",
+    "zh": "寺庙；神殿",
+    "e": "🛕",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["Stone steps wind up the green hill to an ancient temple.", "石阶沿着青山蜿蜒而上，通往一座古寺。"],
+      ["Golden roofs shone peacefully above the quiet mountain temple.", "金色的屋顶在宁静的山中寺庙上方熠熠生辉。"]
+    ]
+  },
+  {
+    "w": "palace",
+    "p": "/ˈpælɪs/",
+    "pos": "n.",
+    "zh": "宫殿；皇宫",
+    "e": "🏰",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["Carved dragons decorate the red wooden doors of the palace.", "雕龙纹饰装点着宫殿朱红色的木门。"],
+      ["In the fairy tale, the clever princess lived in a crystal palace.", "在童话故事里，聪明的公主住在一座水晶宫殿中。"]
+    ]
+  },
+  {
+    "w": "tower",
+    "p": "/ˈtaʊər/",
+    "pos": "n.",
+    "zh": "塔；高楼",
+    "e": "🗼",
+    "cat": "city",
+    "grade": 4,
+    "ex": [
+      ["We climbed the spiral stairs to look out from the watch tower.", "我们爬上旋转楼梯，从瞭望塔向外远眺。"],
+      ["The Oriental Pearl Tower lights up Shanghai's night sky.", "东方明珠塔点亮了上海的夜空。"]
+    ]
+  },
+  {
+    "w": "skyscraper",
+    "p": "/ˈskaɪskreɪpər/",
+    "pos": "n.",
+    "zh": "摩天大楼",
+    "e": "🏙️",
+    "cat": "city",
+    "grade": 6,
+    "ex": [
+      ["Clouds drifted right past the glass windows of the skyscraper.", "云朵从摩天大楼的玻璃窗外轻轻飘过。"],
+      ["From the top floor of the skyscraper, tiny cars looked like ants.", "从摩天大楼顶层往下看，小汽车就像蚂蚁一样。"]
+    ]
+  },
+  {
+    "w": "factory",
+    "p": "/ˈfæktəri/",
+    "pos": "n.",
+    "zh": "工厂",
+    "e": "🏭",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["Robots assemble shiny toy cars inside this modern factory.", "在这座现代化工厂里，机器人组装出亮闪闪的玩具车。"],
+      ["Our class toured a chocolate factory and tasted warm cocoa.", "我们班参观了一家巧克力工厂，还品尝了温热的可可。"]
+    ]
+  },
+  {
+    "w": "company",
+    "p": "/ˈkʌmpəni/",
+    "pos": "n.",
+    "zh": "公司",
+    "e": "🏢",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["My aunt designs solar-powered backpacks at a green tech company.", "我阿姨在一家环保科技公司设计太阳能书包。"],
+      ["The delivery company brought our new telescope before noon.", "快递公司在中午之前就把我们的新望远镜送到了。"]
+    ]
+  },
+  {
+    "w": "center",
+    "p": "/ˈsentər/",
+    "pos": "n.",
+    "zh": "中心；活动中心",
+    "e": "🎯",
+    "cat": "city",
+    "grade": 4,
+    "ex": [
+      ["Kids learn painting and chess at the community youth center.", "孩子们在社区青少年活动中心学习画画和下棋。"],
+      ["A big clock tower stands right in the center of the city.", "一座大钟楼正好矗立在城市正中心。"]
+    ]
+  },
+  {
+    "w": "station",
+    "p": "/ˈsteɪʃn/",
+    "pos": "n.",
+    "zh": "车站；站点",
+    "e": "🚉",
+    "cat": "city",
+    "grade": 3,
+    "ex": [
+      ["Passengers waited neatly in line at the busy railway station.", "乘客们在繁忙的火车站整齐地排队候车。"],
+      ["Dad met Grandma at the bus station with a big umbrella.", "爸爸撑着一把大伞去公交站接奶奶。"]
+    ]
+  },
+  {
+    "w": "subway",
+    "p": "/ˈsʌbweɪ/",
+    "pos": "n.",
+    "zh": "地铁",
+    "e": "🚇",
+    "cat": "city",
+    "grade": 4,
+    "ex": [
+      ["Taking the subway saves time when roads are crowded.", "路面拥堵时，坐地铁能省下不少时间。"],
+      ["The cool breeze rushes onto the platform before the subway arrives.", "地铁进站前，一阵凉风迎面吹上站台。"]
+    ]
+  },
+  {
+    "w": "airport",
+    "p": "/ˈerpɔːrt/",
+    "pos": "n.",
+    "zh": "机场",
+    "e": "🛫",
+    "cat": "city",
+    "grade": 4,
+    "ex": [
+      ["Huge silver planes take off smoothly from the airport runway.", "庞大的银色客机从机场跑道平稳起飞。"],
+      ["We arrived at the airport early to check in our bags.", "我们早早到了机场办理行李托运。"]
+    ]
+  },
+  {
+    "w": "harbor",
+    "p": "/ˈhɑːrbər/",
+    "pos": "n.",
+    "zh": "海港；港湾",
+    "e": "⚓",
+    "cat": "city",
+    "grade": 6,
+    "ex": [
+      ["Colorful fishing boats bobbed gently in the calm harbor.", "五颜六色的渔船在平静的海港里轻轻晃动。"],
+      ["Seagulls circled above the harbor waiting for the boats to return.", "海鸥在港湾上空盘旋，等待渔船归航。"]
+    ]
+  },
+  {
+    "w": "port",
+    "p": "/pɔːrt/",
+    "pos": "n.",
+    "zh": "港口；口岸",
+    "e": "🚢",
+    "cat": "city",
+    "grade": 6,
+    "ex": [
+      ["Giant cranes lift stacked containers onto ships at the port.", "港口里，巨大的起重机把叠放的集装箱吊上货轮。"],
+      ["The cruise ship sounded its deep horn as it left the port.", "邮轮驶离港口时拉响了低沉的汽笛。"]
+    ]
+  },
+  {
+    "w": "pier",
+    "p": "/pɪr/",
+    "pos": "n.",
+    "zh": "码头；长堤",
+    "e": "🪵",
+    "cat": "city",
+    "grade": 6,
+    "ex": [
+      ["We strolled to the end of the wooden pier to watch the sunset.", "我们漫步走到木码头的尽头欣赏日落。"],
+      ["Small crabs scuttled under the shady posts of the old pier.", "小螃蟹在旧码头阴凉的木桩下飞快爬行。"]
+    ]
+  },
+  {
+    "w": "entrance",
+    "p": "/ˈentrəns/",
+    "pos": "n.",
+    "zh": "入口；大门",
+    "e": "🚪",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["Colorful balloons decorated the main entrance of the science fair.", "五彩气球装点着科技展的主入口。"],
+      ["Let's meet by the east entrance ten minutes before the show.", "演出前十分钟，我们在东入口集合吧。"]
+    ]
+  },
+  {
+    "w": "exit",
+    "p": "/ˈeksɪt/",
+    "pos": "n.",
+    "zh": "出口",
+    "e": "🏃",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["Look for the glowing green exit sign above the hall door.", "留意大厅门上方发光的绿色出口标志。"],
+      ["Mom waited for me right outside the subway exit.", "妈妈就在地铁出口外面等我。"]
+    ]
+  },
+  {
+    "w": "elevator",
+    "p": "/ˈelɪveɪtər/",
+    "pos": "n.",
+    "zh": "电梯；升降机",
+    "e": "🛗",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["Press the shiny button to call the elevator to the tenth floor.", "按下亮晶晶的按钮，把电梯叫到十楼。"],
+      ["The glass elevator zoomed upward like a gentle rocket.", "观光玻璃电梯像温柔的小火箭一样飞速上升。"]
+    ]
+  },
+  {
+    "w": "escalator",
+    "p": "/ˈeskəleɪtər/",
+    "pos": "n.",
+    "zh": "自动扶梯",
+    "e": "🪜",
+    "cat": "city",
+    "grade": 6,
+    "ex": [
+      ["Always hold the black handrail while riding the escalator.", "乘坐自动扶梯时，一定要扶好黑色扶手。"],
+      ["Moving steps on the escalator carried shoppers up to the food court.", "自动扶梯移动的台阶把顾客送上了美食广场。"]
+    ]
+  },
+  {
+    "w": "signal",
+    "p": "/ˈsɪɡnəl/",
+    "pos": "n.",
+    "zh": "信号；信号灯",
+    "e": "🚥",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["Wait patiently until the green walk signal lights up.", "请耐心等到绿色的通行信号灯亮起来。"],
+      ["The cyclist raised his hand as a clear signal before turning.", "骑车人在转弯前举起手发出了清晰的示意信号。"]
+    ]
+  },
+  {
+    "w": "car",
+    "p": "/kɑːr/",
+    "pos": "n.",
+    "zh": "小汽车",
+    "e": "🚗",
+    "cat": "city",
+    "grade": 1,
+    "ex": [
+      ["Everyone buckled their seatbelts before our car rolled out.", "汽车开动前，每个人都系好了安全带。"],
+      ["Our blue electric car hums almost silently down the road.", "我们家的蓝色电动汽车在路上几乎无声地滑行。"]
+    ]
+  },
+  {
+    "w": "taxi",
+    "p": "/ˈtæksi/",
+    "pos": "n.",
+    "zh": "出租车",
+    "e": "🚕",
+    "cat": "city",
+    "grade": 3,
+    "ex": [
+      ["Dad waved down a bright yellow taxi outside the train station.", "爸爸在火车站外挥手拦下了一辆明黄色的出租车。"],
+      ["The friendly taxi driver knew a shortcut past the traffic jam.", "友善的出租车司机知道一条绕开堵车的近路。"]
+    ]
+  },
+  {
+    "w": "bus",
+    "p": "/bʌs/",
+    "pos": "n.",
+    "zh": "公共汽车；巴士",
+    "e": "🚌",
+    "cat": "city",
+    "grade": 1,
+    "ex": [
+      ["The cheerful yellow school bus picks us up at seven thirty.", "亮黄色的校车每天七点半来接我们。"],
+      ["I offered my window seat on the bus to an elderly grandma.", "我把公交车上靠窗的座位让给了一位老奶奶。"]
+    ]
+  },
+  {
+    "w": "van",
+    "p": "/væn/",
+    "pos": "n.",
+    "zh": "面包车；厢式货车",
+    "e": "🚐",
+    "cat": "city",
+    "grade": 4,
+    "ex": [
+      ["The bakery van delivers warm croissants before sunrise.", "面包店的厢式货车在日出前就把热乎乎的牛角包送来。"],
+      ["We packed camping tents and sleeping bags into the family van.", "我们把露营帐篷和睡袋都装进了家里的面包车。"]
+    ]
+  },
+  {
+    "w": "truck",
+    "p": "/trʌk/",
+    "pos": "n.",
+    "zh": "卡车；货车",
+    "e": "🚚",
+    "cat": "city",
+    "grade": 3,
+    "ex": [
+      ["A big orange truck carried crates of sweet apples to town.", "一辆橙色大卡车把一箱箱香甜的苹果运进城里。"],
+      ["The ice cream truck played a tinkling tune around our block.", "冰淇淋货车叮叮咚咚地放着音乐穿过我们街区。"]
+    ]
+  },
+  {
+    "w": "jeep",
+    "p": "/dʒiːp/",
+    "pos": "n.",
+    "zh": "吉普车；越野车",
+    "e": "🚙",
+    "cat": "city",
+    "grade": 3,
+    "ex": [
+      ["The sturdy green jeep bounced easily over the rocky desert trail.", "结实的绿色吉普车轻快地驶过崎岖的沙漠小路。"],
+      ["Rangers drove a dusty jeep to check on the wild zebras.", "护林员开着沾满尘土的越野车去照看野生斑马。"]
+    ]
+  },
+  {
+    "w": "ambulance",
+    "p": "/ˈæmbjələns/",
+    "pos": "n.",
+    "zh": "救护车",
+    "e": "🚑",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["Cars pulled to the side as the ambulance flashed its blue lights.", "救护车闪着蓝灯驶来时，汽车纷纷靠边让行。"],
+      ["The speedy ambulance rushed the injured skater to the hospital.", "疾驰的救护车迅速把受伤的滑冰者送往医院。"]
+    ]
+  },
+  {
+    "w": "firetruck",
+    "p": "/ˈfaɪərtrʌk/",
+    "pos": "n.",
+    "zh": "消防车",
+    "e": "🚒",
+    "cat": "city",
+    "grade": 4,
+    "ex": [
+      ["A gleaming red firetruck carries long ladders and thick hoses.", "亮闪闪的红色消防车载着长长的云梯和粗水管。"],
+      ["During safety week, we got to climb aboard a real firetruck.", "安全教育周期间，我们登上了真正的消防车参观。"]
+    ]
+  },
+  {
+    "w": "train",
+    "p": "/treɪn/",
+    "pos": "n.",
+    "zh": "火车；列车",
+    "e": "🚆",
+    "cat": "city",
+    "grade": 2,
+    "ex": [
+      ["Green rice fields flashed past our window on the express train.", "特快列车飞驰而过，窗外掠过一片片翠绿的稻田。"],
+      ["Clickety-clack went the wheels of the little sightseeing train.", "观光小火车的车轮发出咔哒咔哒的欢快声响。"]
+    ]
+  },
+  {
+    "w": "tram",
+    "p": "/træm/",
+    "pos": "n.",
+    "zh": "有轨电车",
+    "e": "🚊",
+    "cat": "city",
+    "grade": 6,
+    "ex": [
+      ["An old-fashioned tram clanged its brass bell along the harbor street.", "一辆复古有轨电车沿着海滨街道敲响清脆的铜铃。"],
+      ["Electric trams glide quietly on steel tracks right through downtown.", "有轨电车沿着铁轨安静地滑过市中心。"]
+    ]
+  },
+  {
+    "w": "bicycle",
+    "p": "/ˈbaɪsɪkl/",
+    "pos": "n.",
+    "zh": "自行车",
+    "e": "🚲",
+    "cat": "city",
+    "grade": 3,
+    "ex": [
+      ["I learned to balance my red bicycle without training wheels today.", "今天我学会了不装辅助轮骑我的红色自行车。"],
+      ["Always wear a snug helmet whenever you ride your bicycle.", "每次骑自行车时，一定要戴好贴合的头盔。"]
+    ]
+  },
+  {
+    "w": "scooter",
+    "p": "/ˈskuːtər/",
+    "pos": "n.",
+    "zh": "滑板车；踏板车",
+    "e": "🛴",
+    "cat": "city",
+    "grade": 4,
+    "ex": [
+      ["My little brother zoomed down the smooth path on his kick scooter.", "我弟弟踩着他的滑板车在平坦的小路上飞快滑行。"],
+      ["Her scooter wheels glow with tiny rainbow lights as they spin.", "她的滑板车车轮一转动，就会闪出彩色的亮光。"]
+    ]
+  },
+  {
+    "w": "motorcycle",
+    "p": "/ˈmoʊtərsaɪkl/",
+    "pos": "n.",
+    "zh": "摩托车",
+    "e": "🏍️",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["The delivery rider parked his electric motorcycle beside the café.", "骑手把他的电动摩托车停在了咖啡馆旁边。"],
+      ["A shiny motorcycle roared gently up the steep mountain curve.", "一辆锃亮的摩托车发出低鸣，驶上陡峭的山道弯角。"]
+    ]
+  },
+  {
+    "w": "skateboard",
+    "p": "/ˈskeɪtbɔːrd/",
+    "pos": "n.",
+    "zh": "滑板",
+    "e": "🛹",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["Mia painted starry planets on the bottom of her wooden skateboard.", "米娅在她的木滑板背面画满了星空与行星。"],
+      ["Wear knee pads while practicing cool turns on a skateboard.", "练滑板帅气转弯时，记得戴上护膝。"]
+    ]
+  },
+  {
+    "w": "boat",
+    "p": "/boʊt/",
+    "pos": "n.",
+    "zh": "小船",
+    "e": "🚣",
+    "cat": "city",
+    "grade": 2,
+    "ex": [
+      ["We rowed a wooden boat past blooming lotus flowers on the lake.", "我们在湖面上划着木船，经过盛开的荷花。"],
+      ["Paper boats floated swiftly down the rain-filled gutter.", "纸折的小船顺着雨水涨满的水沟飞快漂去。"]
+    ]
+  },
+  {
+    "w": "ship",
+    "p": "/ʃɪp/",
+    "pos": "n.",
+    "zh": "轮船；大船",
+    "e": "🚢",
+    "cat": "city",
+    "grade": 2,
+    "ex": [
+      ["The huge white ship left a foamy trail across the blue sea.", "庞大的白色轮船在蔚蓝海面上划出一道雪白浪痕。"],
+      ["Captains steer giant cargo ships safely through stormy waves.", "船长们驾驭着巨型货轮安全穿越风浪。"]
+    ]
+  },
+  {
+    "w": "ferry",
+    "p": "/ˈferi/",
+    "pos": "n.",
+    "zh": "渡船；渡轮",
+    "e": "⛴️",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["Cars and hikers board the wide ferry to cross the misty bay.", "汽车和徒步者一起登上宽阔的渡轮，横渡薄雾笼罩的海湾。"],
+      ["Salty sea wind tickled our cheeks on the upper deck of the ferry.", "在渡轮的上层甲板上，咸咸的海风轻拂着我们的脸颊。"]
+    ]
+  },
+  {
+    "w": "sailboat",
+    "p": "/ˈseɪlboʊt/",
+    "pos": "n.",
+    "zh": "帆船",
+    "e": "⛵",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["White triangular sails puffed out as the sailboat caught the breeze.", "帆船乘上清风，雪白的三角帆鼓得满满的。"],
+      ["Ten bright sailboats raced playfully across the sparkling bay.", "十艘色彩鲜艳的帆船在波光粼粼的海湾上欢快竞速。"]
+    ]
+  },
+  {
+    "w": "submarine",
+    "p": "/ˌsʌbməˈriːn/",
+    "pos": "n.",
+    "zh": "潜水艇",
+    "e": "🤿",
+    "cat": "city",
+    "grade": 6,
+    "ex": [
+      ["Scientists explore colorful coral reefs inside a research submarine.", "科学家们乘坐科考潜水艇探索绚丽的珊瑚礁。"],
+      ["The yellow submarine dived quietly beneath the shimmering waves.", "黄色潜水艇悄无声息地潜入波光闪烁的海浪之下。"]
+    ]
+  },
+  {
+    "w": "airplane",
+    "p": "/ˈerpleɪn/",
+    "pos": "n.",
+    "zh": "飞机",
+    "e": "✈️",
+    "cat": "city",
+    "grade": 2,
+    "ex": [
+      ["Fluffy clouds looked like cotton candy outside our airplane window.", "飞机窗外，蓬松的云朵看起来就像棉花糖一样。"],
+      ["A silver airplane drew a straight white ribbon across the sky.", "一架银色飞机在蓝天上画出一道笔直的白色丝带。"]
+    ]
+  },
+  {
+    "w": "helicopter",
+    "p": "/ˈhelɪkɑːptər/",
+    "pos": "n.",
+    "zh": "直升机",
+    "e": "🚁",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["The rescue helicopter hovered steadily above the snowy ridge.", "救援直升机稳稳地悬停在白雪皑皑的山脊上空。"],
+      ["Spinning blades on the helicopter whipped up a gust of wind.", "直升机飞转的旋翼掀起一阵强风。"]
+    ]
+  },
+  {
+    "w": "spaceship",
+    "p": "/ˈspeɪsʃɪp/",
+    "pos": "n.",
+    "zh": "宇宙飞船",
+    "e": "🚀",
+    "cat": "city",
+    "grade": 4,
+    "ex": [
+      ["Astronauts waved from the window of the gleaming spaceship.", "宇航员们从闪亮的宇宙飞船舷窗里向外挥手。"],
+      ["Leo built a cardboard spaceship with blinking foil buttons.", "利奥用纸箱做了一艘带有闪亮锡纸按钮的宇宙飞船。"]
+    ]
+  },
+  {
+    "w": "wheel",
+    "p": "/wiːl/",
+    "pos": "n.",
+    "zh": "车轮；轮子",
+    "e": "🛞",
+    "cat": "city",
+    "grade": 3,
+    "ex": [
+      ["Dad pumped fresh air into my flat bicycle wheel.", "爸爸帮我没气的自行车车轮打足了气。"],
+      ["Four sturdy wheels make the heavy suitcase roll effortlessly.", "四个结实的轮子让沉重的行李箱推起来毫不费力。"]
+    ]
+  },
+  {
+    "w": "engine",
+    "p": "/ˈendʒɪn/",
+    "pos": "n.",
+    "zh": "发动机；引擎",
+    "e": "⚙️",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["The powerful boat engine purred softly as we left the dock.", "我们驶离码头时，强劲的游船发动机发出柔和的轰鸣。"],
+      ["A mechanic lifted the car hood to inspect the warm engine.", "修车师傅掀开汽车引擎盖，仔细检查发热的发动机。"]
+    ]
+  },
+  {
+    "w": "ticket",
+    "p": "/ˈtɪkɪt/",
+    "pos": "n.",
+    "zh": "票；车票；门票",
+    "e": "🎫",
+    "cat": "city",
+    "grade": 3,
+    "ex": [
+      ["Keep your train ticket safe until you pass through the exit gate.", "请保管好火车票，直到走出检票闸机。"],
+      ["We booked two front-row tickets for the dolphin show.", "我们预订了两张海豚表演的前排门票。"]
+    ]
+  },
+  {
+    "w": "passport",
+    "p": "/ˈpæspɔːrt/",
+    "pos": "n.",
+    "zh": "护照",
+    "e": "🛂",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["The smiling officer stamped a purple ink mark inside my passport.", "面带微笑的工作人员在我的护照上盖了一个紫色印章。"],
+      ["Remember to pack your passport before flying to another country.", "坐飞机出国前，别忘了装好护照。"]
+    ]
+  },
+  {
+    "w": "luggage",
+    "p": "/ˈlʌɡɪdʒ/",
+    "pos": "n.",
+    "zh": "行李",
+    "e": "🧳",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["We tied a bright orange ribbon onto our luggage so it stands out.", "我们在行李上系了条鲜橙色丝带，这样一眼就能认出来。"],
+      ["Travelers waited beside the moving belt to collect their luggage.", "旅客们在传送带旁等着领取自己的行李。"]
+    ]
+  },
+  {
+    "w": "suitcase",
+    "p": "/ˈsuːtkeɪs/",
+    "pos": "n.",
+    "zh": "手提箱；行李箱",
+    "e": "🧳",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["I packed three T-shirts, my swimsuit, and a teddy bear in my suitcase.", "我在行李箱里装了三件T恤、泳衣和一只泰迪熊。"],
+      ["Her sticker-covered suitcase rolled cheerfully across the airport tiles.", "她那只贴满贴纸的行李箱在机场地砖上欢快滚动。"]
+    ]
+  },
+  {
+    "w": "compass",
+    "p": "/ˈkʌmpəs/",
+    "pos": "n.",
+    "zh": "指南针；罗盘",
+    "e": "🧭",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["The red needle of a pocket compass always points toward the north.", "袖珍指南针的红指针总是指向北方。"],
+      ["Scouts used a brass compass to stay on the forest hiking trail.", "童子军用黄铜指南针辨别方向，没有走偏林间小道。"]
+    ]
+  },
+  {
+    "w": "journey",
+    "p": "/ˈdʒɜːrni/",
+    "pos": "n.",
+    "zh": "旅程；长途旅行",
+    "e": "🗺️",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["Our cross-country train journey lasted three unforgettable days.", "我们横穿全国的火车旅程持续了难忘的三天。"],
+      ["Every great journey begins with one brave first step.", "每一段精彩的旅程，都始于勇敢迈出的第一步。"]
+    ]
+  },
+  {
+    "w": "trip",
+    "p": "/trɪp/",
+    "pos": "n.",
+    "zh": "旅行；短途出行",
+    "e": "🎒",
+    "cat": "city",
+    "grade": 3,
+    "ex": [
+      ["Our autumn field trip to the apple orchard was full of giggles.", "秋天去苹果园郊游时，一路上充满了欢声笑语。"],
+      ["Have a wonderful trip and send us a postcard from the beach!", "祝你旅途愉快，记得从海边给我们寄一张明信片！"]
+    ]
+  },
+  {
+    "w": "vacation",
+    "p": "/veɪˈkeɪʃn/",
+    "pos": "n.",
+    "zh": "假期；度假",
+    "e": "🏖️",
+    "cat": "city",
+    "grade": 4,
+    "ex": [
+      ["During summer vacation, we built giant sandcastles by the sea.", "暑假期间，我们在海边堆起了大大的沙堡。"],
+      ["My family is planning a ski vacation in the snowy mountains.", "我们全家正计划去雪山来一次滑雪度假。"]
+    ]
+  },
+  {
+    "w": "tourist",
+    "p": "/ˈtʊrɪst/",
+    "pos": "n.",
+    "zh": "游客；观光者",
+    "e": "📸",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["Curious tourists admired the carved stone lanterns along the canal.", "好奇的游客们欣赏着运河沿岸的石雕灯笼。"],
+      ["I helped a lost tourist find the nearest subway entrance.", "我帮一位迷路的游客找到了最近的地铁入口。"]
+    ]
+  },
+  {
+    "w": "passenger",
+    "p": "/ˈpæsɪndʒər/",
+    "pos": "n.",
+    "zh": "乘客；旅客",
+    "e": "💺",
+    "cat": "city",
+    "grade": 5,
+    "ex": [
+      ["Every passenger received a warm blanket on the night flight.", "夜间航班上，每位乘客都领到了一条暖和的小毛毯。"],
+      ["The kind conductor checked each passenger's ticket with a smile.", "和蔼的列车员微笑着检阅了每位乘客的车票。"]
+    ]
+  }
+]

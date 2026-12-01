@@ -1,0 +1,1432 @@
+[
+  {
+    "w": "apple",
+    "p": "/ˈæpl/",
+    "pos": "n.",
+    "zh": "苹果",
+    "e": "🍎",
+    "cat": "food",
+    "grade": 1,
+    "ex": [
+      ["Mia bites into a crisp red apple under the shade tree.", "米娅在树荫下咬了一口脆脆的红苹果。"],
+      ["Grandpa picked a whole basket of shiny apples from the orchard.", "爷爷从果园里摘了满满一篮亮晶晶的苹果。"]
+    ]
+  },
+  {
+    "w": "banana",
+    "p": "/bəˈnɑːnə/",
+    "pos": "n.",
+    "zh": "香蕉",
+    "e": "🍌",
+    "cat": "food",
+    "grade": 1,
+    "ex": [
+      ["Peel the yellow banana before you slice it onto your cereal.", "先把黄香蕉剥皮，再切成片放到麦片上。"],
+      ["The playful monkey snatched two ripe bananas and swung away.", "调皮的小猴子抓起两根熟透的香蕉荡走了。"]
+    ]
+  },
+  {
+    "w": "orange",
+    "p": "/ˈɒrɪndʒ/",
+    "pos": "n.",
+    "zh": "橙子",
+    "e": "🍊",
+    "cat": "food",
+    "grade": 1,
+    "ex": [
+      ["When you peel a fresh orange, the whole room smells wonderful.", "剥开一个新鲜橙子时，满屋子都香喷喷的。"],
+      ["Dad squeezed four juicy oranges for our Sunday morning drink.", "爸爸榨了四个多汁的橙子当作我们周日早上的饮料。"]
+    ]
+  },
+  {
+    "w": "pear",
+    "p": "/peə(r)/",
+    "pos": "n.",
+    "zh": "梨",
+    "e": "🍐",
+    "cat": "food",
+    "grade": 1,
+    "ex": [
+      ["This golden pear is so juicy that sweet drops drip down my chin.", "这个金黄色的梨汁水真足，甜汁都顺着我的下巴滴下来了。"],
+      ["Mom boiled sliced pears with rock sugar to soothe my cough.", "妈妈用冰糖煮了梨片，帮我缓解咳嗽。"]
+    ]
+  },
+  {
+    "w": "peach",
+    "p": "/piːtʃ/",
+    "pos": "n.",
+    "zh": "桃子",
+    "e": "🍑",
+    "cat": "food",
+    "grade": 2,
+    "ex": [
+      ["Wash the fuzzy pink peach gently under cool running water.", "用凉爽的自来水轻轻洗净这个毛茸茸的粉桃子。"],
+      ["Summer brings sweet peaches to every corner fruit stall in town.", "夏天一来，镇上每个街角水果摊都摆满了甜甜的桃子。"]
+    ]
+  },
+  {
+    "w": "grape",
+    "p": "/ɡreɪp/",
+    "pos": "n.",
+    "zh": "葡萄",
+    "e": "🍇",
+    "cat": "food",
+    "grade": 2,
+    "ex": [
+      ["Clusters of purple grapes hang like jewels along the garden trellis.", "一串串紫葡萄像宝石一样挂在花园的藤架上。"],
+      ["Leo froze a handful of seedless grapes as a chilly summer treat.", "利奥冻了一把无籽葡萄，当作清凉的夏日小零食。"]
+    ]
+  },
+  {
+    "w": "strawberry",
+    "p": "/ˈstrɔːbəri/",
+    "pos": "n.",
+    "zh": "草莓",
+    "e": "🍓",
+    "cat": "food",
+    "grade": 2,
+    "ex": [
+      ["Our class visited a sunny farm to pick bright red strawberries.", "我们班去阳光明媚的农场采摘鲜红的草莓。"],
+      ["Each tiny strawberry wears a cute green leafy hat on top.", "每颗小草莓头顶上都戴着一顶可爱的绿叶小帽子。"]
+    ]
+  },
+  {
+    "w": "watermelon",
+    "p": "/ˈwɔːtəmelən/",
+    "pos": "n.",
+    "zh": "西瓜",
+    "e": "🍉",
+    "cat": "food",
+    "grade": 2,
+    "ex": [
+      ["Uncle tapped the big round watermelon to hear if it sounded ripe.", "叔叔轻轻敲了敲这个大圆西瓜，听听它熟没熟。"],
+      ["We raced to spit out black watermelon seeds on the porch.", "我们在门廊上比赛谁把黑西瓜籽吐得最远。"]
+    ]
+  },
+  {
+    "w": "cherry",
+    "p": "/ˈtʃeri/",
+    "pos": "n.",
+    "zh": "樱桃",
+    "e": "🍒",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["Emma balanced a glossy red cherry right on top of the sundae.", "艾玛把一颗亮晶晶的红樱桃稳稳放在圣代冰淇淋顶端。"],
+      ["Twin cherries joined by their stems look like tiny earrings.", "果柄连在一起的双胞胎樱桃看起来像一对小耳环。"]
+    ]
+  },
+  {
+    "w": "lemon",
+    "p": "/ˈlemən/",
+    "pos": "n.",
+    "zh": "柠檬",
+    "e": "🍋",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["One lick of the sour lemon made little Sam scrunch up his nose.", "舔了一口酸柠檬，小山姆立刻皱起了鼻子。"],
+      ["Float a thin slice of lemon in cold water for a refreshing twist.", "在凉水里放一片薄柠檬，喝起来格外清爽。"]
+    ]
+  },
+  {
+    "w": "mango",
+    "p": "/ˈmæŋɡəʊ/",
+    "pos": "n.",
+    "zh": "芒果",
+    "e": "🥭",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["Mom diced a fragrant yellow mango into neat squares for dessert.", "妈妈把一个香甜的黄芒果切成了整整齐齐的小方块当甜点。"],
+      ["Sweet mangoes grow on tall tropical trees under the bright sun.", "甜甜的芒果长在烈日下高大的热带果树上。"]
+    ]
+  },
+  {
+    "w": "pineapple",
+    "p": "/ˈpaɪnæpl/",
+    "pos": "n.",
+    "zh": "菠萝",
+    "e": "🍍",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["The spiky crown of a pineapple looks just like a tiny palm tree.", "菠萝带刺的绿叶子顶看起来就像一棵迷你棕榈树。"],
+      ["Soaking pineapple rings in light salt water makes them taste sweeter.", "把菠萝片在淡盐水里泡一泡，吃起来会更甜。"]
+    ]
+  },
+  {
+    "w": "coconut",
+    "p": "/ˈkəʊkənʌt/",
+    "pos": "n.",
+    "zh": "椰子",
+    "e": "🥥",
+    "cat": "food",
+    "grade": 4,
+    "ex": [
+      ["We sipped cool water through a straw straight from a green coconut.", "我们用吸管直接喝着青椰子里清凉的椰汁。"],
+      ["A hard brown coconut shell protects the snowy white meat inside.", "坚硬的棕色椰壳保护着里面雪白的椰肉。"]
+    ]
+  },
+  {
+    "w": "kiwi",
+    "p": "/ˈkiːwiː/",
+    "pos": "n.",
+    "zh": "猕猴桃",
+    "e": "🥝",
+    "cat": "food",
+    "grade": 4,
+    "ex": [
+      ["Cut a kiwi in half and scoop out the emerald green flesh with a spoon.", "把猕猴桃对半切开，用勺子挖出翠绿的果肉。"],
+      ["Tiny black seeds form a pretty starry ring inside every kiwi.", "每颗猕猴桃里面都有一圈像小星星一样漂亮的黑籽。"]
+    ]
+  },
+  {
+    "w": "plum",
+    "p": "/plʌm/",
+    "pos": "n.",
+    "zh": "李子",
+    "e": "🫐",
+    "cat": "food",
+    "grade": 4,
+    "ex": [
+      ["Be careful not to bite the hard pit hidden inside the purple plum.", "吃紫李子时要小心，别咬到藏在里面的硬果核。"],
+      ["Grandma dries tart plums in the autumn sunshine for winter snacks.", "奶奶在秋日的阳光下晒酸甜的李子，留着冬天当零嘴。"]
+    ]
+  },
+  {
+    "w": "berry",
+    "p": "/ˈberi/",
+    "pos": "n.",
+    "zh": "浆果",
+    "e": "🫐",
+    "cat": "food",
+    "grade": 4,
+    "ex": [
+      ["Wild berries dotted the hillside bush like colorful little beads.", "山坡灌木丛上的野浆果像一颗颗彩色的小珠子。"],
+      ["Swirl fresh berries into plain yogurt for a purple breakfast bowl.", "把新鲜浆果拌进原味酸奶里，就能做出一碗紫色的早餐。"]
+    ]
+  },
+  {
+    "w": "tomato",
+    "p": "/təˈmɑːtəʊ/",
+    "pos": "n.",
+    "zh": "西红柿",
+    "e": "🍅",
+    "cat": "food",
+    "grade": 2,
+    "ex": [
+      ["Plump red tomatoes ripened fast on our sunny balcony vine.", "我们阳光充足的阳台藤蔓上，圆滚滚的红西红柿熟得很快。"],
+      ["Stir-fried egg with tomato is Noah's favorite homemade dish.", "西红柿炒鸡蛋是诺亚最爱的家常菜。"]
+    ]
+  },
+  {
+    "w": "potato",
+    "p": "/pəˈteɪtəʊ/",
+    "pos": "n.",
+    "zh": "土豆",
+    "e": "🥔",
+    "cat": "food",
+    "grade": 2,
+    "ex": [
+      ["Digging in the soft soil, we unearthed six muddy brown potatoes.", "在松软的泥土里挖呀挖，我们挖出了六个沾满泥巴的土豆。"],
+      ["Dad mashed warm boiled potatoes with a little milk until smooth.", "爸爸把煮熟的热土豆加了一点牛奶，捣成细腻的土豆泥。"]
+    ]
+  },
+  {
+    "w": "carrot",
+    "p": "/ˈkærət/",
+    "pos": "n.",
+    "zh": "胡萝卜",
+    "e": "🥕",
+    "cat": "food",
+    "grade": 2,
+    "ex": [
+      ["Our pet rabbit nibbled a crunchy orange carrot from Lily's palm.", "我们的宠物小兔从莉莉手心里啃着一根脆脆的橙色胡萝卜。"],
+      ["We stuck a long carrot into the snowman's face for a cheerful nose.", "我们把一根长胡萝卜插在雪人脸上当欢快的鼻子。"]
+    ]
+  },
+  {
+    "w": "onion",
+    "p": "/ˈʌnjən/",
+    "pos": "n.",
+    "zh": "洋葱",
+    "e": "🧅",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["Chopping a sharp raw onion always brings funny tears to my eyes.", "切生洋葱时那股辛辣味总能把我熏出眼泪来。"],
+      ["Peel off the papery skin of the onion before frying it golden.", "先把洋葱像纸一样的外皮剥掉，再把它炒成金黄色。"]
+    ]
+  },
+  {
+    "w": "cabbage",
+    "p": "/ˈkæbɪdʒ/",
+    "pos": "n.",
+    "zh": "卷心菜；白菜",
+    "e": "🥬",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["Raindrops rolled like pearls off the tightly wrapped cabbage leaves.", "雨滴像珍珠一样从紧紧包裹的卷心菜叶子上滚落下来。"],
+      ["Shredded cabbage adds a lively crunch to our lunchtime dumplings.", "切碎的白菜丝让我们午饭吃的饺子口感格外脆爽。"]
+    ]
+  },
+  {
+    "w": "corn",
+    "p": "/kɔːn/",
+    "pos": "n.",
+    "zh": "玉米",
+    "e": "🌽",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["Rows of bright yellow corn glowed when we peeled back the green husk.", "剥开绿色的玉米皮，一排排金黄的玉米粒闪闪发光。"],
+      ["At the autumn fair, everyone lined up for hot buttered corn on the cob.", "在秋季集市上，大家都排着队买热乎乎的黄油烤玉米棒。"]
+    ]
+  },
+  {
+    "w": "pea",
+    "p": "/piː/",
+    "pos": "n.",
+    "zh": "豌豆",
+    "e": "🫛",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["Five snug green peas popped out when I squeezed the garden pod.", "我轻轻一捏豆荚，五颗挤在一起的绿豌豆蹦了出来。"],
+      ["Chasing the last runaway pea across the plate made Ben giggle.", "追着盘子里最后一颗乱滚的豌豆，本咯咯笑个不停。"]
+    ]
+  },
+  {
+    "w": "bean",
+    "p": "/biːn/",
+    "pos": "n.",
+    "zh": "豆；豆角",
+    "e": "🫘",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["In science class, we sprouted a kidney bean on wet cotton wool.", "科学课上，我们在湿棉花上种发芽了一颗芸豆。"],
+      ["Grandma simmered red beans slowly until the sweet soup turned thick.", "奶奶把红豆慢慢炖煮，直到甜汤变得浓稠绵密。"]
+    ]
+  },
+  {
+    "w": "cucumber",
+    "p": "/ˈkjuːkʌmbə(r)/",
+    "pos": "n.",
+    "zh": "黄瓜",
+    "e": "🥒",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["Cool slices of crisp cucumber taste wonderful on a hot afternoon.", "炎热的下午吃几片冰凉脆嫩的黄瓜，感觉美极了。"],
+      ["A slender green cucumber climbed high along the backyard wooden fence.", "一根细长的绿黄瓜沿着后院的木栅栏爬得高高的。"]
+    ]
+  },
+  {
+    "w": "pumpkin",
+    "p": "/ˈpʌmpkɪn/",
+    "pos": "n.",
+    "zh": "南瓜",
+    "e": "🎃",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["We carved a goofy smiling face into a giant orange pumpkin.", "我们在一个大橙色南瓜上刻出了一张滑稽的笑脸。"],
+      ["Creamy pumpkin porridge warms our hands on chilly October mornings.", "十月微凉的早晨，香浓的南瓜粥暖透了我们的双手。"]
+    ]
+  },
+  {
+    "w": "mushroom",
+    "p": "/ˈmʌʃruːm/",
+    "pos": "n.",
+    "zh": "蘑菇",
+    "e": "🍄",
+    "cat": "food",
+    "grade": 4,
+    "ex": [
+      ["Each little mushroom looks like a tiny umbrella popped up after rain.", "每一朵小蘑菇都像雨后撑开的小雨伞。"],
+      ["Dad sautéed fresh brown mushrooms with garlic for our noodle topping.", "爸爸用蒜炒了新鲜的褐蘑菇，当作我们面条的浇头。"]
+    ]
+  },
+  {
+    "w": "lettuce",
+    "p": "/ˈletɪs/",
+    "pos": "n.",
+    "zh": "生菜",
+    "e": "🥗",
+    "cat": "food",
+    "grade": 4,
+    "ex": [
+      ["Shake the washed lettuce leaves dry before tucking them into a wrap.", "把洗好的生菜叶甩干水分，再卷进卷饼里。"],
+      ["A frilly head of lettuce grew right beside the carrots in our patch.", "我们的小菜地里，一颗卷边生菜正好长在胡萝卜旁边。"]
+    ]
+  },
+  {
+    "w": "broccoli",
+    "p": "/ˈbrɒkəli/",
+    "pos": "n.",
+    "zh": "西兰花",
+    "e": "🥦",
+    "cat": "food",
+    "grade": 4,
+    "ex": [
+      ["Little Tim pretends steamed broccoli florets are tiny forest trees.", "小蒂姆喜欢假装蒸熟的西兰花小朵是迷你森林大树。"],
+      ["Bright green broccoli gives your body strong vitamins to grow tall.", "翠绿的西兰花能给身体补充营养，帮你长得高高的。"]
+    ]
+  },
+  {
+    "w": "bread",
+    "p": "/bred/",
+    "pos": "n.",
+    "zh": "面包",
+    "e": "🍞",
+    "cat": "food",
+    "grade": 1,
+    "ex": [
+      ["Warm soft bread fresh from the oven fills the house with cozy smells.", "刚出炉的松软热面包让整个家都弥漫着温馨的香气。"],
+      ["Please pass me two slices of whole-wheat bread for my school lunch.", "请递给我两片全麦面包，我要带去学校当午饭。"]
+    ]
+  },
+  {
+    "w": "rice",
+    "p": "/raɪs/",
+    "pos": "n.",
+    "zh": "米饭；大米",
+    "e": "🍚",
+    "cat": "food",
+    "grade": 1,
+    "ex": [
+      ["Steaming white rice tastes best with a spoonful of savory gravy.", "热气腾腾的白米饭淋上一勺鲜美肉汁最好吃了。"],
+      ["Farmers work hard under the sun to grow every single grain of rice.", "农民伯伯在烈日下辛勤劳作，种出每一粒珍贵的大米。"]
+    ]
+  },
+  {
+    "w": "noodle",
+    "p": "/ˈnuːdl/",
+    "pos": "n.",
+    "zh": "面条",
+    "e": "🍜",
+    "cat": "food",
+    "grade": 1,
+    "ex": [
+      ["On Grandpa's birthday, we eat one super long noodle for good health.", "爷爷过生日时，我们吃一根超长的长寿面祝他健康平安。"],
+      ["Slurping hot beef noodles on a rainy night feels extra cozy.", "下雨的夜晚哧溜哧溜吃着热牛肉面，感觉格外惬意。"]
+    ]
+  },
+  {
+    "w": "dumpling",
+    "p": "/ˈdʌmplɪŋ/",
+    "pos": "n.",
+    "zh": "饺子",
+    "e": "🥟",
+    "cat": "food",
+    "grade": 2,
+    "ex": [
+      ["On New Year's Eve, the whole family gathers to fold plump dumplings.", "除夕夜，全家人围坐在一起包胖乎乎的饺子。"],
+      ["My first handmade dumpling looked like a crooked little boat.", "我亲手包的第一个饺子看起来像一艘歪歪扭扭的小船。"]
+    ]
+  },
+  {
+    "w": "cake",
+    "p": "/keɪk/",
+    "pos": "n.",
+    "zh": "蛋糕",
+    "e": "🎂",
+    "cat": "food",
+    "grade": 1,
+    "ex": [
+      ["Nine flickering candles glowed brightly on Zoe's birthday cake.", "佐伊的生日蛋糕上，九根跳动的蜡烛闪闪发亮。"],
+      ["Auntie frosted the sponge cake with smooth pink cream and fruit.", "阿姨用细腻的粉色奶油和水果装饰了这块海绵蛋糕。"]
+    ]
+  },
+  {
+    "w": "cookie",
+    "p": "/ˈkʊki/",
+    "pos": "n.",
+    "zh": "曲奇饼干",
+    "e": "🍪",
+    "cat": "food",
+    "grade": 2,
+    "ex": [
+      ["Golden chocolate chip cookies cooled slowly on the wire rack.", "金黄的巧克力豆曲奇饼干在铁丝架上慢慢晾凉。"],
+      ["Who left crumbly cookie trails leading straight to the secret jar?", "是谁把饼干碎渣一路掉到了秘密饼干罐旁边？"]
+    ]
+  },
+  {
+    "w": "biscuit",
+    "p": "/ˈbɪskɪt/",
+    "pos": "n.",
+    "zh": "饼干",
+    "e": "🥠",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["Grandma dipped a crisp butter biscuit into her afternoon cup of tea.", "奶奶把一块酥脆的黄油饼干蘸进下午茶里。"],
+      ["Pack a tin of animal-shaped biscuits for our long train ride.", "装一盒动物形状的饼干吧，我们在长途火车上可以吃。"]
+    ]
+  },
+  {
+    "w": "candy",
+    "p": "/ˈkændi/",
+    "pos": "n.",
+    "zh": "糖果",
+    "e": "🍬",
+    "cat": "food",
+    "grade": 1,
+    "ex": [
+      ["Remember to brush your teeth well after enjoying a sweet candy.", "吃完甜甜的糖果以后，一定要记得好好刷牙哦。"],
+      ["The corner shop displays jars of rainbow candies behind the glass.", "街角小店的玻璃橱窗后面摆着一罐罐彩虹糖果。"]
+    ]
+  },
+  {
+    "w": "chocolate",
+    "p": "/ˈtʃɒklət/",
+    "pos": "n.",
+    "zh": "巧克力",
+    "e": "🍫",
+    "cat": "food",
+    "grade": 2,
+    "ex": [
+      ["A square of dark chocolate melted slowly on Oliver's tongue.", "一小块黑巧克力在奥利弗的舌尖上慢慢融化。"],
+      ["After sledding in the snow, we warmed up with hot chocolate.", "在雪地里滑完雪橇后，我们喝了热巧克力暖身子。"]
+    ]
+  },
+  {
+    "w": "honey",
+    "p": "/ˈhʌni/",
+    "pos": "n.",
+    "zh": "蜂蜜",
+    "e": "🍯",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["Busy bees collect flower nectar to make thick golden honey.", "勤劳的小蜜蜂采花蜜，酿出浓稠金黄的蜂蜜。"],
+      ["Drizzle a spoon of warm honey over your pancakes instead of syrup.", "在薄煎饼上淋一勺温热的蜂蜜来代替糖浆吧。"]
+    ]
+  },
+  {
+    "w": "jam",
+    "p": "/dʒæm/",
+    "pos": "n.",
+    "zh": "果酱",
+    "e": "🍓",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["Ruby red strawberry jam spread smoothly across the warm muffin.", "宝石红的草莓果酱顺滑地涂抹在热松饼上。"],
+      ["We sealed three glass jars of homemade peach jam for winter.", "我们封好了三玻璃罐自制桃子果酱留到冬天吃。"]
+    ]
+  },
+  {
+    "w": "butter",
+    "p": "/ˈbʌtə(r)/",
+    "pos": "n.",
+    "zh": "黄油",
+    "e": "🧈",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["A pat of yellow butter sizzled merrily in the hot frying pan.", "一小块黄油在热平底锅里欢快地滋滋融化。"],
+      ["Leave the butter out for ten minutes so it softens enough to spread.", "把黄油拿出来放十分钟，软化了才好涂抹。"]
+    ]
+  },
+  {
+    "w": "cheese",
+    "p": "/tʃiːz/",
+    "pos": "n.",
+    "zh": "奶酪；起司",
+    "e": "🧀",
+    "cat": "food",
+    "grade": 2,
+    "ex": [
+      ["Melted cheese stretched into a long silly string from Max's pizza.", "马克斯拿起的披萨上，融化的奶酪拉出了一根滑稽的长丝。"],
+      ["The clever storybook mouse dreamed of a moon made of yellow cheese.", "故事书里那只聪明的小老鼠梦见月亮是黄奶酪做的。"]
+    ]
+  },
+  {
+    "w": "egg",
+    "p": "/eɡ/",
+    "pos": "n.",
+    "zh": "鸡蛋",
+    "e": "🥚",
+    "cat": "food",
+    "grade": 1,
+    "ex": [
+      ["Tap the egg lightly on the rim of the bowl so no shell falls in.", "把鸡蛋在碗边轻轻敲开，这样蛋壳就不会掉进去。"],
+      ["A sunny-side-up fried egg looks just like a cheerful morning sun.", "一个单面煎蛋看起来就像早晨明媚的小太阳。"]
+    ]
+  },
+  {
+    "w": "meat",
+    "p": "/miːt/",
+    "pos": "n.",
+    "zh": "肉",
+    "e": "🍖",
+    "cat": "food",
+    "grade": 2,
+    "ex": [
+      ["Balance your dinner plate with tender meat and colorful vegetables.", "把嫩肉和五彩蔬菜搭配在餐盘里，营养才均衡。"],
+      ["The slow-cooked meat smelled so tempting that everyone rushed home.", "慢炖的肉香得太诱人了，大家都飞快跑回了家。"]
+    ]
+  },
+  {
+    "w": "beef",
+    "p": "/biːf/",
+    "pos": "n.",
+    "zh": "牛肉",
+    "e": "🥩",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["Hearty beef and carrot stew bubbled gently on the winter stove.", "冬天的炉灶上，丰盛的胡萝卜炖牛肉轻轻咕嘟冒泡。"],
+      ["Dad sliced lean beef into thin strips for quick stir-frying.", "爸爸把瘦牛肉切成薄片，准备大火快炒。"]
+    ]
+  },
+  {
+    "w": "pork",
+    "p": "/pɔːk/",
+    "pos": "n.",
+    "zh": "猪肉",
+    "e": "🥓",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["Sweet and sour pork is the first dish to disappear at family dinners.", "糖醋里脊是每次家庭聚餐最先被吃光的一道菜。"],
+      ["Grandpa seasoned minced pork with ginger for our steamed buns.", "爷爷用生姜拌好猪肉馅，用来做我们的鲜肉包子。"]
+    ]
+  },
+  {
+    "w": "chicken",
+    "p": "/ˈtʃɪkɪn/",
+    "pos": "n.",
+    "zh": "鸡肉",
+    "e": "🍗",
+    "cat": "food",
+    "grade": 1,
+    "ex": [
+      ["Golden roast chicken took center stage on our holiday table.", "金黄色的烤鸡稳稳摆在我们节日餐桌的正中央。"],
+      ["When I caught a cold, Mom cooked a soothing pot of chicken soup.", "我感冒时，妈妈煮了一锅暖胃又舒服的鸡汤。"]
+    ]
+  },
+  {
+    "w": "fish",
+    "p": "/fɪʃ/",
+    "pos": "n.",
+    "zh": "鱼肉；鱼",
+    "e": "🐟",
+    "cat": "food",
+    "grade": 1,
+    "ex": [
+      ["Steamed fish topped with green onions tastes delicate and fresh.", "撒上葱花的清蒸鱼吃起来鲜嫩无比。"],
+      ["Watch out for tiny fish bones before you take a big bite.", "大口吃鱼肉之前，要留心挑出细小的鱼刺哦。"]
+    ]
+  },
+  {
+    "w": "soup",
+    "p": "/suːp/",
+    "pos": "n.",
+    "zh": "汤",
+    "e": "🍲",
+    "cat": "food",
+    "grade": 2,
+    "ex": [
+      ["Blow gently on your hot corn soup so you don't burn your tongue.", "对着热玉米汤轻轻吹一吹，小心别烫着舌头。"],
+      ["A steaming ladle of vegetable soup chased away the autumn chill.", "一大勺热气腾腾的蔬菜汤赶走了秋天的寒意。"]
+    ]
+  },
+  {
+    "w": "salad",
+    "p": "/ˈsæləd/",
+    "pos": "n.",
+    "zh": "沙拉",
+    "e": "🥗",
+    "cat": "food",
+    "grade": 2,
+    "ex": [
+      ["Clara tossed apples, grapes, and yogurt into a rainbow fruit salad.", "克拉拉把苹果、葡萄和酸奶拌成了一碗彩虹水果沙拉。"],
+      ["Crunchy nuts sprinkled on green salad make every forkful exciting.", "绿叶沙拉上撒一把脆坚果，每一口都让人惊喜。"]
+    ]
+  },
+  {
+    "w": "pizza",
+    "p": "/ˈpiːtsə/",
+    "pos": "n.",
+    "zh": "披萨；比萨饼",
+    "e": "🍕",
+    "cat": "food",
+    "grade": 2,
+    "ex": [
+      ["We divided the crispy round pizza into eight triangle slices.", "我们把脆香的圆披萨分成了八块三角形。"],
+      ["Friday movie night always means baking a homemade mushroom pizza.", "周五电影之夜总是少不了烤一个自制蘑菇披萨。"]
+    ]
+  },
+  {
+    "w": "hamburger",
+    "p": "/ˈhæmbɜːɡə(r)/",
+    "pos": "n.",
+    "zh": "汉堡包",
+    "e": "🍔",
+    "cat": "food",
+    "grade": 1,
+    "ex": [
+      ["Tom stacked his hamburger so tall he could barely open wide enough.", "汤姆把他的汉堡包叠得太高了，嘴巴都快张不开咬下去。"],
+      ["A sesame bun hugs the juicy beef patty inside every hamburger.", "每个汉堡包的芝麻面包都紧紧夹着多汁的牛肉饼。"]
+    ]
+  },
+  {
+    "w": "sandwich",
+    "p": "/ˈsænwɪtʃ/",
+    "pos": "n.",
+    "zh": "三明治",
+    "e": "🥪",
+    "cat": "food",
+    "grade": 2,
+    "ex": [
+      ["Mom cut my egg sandwich diagonally so it fit neatly in my lunchbox.", "妈妈把我的鸡蛋三明治斜着切开，正好整齐放进饭盒。"],
+      ["We packed tuna sandwiches in wax paper before hiking up the hill.", "爬山前，我们用油纸包好了金枪鱼三明治。"]
+    ]
+  },
+  {
+    "w": "donut",
+    "p": "/ˈdəʊnʌt/",
+    "pos": "n.",
+    "zh": "甜甜圈",
+    "e": "🍩",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["Eva peeked playfully through the round hole of her pink donut.", "伊娃调皮地透过粉色甜甜圈中间的圆洞往外看。"],
+      ["Colorful sprinkles sparkled like confetti on the freshly glazed donuts.", "刚挂好糖霜的甜甜圈上，彩色糖针像彩纸屑一样闪闪发亮。"]
+    ]
+  },
+  {
+    "w": "pancake",
+    "p": "/ˈpænkeɪk/",
+    "pos": "n.",
+    "zh": "薄煎饼",
+    "e": "🥞",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["Dad flipped a fluffy pancake high in the air and caught it cleanly.", "爸爸把一张松软的薄煎饼高高抛向空中，又稳稳接住了。"],
+      ["Stack three warm pancakes and crown them with sliced bananas.", "把三张热煎饼叠起来，最上面摆上香蕉片。"]
+    ]
+  },
+  {
+    "w": "pie",
+    "p": "/paɪ/",
+    "pos": "n.",
+    "zh": "派；馅饼",
+    "e": "🥧",
+    "cat": "food",
+    "grade": 2,
+    "ex": [
+      ["A flaky apple pie rested on the windowsill while cooling down.", "一块酥皮苹果派静静放在窗台上晾凉。"],
+      ["Cinnamon and sweet filling peeked out from the lattice crust of the pie.", "肉桂和甜馅从派的格子酥皮缝隙里悄悄露了出来。"]
+    ]
+  },
+  {
+    "w": "popcorn",
+    "p": "/ˈpɒpkɔːn/",
+    "pos": "n.",
+    "zh": "爆米花",
+    "e": "🍿",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["Listen to the kernels burst into fluffy white popcorn inside the lid.", "听，锅盖里的玉米粒正噼里啪啦爆成蓬松的白爆米花。"],
+      ["The brothers shared a giant striped bucket of caramel popcorn at the cinema.", "兄弟俩在电影院里分享了一大桶条纹焦糖爆米花。"]
+    ]
+  },
+  {
+    "w": "chip",
+    "p": "/tʃɪp/",
+    "pos": "n.",
+    "zh": "薯片；薯条",
+    "e": "🍟",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["Each crispy potato chip snapped loudly when we bit into it.", "我们咬下每一片脆土豆片时，都发出清脆的咔嚓声。"],
+      ["Baked sweet-potato chips make a lighter snack after soccer practice.", "踢完足球后吃烤红薯片，既香脆又没那么油腻。"]
+    ]
+  },
+  {
+    "w": "snack",
+    "p": "/snæk/",
+    "pos": "n.",
+    "zh": "零食；小吃",
+    "e": "🥨",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["After piano lessons, a crunchy apple and nuts make a smart snack.", "上完钢琴课，吃点脆苹果和坚果是很棒的健康小零食。"],
+      ["Don't fill up on too many snacks right before Grandma serves dinner.", "奶奶马上要开晚饭了，别吃太多零食把肚子填饱哦。"]
+    ]
+  },
+  {
+    "w": "breakfast",
+    "p": "/ˈbrekfəst/",
+    "pos": "n.",
+    "zh": "早餐",
+    "e": "🌅",
+    "cat": "food",
+    "grade": 2,
+    "ex": [
+      ["A hearty breakfast gives your brain steady fuel for morning classes.", "一顿丰盛的早餐能给大脑提供上午上课所需的满满能量。"],
+      ["On Mother's Day, we surprised Mom with toast and fruit for breakfast.", "母亲节那天，我们给妈妈准备了吐司和水果早餐当惊喜。"]
+    ]
+  },
+  {
+    "w": "lunch",
+    "p": "/lʌntʃ/",
+    "pos": "n.",
+    "zh": "午餐",
+    "e": "🍱",
+    "cat": "food",
+    "grade": 1,
+    "ex": [
+      ["When the noon bell rings, students chat happily on their way to lunch.", "中午下课铃一响，同学们就开心地边聊边去吃午饭。"],
+      ["Maya traded half her orange for Leo's dumpling during school lunch.", "学校吃午饭时，玛雅用半个橙子换了利奥的饺子。"]
+    ]
+  },
+  {
+    "w": "dinner",
+    "p": "/ˈdɪnə(r)/",
+    "pos": "n.",
+    "zh": "晚餐；正餐",
+    "e": "🍽️",
+    "cat": "food",
+    "grade": 1,
+    "ex": [
+      ["Wash your hands with soap and help set the table for dinner.", "用肥皂洗干净手，来帮忙摆碗筷准备吃晚饭吧。"],
+      ["We tell funny stories from our day while sharing dinner together.", "大家一起吃晚饭时，总会分享白天发生的趣事。"]
+    ]
+  },
+  {
+    "w": "supper",
+    "p": "/ˈsʌpə(r)/",
+    "pos": "n.",
+    "zh": "晚饭；宵夜",
+    "e": "🌙",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["After evening swimming class, we enjoyed a light supper of warm soup.", "晚上上完游泳课后，我们喝了热汤当清淡的晚饭。"],
+      ["Crickets chirped outside the window as we finished our cozy supper.", "我们吃完温馨的晚饭时，窗外的蟋蟀正轻轻鸣叫。"]
+    ]
+  },
+  {
+    "w": "meal",
+    "p": "/miːl/",
+    "pos": "n.",
+    "zh": "一顿饭；膳食",
+    "e": "🍛",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["Three balanced meals a day help growing kids stay strong and cheerful.", "每天三顿营养均衡的饭菜能帮成长中的孩子强壮又快乐。"],
+      ["Thank you for cooking such a wonderful meal for all of our cousins.", "谢谢您为所有表兄妹做了这么丰盛美味的一顿饭。"]
+    ]
+  },
+  {
+    "w": "milk",
+    "p": "/mɪlk/",
+    "pos": "n.",
+    "zh": "牛奶",
+    "e": "🥛",
+    "cat": "food",
+    "grade": 1,
+    "ex": [
+      ["Drinking fresh white milk gave baby Lucy a funny mustache.", "小露西喝完新鲜白牛奶，嘴唇上留下了一圈滑稽的小胡子。"],
+      ["Pour cold milk slowly over your crunchy oat flakes before they soften.", "把凉牛奶慢慢倒在脆燕麦片上，趁着还没泡软赶紧吃。"]
+    ]
+  },
+  {
+    "w": "water",
+    "p": "/ˈwɔːtə(r)/",
+    "pos": "n.",
+    "zh": "水",
+    "e": "💧",
+    "cat": "food",
+    "grade": 1,
+    "ex": [
+      ["Refill your reusable bottle with clean drinking water after recess.", "课间活动回来后，把你的环保水杯灌满干净的饮用水。"],
+      ["Nothing beats a cool sip of clear water after running two laps.", "跑完两圈操场后，没有什么比喝一口清凉的白开水更舒服的了。"]
+    ]
+  },
+  {
+    "w": "juice",
+    "p": "/dʒuːs/",
+    "pos": "n.",
+    "zh": "果汁",
+    "e": "🧃",
+    "cat": "food",
+    "grade": 1,
+    "ex": [
+      ["Freshly pressed apple juice glows like liquid gold in the glass.", "鲜榨的苹果汁在玻璃杯里像流动的黄金一样晶莹剔透。"],
+      ["Shake the carton of mango juice gently before pouring it out.", "倒出芒果汁之前，先轻轻把纸盒摇一摇。"]
+    ]
+  },
+  {
+    "w": "tea",
+    "p": "/tiː/",
+    "pos": "n.",
+    "zh": "茶",
+    "e": "🍵",
+    "cat": "food",
+    "grade": 1,
+    "ex": [
+      ["Watch the curled green tea leaves unroll slowly in the hot teapot.", "看，卷曲的绿茶叶正在热茶壶里慢慢舒展开来。"],
+      ["Grandpa invited his chess partner for a quiet pot of jasmine tea.", "爷爷请他的棋友来喝一壶清香的茉莉花茶。"]
+    ]
+  },
+  {
+    "w": "coffee",
+    "p": "/ˈkɒfi/",
+    "pos": "n.",
+    "zh": "咖啡",
+    "e": "☕",
+    "cat": "food",
+    "grade": 2,
+    "ex": [
+      ["The rich aroma of Dad's morning coffee drifted upstairs to my room.", "爸爸早晨冲咖啡的浓郁香气飘上了楼，钻进我的房间。"],
+      ["A barista drew a tiny foamy leaf on top of Mom's warm coffee.", "咖啡师在妈妈的热咖啡表面拉出了一片小小的奶泡树叶。"]
+    ]
+  },
+  {
+    "w": "cola",
+    "p": "/ˈkəʊlə/",
+    "pos": "n.",
+    "zh": "可乐",
+    "e": "🥤",
+    "cat": "food",
+    "grade": 2,
+    "ex": [
+      ["Tiny fizzy bubbles danced up the sides of the frosty glass of cola.", "细小的气泡在冰凉的可乐杯壁上欢快地往上跳动。"],
+      ["We save sweet cola as an occasional treat at birthday parties.", "我们只在生日派对上偶尔喝一次甜甜的可乐。"]
+    ]
+  },
+  {
+    "w": "yogurt",
+    "p": "/ˈjɒɡət/",
+    "pos": "n.",
+    "zh": "酸奶",
+    "e": "🥣",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["Creamy chilled yogurt tastes extra delicious topped with honey and oats.", "冰凉浓稠的酸奶淋上蜂蜜和燕麦，味道格外美妙。"],
+      ["Keep those little yogurt cups cold inside the fridge until snack time.", "把那些小杯酸奶放进冰箱冷藏着，等到点心时间再拿出来。"]
+    ]
+  },
+  {
+    "w": "cream",
+    "p": "/kriːm/",
+    "pos": "n.",
+    "zh": "奶油",
+    "e": "🍦",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["We whipped cold cream until it formed fluffy white peaks like clouds.", "我们把冷奶油打发到像云朵一样蓬松洁白。"],
+      ["A swirl of whipped cream crowned every strawberry on the dessert plate.", "甜点盘里的每一颗草莓上都点缀着一朵旋转的奶油花。"]
+    ]
+  },
+  {
+    "w": "sugar",
+    "p": "/ˈʃʊɡə(r)/",
+    "pos": "n.",
+    "zh": "糖",
+    "e": "🧊",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["White sugar looks almost like salt, so check the jar label carefully!", "白糖和盐长得太像了，放调料前一定要看清罐子标签！"],
+      ["Sprinkle just a pinch of brown sugar onto the warm oatmeal.", "在热燕麦粥上轻轻撒一小撮红糖就够甜了。"]
+    ]
+  },
+  {
+    "w": "salt",
+    "p": "/sɔːlt/",
+    "pos": "n.",
+    "zh": "盐",
+    "e": "🧂",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["Add a tiny pinch of salt to bring out the natural sweetness of soup.", "汤里加一小撮盐，更能吊出食材本身的鲜甜。"],
+      ["Sparkling sea salt crystals dried under the warm coastal wind.", "晶莹的海盐结晶在温暖的海风中慢慢晒干。"]
+    ]
+  },
+  {
+    "w": "pepper",
+    "p": "/ˈpepə(r)/",
+    "pos": "n.",
+    "zh": "胡椒；辣椒",
+    "e": "🌶️",
+    "cat": "food",
+    "grade": 4,
+    "ex": [
+      ["A little grind of black pepper tickled Ryan's nose and made him sneeze.", "磨了一点黑胡椒，弄得瑞安鼻子痒痒的，打了个喷嚏。"],
+      ["Sweet red bell peppers add bright color to our sizzling stir-fry.", "甜甜的红彩椒让我们热气腾腾的炒菜色彩缤纷。"]
+    ]
+  },
+  {
+    "w": "sauce",
+    "p": "/sɔːs/",
+    "pos": "n.",
+    "zh": "酱汁；调味酱",
+    "e": "🥫",
+    "cat": "food",
+    "grade": 4,
+    "ex": [
+      ["Dip your crispy spring roll into the tangy tomato sauce.", "把酥脆的春卷蘸进酸甜的番茄酱里吃吧。"],
+      ["Two drops of soy sauce turned the plain noodles rich and savory.", "滴上两滴酱油，原本清淡的面条立刻变得咸香诱人。"]
+    ]
+  },
+  {
+    "w": "oil",
+    "p": "/ɔɪl/",
+    "pos": "n.",
+    "zh": "食用油",
+    "e": "🫗",
+    "cat": "food",
+    "grade": 4,
+    "ex": [
+      ["Brush a thin coat of olive oil over the corn before roasting.", "烤玉米之前，在表面轻轻刷上一层橄榄油。"],
+      ["Keep your face back when pouring cold vegetables into hot cooking oil.", "往热炒菜油里下凉菜时，小脸记得稍微往后退一点哦。"]
+    ]
+  },
+  {
+    "w": "flour",
+    "p": "/ˈflaʊə(r)/",
+    "pos": "n.",
+    "zh": "面粉",
+    "e": "🌾",
+    "cat": "food",
+    "grade": 4,
+    "ex": [
+      ["After kneading dumpling dough, both of Lily's cheeks wore white flour.", "揉完饺子面团后，莉莉两边的脸颊上都沾满了白面粉。"],
+      ["Sift two cups of fine flour into the mixing bowl for fluffy muffins.", "往搅拌碗里筛入两杯细面粉，烤出的松饼才会松软。"]
+    ]
+  },
+  {
+    "w": "toast",
+    "p": "/təʊst/",
+    "pos": "n.",
+    "zh": "烤面包；吐司",
+    "e": "🍞",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["Two golden slices of toast popped up with a cheerful click.", "两片金黄的烤吐司伴着清脆的咔哒声弹了出来。"],
+      ["Spread smooth peanut butter over warm crunchy toast for a quick bite.", "在热乎酥脆的烤吐司上涂满花生酱，很快就能吃上美味早餐。"]
+    ]
+  },
+  {
+    "w": "sausage",
+    "p": "/ˈsɒsɪdʒ/",
+    "pos": "n.",
+    "zh": "香肠",
+    "e": "🌭",
+    "cat": "food",
+    "grade": 4,
+    "ex": [
+      ["Sizzling grilled sausages filled the backyard barbecue with tasty smoke.", "滋滋作响的烤香肠让后院烧烤飘满诱人的香味。"],
+      ["Mom carved tiny octopus legs into the ends of my bento sausage.", "妈妈在我的便当小香肠尾部切出了可爱的章鱼小脚。"]
+    ]
+  },
+  {
+    "w": "bacon",
+    "p": "/ˈbeɪkən/",
+    "pos": "n.",
+    "zh": "培根；熏肉",
+    "e": "🥓",
+    "cat": "food",
+    "grade": 4,
+    "ex": [
+      ["The crackle of crispy bacon woke everyone up early on Saturday.", "周六一大早，煎脆培根的滋滋声就把大家都唤醒了。"],
+      ["Crumble smoky bacon bits over baked potatoes for extra crunch.", "把烟熏培根碎撒在烤土豆上，吃起来更香脆。"]
+    ]
+  },
+  {
+    "w": "steak",
+    "p": "/steɪk/",
+    "pos": "n.",
+    "zh": "牛排",
+    "e": "🥩",
+    "cat": "food",
+    "grade": 4,
+    "ex": [
+      ["Dad showed Sam how to slice a tender steak neatly with a knife and fork.", "爸爸教山姆怎样用刀叉把嫩牛排切得整整齐齐。"],
+      ["A sizzling steak arrived at our table beside roasted carrots and peas.", "一块滋滋作响的牛排配着烤胡萝卜和豌豆端上了餐桌。"]
+    ]
+  },
+  {
+    "w": "tofu",
+    "p": "/ˈtəʊfuː/",
+    "pos": "n.",
+    "zh": "豆腐",
+    "e": "🧈",
+    "cat": "food",
+    "grade": 4,
+    "ex": [
+      ["Silky white tofu cubes floated gently in the golden egg-drop soup.", "嫩滑的白豆腐块轻轻漂浮在金黄的蛋花汤里。"],
+      ["Made from healthy soybeans, tofu soaks up every drop of tasty sauce.", "用健康大豆做成的豆腐，能把美味的酱汁吸得满满当当。"]
+    ]
+  },
+  {
+    "w": "porridge",
+    "p": "/ˈpɒrɪdʒ/",
+    "pos": "n.",
+    "zh": "粥；麦片粥",
+    "e": "🥣",
+    "cat": "food",
+    "grade": 4,
+    "ex": [
+      ["In the fairy tale, Goldilocks tasted three bowls of bear porridge.", "在童话故事里，金发姑娘尝了小熊家的三碗粥。"],
+      ["Grandma stirs red dates into our warm millet porridge every morning.", "奶奶每天早上都会在温热的小米粥里加上甜甜的红枣。"]
+    ]
+  },
+  {
+    "w": "bun",
+    "p": "/bʌn/",
+    "pos": "n.",
+    "zh": "小圆面包；包子",
+    "e": "🥯",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["Steam rose like little clouds when we lifted the lid off the pork buns.", "揭开鲜肉包子的锅盖时，热气像一朵朵小云飘了起来。"],
+      ["The baker dusted warm sweet buns with powdered sugar like fresh snow.", "面包师在温热的甜圆面包上撒了糖粉，像刚落下的新雪。"]
+    ]
+  },
+  {
+    "w": "peanut",
+    "p": "/ˈpiːnʌt/",
+    "pos": "n.",
+    "zh": "花生",
+    "e": "🥜",
+    "cat": "food",
+    "grade": 4,
+    "ex": [
+      ["Crack open the wrinkled peanut shell to find two cozy nuts inside.", "剥开皱巴巴的花生壳，里面藏着两颗紧紧挨着的花生仁。"],
+      ["Roasted peanuts add a wonderful crunch to Kung Pao chicken.", "香烤花生米让宫保鸡丁吃起来格外香脆。"]
+    ]
+  },
+  {
+    "w": "bowl",
+    "p": "/bəʊl/",
+    "pos": "n.",
+    "zh": "碗",
+    "e": "🥣",
+    "cat": "food",
+    "grade": 2,
+    "ex": [
+      ["Hold your rice bowl carefully with both hands while walking to the table.", "端着米饭碗走向餐桌时，要用双手稳稳捧好。"],
+      ["A blue ceramic bowl painted with little fish is my favorite tableware.", "那只画着小鱼的蓝色陶瓷碗是我最喜欢的餐具。"]
+    ]
+  },
+  {
+    "w": "plate",
+    "p": "/pleɪt/",
+    "pos": "n.",
+    "zh": "盘子",
+    "e": "🍽️",
+    "cat": "food",
+    "grade": 2,
+    "ex": [
+      ["Clean your plate proudly so no delicious food goes to waste.", "自豪地光盘吧，不浪费任何一点美味的食物。"],
+      ["Mom arranged apple slices in a smiling face on the white dinner plate.", "妈妈在白餐盘上用苹果片摆出了一张可爱的笑脸。"]
+    ]
+  },
+  {
+    "w": "cup",
+    "p": "/kʌp/",
+    "pos": "n.",
+    "zh": "杯子；茶杯",
+    "e": "☕",
+    "cat": "food",
+    "grade": 1,
+    "ex": [
+      ["Set the porcelain tea cup gently onto its matching saucer.", "把瓷茶杯轻轻放回配对的小茶托上。"],
+      ["The recipe calls for exactly one measuring cup of cold milk.", "这份食谱需要不多不少正好一量杯的冷牛奶。"]
+    ]
+  },
+  {
+    "w": "glass",
+    "p": "/ɡlɑːs/",
+    "pos": "n.",
+    "zh": "玻璃杯",
+    "e": "🥛",
+    "cat": "food",
+    "grade": 2,
+    "ex": [
+      ["Sunlight sparkled through a tall clear glass of cold lemonade.", "阳光穿透那只装满冰柠檬水的高透明玻璃杯，闪闪发亮。"],
+      ["Place your glass away from the edge so your elbow won't knock it over.", "把玻璃杯放离桌边远一点，免得手肘不小心碰倒它。"]
+    ]
+  },
+  {
+    "w": "mug",
+    "p": "/mʌɡ/",
+    "pos": "n.",
+    "zh": "马克杯",
+    "e": "☕",
+    "cat": "food",
+    "grade": 4,
+    "ex": [
+      ["Wrap both hands around a warm cocoa mug after coming in from the snow.", "从雪地回到屋里后，用双手捧着热乎乎的可可马克杯真暖和。"],
+      ["My chunky yellow mug has a smiling dinosaur painted on the handle.", "我那只胖胖的黄色马克杯把手上画着一只微笑的小恐龙。"]
+    ]
+  },
+  {
+    "w": "spoon",
+    "p": "/spuːn/",
+    "pos": "n.",
+    "zh": "勺子；汤匙",
+    "e": "🥄",
+    "cat": "food",
+    "grade": 2,
+    "ex": [
+      ["Use a silver spoon to scoop every last drop of sweet mango pudding.", "用银勺子把最后一滴甜甜的芒果布丁都舀干净吧。"],
+      ["Baby Ella giggled when she saw her upside-down face in the shiny spoon.", "小艾拉在亮晶晶的勺子里看到自己倒立的脸，咯咯笑了起来。"]
+    ]
+  },
+  {
+    "w": "fork",
+    "p": "/fɔːk/",
+    "pos": "n.",
+    "zh": "叉子",
+    "e": "🍴",
+    "cat": "food",
+    "grade": 2,
+    "ex": [
+      ["Twirl long spaghetti smoothly around your fork before taking a bite.", "吃意大利面之前，先用叉子把长面条顺滑地卷起来。"],
+      ["A small fruit fork makes picking up slippery melon cubes super easy.", "用一把小水果叉扎起滑溜溜的瓜块，简直轻松极了。"]
+    ]
+  },
+  {
+    "w": "knife",
+    "p": "/naɪf/",
+    "pos": "n.",
+    "zh": "刀；餐刀",
+    "e": "🔪",
+    "cat": "food",
+    "grade": 2,
+    "ex": [
+      ["Use a safe plastic butter knife to spread strawberry jam on your bread.", "用安全的塑料黄油刀把草莓果酱抹在面包上。"],
+      ["Only grown-ups handle the sharp chef's knife on the cutting board.", "菜板上那把锋利的厨师刀只能由大人来使用。"]
+    ]
+  },
+  {
+    "w": "chopstick",
+    "p": "/ˈtʃɒpstɪk/",
+    "pos": "n.",
+    "zh": "筷子",
+    "e": "🥢",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["With a bit of practice, Jack picked up a tiny peanut using chopsticks.", "稍微练习了一下，杰克就能用筷子夹起一颗小花生了。"],
+      ["Never stick your chopsticks straight up into a bowl of white rice.", "千万不要把筷子竖直插在白米饭碗里哦。"]
+    ]
+  },
+  {
+    "w": "pot",
+    "p": "/pɒt/",
+    "pos": "n.",
+    "zh": "锅；壶",
+    "e": "🍲",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["A big clay pot kept the savory chicken soup piping hot for an hour.", "这只大砂锅让鲜美的鸡汤整整保温了一个小时。"],
+      ["Watch the bubbles dance when water begins to boil in the soup pot.", "看，汤锅里的水烧开时，小气泡欢快地跳起舞来。"]
+    ]
+  },
+  {
+    "w": "pan",
+    "p": "/pæn/",
+    "pos": "n.",
+    "zh": "平底锅",
+    "e": "🍳",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["The non-stick pan lets golden omelets slide right onto the plate.", "不粘平底锅能让金黄的煎蛋卷顺滑地滑进盘子里。"],
+      ["Always turn the pan handle inward so nobody bumps it by mistake.", "做饭时一定要把平底锅的手柄朝里放，免得有人不小心撞到。"]
+    ]
+  },
+  {
+    "w": "kettle",
+    "p": "/ˈketl/",
+    "pos": "n.",
+    "zh": "水壶",
+    "e": "🫖",
+    "cat": "food",
+    "grade": 4,
+    "ex": [
+      ["The whistling kettle sang loudly to tell us the tea water was ready.", "鸣笛水壶大声唱起歌来，提醒我们泡茶的水烧开了。"],
+      ["Fill the electric kettle just up to the line before pressing the switch.", "先把电水壶的水加到刻度线，再按下开关烧水。"]
+    ]
+  },
+  {
+    "w": "oven",
+    "p": "/ˈʌvn/",
+    "pos": "n.",
+    "zh": "烤箱",
+    "e": "🔥",
+    "cat": "food",
+    "grade": 4,
+    "ex": [
+      ["We peered through the warm oven window to watch our cupcakes rise.", "我们透过暖烘烘的烤箱玻璃窗，看着纸杯蛋糕慢慢膨胀。"],
+      ["Put on thick mittens before pulling the hot cookie tray from the oven.", "从烤箱里取出热烤盘之前，一定要戴上厚隔热手套。"]
+    ]
+  },
+  {
+    "w": "fridge",
+    "p": "/frɪdʒ/",
+    "pos": "n.",
+    "zh": "冰箱",
+    "e": "🧊",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["Close the fridge door quickly so the cool air stays inside.", "快点关上冰箱门，别让里面的冷气跑光啦。"],
+      ["Our fridge door is covered with colorful magnets and my watercolor art.", "我们家冰箱门上贴满了彩色冰箱贴和我的水彩画。"]
+    ]
+  },
+  {
+    "w": "menu",
+    "p": "/ˈmenjuː/",
+    "pos": "n.",
+    "zh": "菜单",
+    "e": "📋",
+    "cat": "food",
+    "grade": 4,
+    "ex": [
+      ["The school cafeteria posts next week's lunch menu every Friday.", "学校食堂每周五都会贴出下周的午餐菜单。"],
+      ["Scanning the picture menu, little Ava pointed excitedly at the noodles.", "看着带图画的菜单，小艾娃兴奋地指向那碗面条。"]
+    ]
+  },
+  {
+    "w": "picnic",
+    "p": "/ˈpɪknɪk/",
+    "pos": "n.",
+    "zh": "野餐",
+    "e": "🧺",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["We spread a red checkered blanket under the oak tree for a spring picnic.", "我们在橡树下铺开红格子野餐垫，享受春日野餐。"],
+      ["Two curious ants marched straight toward our picnic basket of berries.", "两只好奇的小蚂蚁径直朝我们装满浆果的野餐篮爬去。"]
+    ]
+  },
+  {
+    "w": "feast",
+    "p": "/fiːst/",
+    "pos": "n.",
+    "zh": "盛宴；大餐",
+    "e": "🎉",
+    "cat": "food",
+    "grade": 5,
+    "ex": [
+      ["Grandma prepared a joyful Mid-Autumn feast with mooncakes and crabs.", "奶奶准备了一桌喜气洋洋的中秋盛宴，有月饼还有大闸蟹。"],
+      ["Colorful lanterns glowed above the long village table during the harvest feast.", "丰收大餐时，彩色灯笼在长长的村宴餐桌上方闪耀。"]
+    ]
+  },
+  {
+    "w": "taste",
+    "p": "/teɪst/",
+    "pos": "v.",
+    "zh": "品尝；尝起来",
+    "e": "😋",
+    "cat": "food",
+    "grade": 4,
+    "ex": [
+      ["Take a tiny spoonful to taste the soup and see if it needs salt.", "舀一小勺尝尝这锅汤，看看还需要不要加盐。"],
+      ["Homegrown strawberries always taste ten times sweeter than store ones.", "自家种的草莓尝起来总是比商店买的甜上十倍。"]
+    ]
+  },
+  {
+    "w": "flavor",
+    "p": "/ˈfleɪvə(r)/",
+    "pos": "n.",
+    "zh": "味道；风味",
+    "e": "🍨",
+    "cat": "food",
+    "grade": 5,
+    "ex": [
+      ["Which ice-cream flavor will you choose today: vanilla, mango, or mint?", "你今天想选哪种冰淇淋口味：香草、芒果还是薄荷？"],
+      ["Fresh ginger and green onion add a bright flavor to steamed fish.", "新鲜的生姜和葱花为清蒸鱼增添了清香的风味。"]
+    ]
+  },
+  {
+    "w": "recipe",
+    "p": "/ˈresəpi/",
+    "pos": "n.",
+    "zh": "食谱；菜谱",
+    "e": "📖",
+    "cat": "food",
+    "grade": 5,
+    "ex": [
+      ["Grandma keeps her secret pancake recipe in a worn blue notebook.", "奶奶把她的秘制薄煎饼食谱记在一本旧蓝笔记本里。"],
+      ["Follow each step of the recipe carefully so your banana muffins turn out soft.", "认真按照食谱的每一步来做，你烤的香蕉松饼才会松软可口。"]
+    ]
+  },
+  {
+    "w": "kitchen",
+    "p": "/ˈkɪtʃɪn/",
+    "pos": "n.",
+    "zh": "厨房",
+    "e": "🏠",
+    "cat": "food",
+    "grade": 2,
+    "ex": [
+      ["Our sunny kitchen is the warmest, happiest room on snowy weekends.", "下雪的周末里，我们阳光明媚的厨房是家里最温暖快乐的房间。"],
+      ["Before cooking together, we tie on matching aprons in the kitchen.", "一起下厨前，我们在厨房里系上同款小围裙。"]
+    ]
+  },
+  {
+    "w": "restaurant",
+    "p": "/ˈrestrɒnt/",
+    "pos": "n.",
+    "zh": "餐厅；饭馆",
+    "e": "🍽️",
+    "cat": "food",
+    "grade": 3,
+    "ex": [
+      ["We celebrated Grandpa's seventieth birthday at a cozy noodle restaurant.", "我们在一家温馨的面馆里庆祝爷爷七十岁生日。"],
+      ["The friendly waiter at the seaside restaurant brought us warm lemon water.", "海边餐厅那位热情的服务员给我们端来了温柠檬水。"]
+    ]
+  },
+  {
+    "w": "bakery",
+    "p": "/ˈbeɪkəri/",
+    "pos": "n.",
+    "zh": "面包店",
+    "e": "🥐",
+    "cat": "food",
+    "grade": 4,
+    "ex": [
+      ["Every morning, the corner bakery lures passersby with smells of warm buns.", "每天清晨，街角面包店散发的暖暖面包香总吸引着路人。"],
+      ["Golden croissants and fruit tarts gleam behind the bakery window.", "金黄的可颂和水果挞在面包店橱窗后面闪着诱人的光泽。"]
+    ]
+  },
+  {
+    "w": "cafe",
+    "p": "/ˈkæfeɪ/",
+    "pos": "n.",
+    "zh": "咖啡馆；小餐馆",
+    "e": "☕",
+    "cat": "food",
+    "grade": 4,
+    "ex": [
+      ["Mom read her book at the quiet park cafe while I sipped warm cocoa.", "妈妈在安静的公园咖啡馆里看书，我则小口喝着热可可。"],
+      ["Small flowerpots decorate every wooden table outside the sunny cafe.", "阳光明媚的咖啡馆外，每张木桌上都摆着可爱的小花盆。"]
+    ]
+  }
+]

@@ -1,0 +1,1432 @@
+[
+  {
+    "w": "body",
+    "p": "/ˈbɑːdi/",
+    "pos": "n.",
+    "zh": "身体",
+    "e": "🧍",
+    "cat": "body",
+    "grade": 1,
+    "ex": [
+      ["Running outside every morning keeps my whole body strong.", "每天早上在户外跑步让我的整个身体都很强壮。"],
+      ["Shake your body and dance along to the happy music!", "跟着欢快的音乐扭动身体跳起舞来吧！"]
+    ]
+  },
+  {
+    "w": "head",
+    "p": "/hed/",
+    "pos": "n.",
+    "zh": "头；脑袋",
+    "e": "🗣️",
+    "cat": "body",
+    "grade": 1,
+    "ex": [
+      ["Tom nodded his head when the teacher asked a question.", "老师提问时，汤姆点了点头。"],
+      ["A tiny yellow butterfly landed right on the puppy's head.", "一只小小的黄蝴蝶正好落在了小狗的头上。"]
+    ]
+  },
+  {
+    "w": "hair",
+    "p": "/her/",
+    "pos": "n.",
+    "zh": "头发",
+    "e": "💇",
+    "cat": "body",
+    "grade": 1,
+    "ex": [
+      ["My little sister brushes her long black hair before school.", "我妹妹上学前会把她长长的黑头发梳整齐。"],
+      ["The ocean breeze blew our hair across our faces.", "海风把我们的头发吹到了脸上。"]
+    ]
+  },
+  {
+    "w": "face",
+    "p": "/feɪs/",
+    "pos": "n.",
+    "zh": "脸；面孔",
+    "e": "😊",
+    "cat": "body",
+    "grade": 1,
+    "ex": [
+      ["Wash your face with warm water as soon as you wake up.", "一起床就用温水洗洗脸吧。"],
+      ["A big bright smile lit up Mia's face when she won the race.", "赢得比赛时，米娅脸上绽放出灿烂的笑容。"]
+    ]
+  },
+  {
+    "w": "forehead",
+    "p": "/ˈfɔːrhed/",
+    "pos": "n.",
+    "zh": "额头",
+    "e": "😌",
+    "cat": "body",
+    "grade": 4,
+    "ex": [
+      ["Mom gently touched my forehead to check if I felt hot.", "妈妈轻轻摸了摸我的额头，看看我是不是发烫。"],
+      ["Drops of cool rain fell onto my forehead as we ran home.", "我们跑回家时，凉凉的雨滴落在了我的额头上。"]
+    ]
+  },
+  {
+    "w": "eyebrow",
+    "p": "/ˈaɪbraʊ/",
+    "pos": "n.",
+    "zh": "眉毛",
+    "e": "🤨",
+    "cat": "body",
+    "grade": 4,
+    "ex": [
+      ["Grandpa raised one eyebrow and told us a funny magic riddle.", "爷爷挑起一边眉毛，给我们讲了个有趣的魔法谜语。"],
+      ["I drew two thick eyebrows on the funny cartoon snowman.", "我给这个滑稽的卡通雪人画了两条浓浓的眉毛。"]
+    ]
+  },
+  {
+    "w": "eye",
+    "p": "/aɪ/",
+    "pos": "n.",
+    "zh": "眼睛",
+    "e": "👀",
+    "cat": "body",
+    "grade": 1,
+    "ex": [
+      ["Close your eyes for three seconds and make a birthday wish.", "闭上眼睛三秒钟，许一个生日愿望吧。"],
+      ["The fluffy white kitten has big bright blue eyes.", "这只毛茸茸的小白猫有一双又大又亮的蓝眼睛。"]
+    ]
+  },
+  {
+    "w": "ear",
+    "p": "/ɪr/",
+    "pos": "n.",
+    "zh": "耳朵",
+    "e": "👂",
+    "cat": "body",
+    "grade": 1,
+    "ex": [
+      ["That baby rabbit twitched its long soft ears in the grass.", "那只小兔子在草丛里抖动着又长又软的耳朵。"],
+      ["Lily whispered a tiny secret into her best friend's ear.", "莉莉凑到好朋友耳边轻声说了一个小秘密。"]
+    ]
+  },
+  {
+    "w": "nose",
+    "p": "/noʊz/",
+    "pos": "n.",
+    "zh": "鼻子",
+    "e": "👃",
+    "cat": "body",
+    "grade": 1,
+    "ex": [
+      ["We stuck a crisp orange carrot on the snowman for its nose.", "我们把一根脆脆的橙色胡萝卜插在雪人脸上当鼻子。"],
+      ["My nose turned pink after playing in the chilly winter snow.", "在冷冷的冬雪里玩了一会儿，我的鼻子冻得粉红粉红的。"]
+    ]
+  },
+  {
+    "w": "cheek",
+    "p": "/tʃiːk/",
+    "pos": "n.",
+    "zh": "脸颊",
+    "e": "☺️",
+    "cat": "body",
+    "grade": 3,
+    "ex": [
+      ["The little squirrel stuffed three acorns into its round cheeks.", "小松鼠把三颗橡果塞进了圆鼓鼓的脸颊里。"],
+      ["Grandma gave me a warm kiss on the cheek before bedtime.", "睡前奶奶在我的脸颊上轻轻亲了一下。"]
+    ]
+  },
+  {
+    "w": "mouth",
+    "p": "/maʊθ/",
+    "pos": "n.",
+    "zh": "嘴巴",
+    "e": "👄",
+    "cat": "body",
+    "grade": 1,
+    "ex": [
+      ["Please do not talk while your mouth is full of noodles.", "嘴里塞满面条的时候可不要说话哦。"],
+      ["The friendly dentist asked Leo to open his mouth wide.", "和蔼的牙医请利奥把嘴巴张大。"]
+    ]
+  },
+  {
+    "w": "lip",
+    "p": "/lɪp/",
+    "pos": "n.",
+    "zh": "嘴唇",
+    "e": "💋",
+    "cat": "body",
+    "grade": 3,
+    "ex": [
+      ["Put some lip balm on so your lips stay soft in winter.", "涂点润唇膏吧，这样冬天嘴唇也能保持滋润。"],
+      ["Ben licked his lips after eating the sweet strawberry ice cream.", "吃完甜甜的草莓冰淇淋后，本舔了舔嘴唇。"]
+    ]
+  },
+  {
+    "w": "tooth",
+    "p": "/tuːθ/",
+    "pos": "n.",
+    "zh": "牙齿",
+    "e": "🦷",
+    "cat": "body",
+    "grade": 2,
+    "ex": [
+      ["I lost my first baby tooth today and put it in a tiny box.", "我今天掉了第一颗乳牙，把它放进了一个小盒子里。"],
+      ["Remember to brush your teeth carefully every morning and night.", "记得每天早晚都要认真刷牙哦。"]
+    ]
+  },
+  {
+    "w": "tongue",
+    "p": "/tʌŋ/",
+    "pos": "n.",
+    "zh": "舌头",
+    "e": "👅",
+    "cat": "body",
+    "grade": 3,
+    "ex": [
+      ["The blue grape popsicle turned my tongue bright purple!", "蓝葡萄冰棒把我的舌头染成了亮紫色！"],
+      ["A green frog flicked out its sticky tongue to catch a fly.", "一只绿青蛙伸出黏黏的舌头抓住了小飞虫。"]
+    ]
+  },
+  {
+    "w": "chin",
+    "p": "/tʃɪn/",
+    "pos": "n.",
+    "zh": "下巴",
+    "e": "🤔",
+    "cat": "body",
+    "grade": 3,
+    "ex": [
+      ["Sam rested his chin on his hands while solving the puzzle.", "萨姆托着下巴，专心思考这道谜题。"],
+      ["Sweet watermelon juice dripped all the way down to my chin.", "甜甜的西瓜汁一路顺着嘴角滴到了我的下巴上。"]
+    ]
+  },
+  {
+    "w": "neck",
+    "p": "/nek/",
+    "pos": "n.",
+    "zh": "脖子；颈部",
+    "e": "🦒",
+    "cat": "body",
+    "grade": 2,
+    "ex": [
+      ["A tall giraffe stretches its long neck to reach fresh leaves.", "高大的长颈鹿伸长脖子去够新鲜的树叶。"],
+      ["Wrap this cozy scarf around your neck before going outside.", "出门前把这条暖和的围巾围在脖子上吧。"]
+    ]
+  },
+  {
+    "w": "throat",
+    "p": "/θroʊt/",
+    "pos": "n.",
+    "zh": "喉咙；嗓子",
+    "e": "🗣️",
+    "cat": "body",
+    "grade": 4,
+    "ex": [
+      ["Warm honey tea made my dry throat feel much better.", "温热的蜂蜜茶让我干干的嗓子舒服多了。"],
+      ["After cheering loudly at the soccer game, Emma had a sore throat.", "在足球赛上大声加油后，埃玛觉得嗓子有点痛。"]
+    ]
+  },
+  {
+    "w": "shoulder",
+    "p": "/ˈʃoʊldər/",
+    "pos": "n.",
+    "zh": "肩膀",
+    "e": "🤷",
+    "cat": "body",
+    "grade": 2,
+    "ex": [
+      ["A colorful parrot sat happily on the pirate's broad shoulder.", "一只彩色的鹦鹉开心地停在海盗宽宽的肩膀上。"],
+      ["Dad lifted my little brother onto his shoulders to see the parade.", "爸爸把弟弟架在肩膀上看游行表演。"]
+    ]
+  },
+  {
+    "w": "arm",
+    "p": "/ɑːrm/",
+    "pos": "n.",
+    "zh": "手臂",
+    "e": "💪",
+    "cat": "body",
+    "grade": 1,
+    "ex": [
+      ["Stretch both arms high toward the ceiling like a tall tree.", "像一棵大树一样把双臂高高伸向天花板。"],
+      ["Noah carried a big stack of comic books under his arm.", "诺亚胳膊底下夹着一大摞漫画书。"]
+    ]
+  },
+  {
+    "w": "elbow",
+    "p": "/ˈelboʊ/",
+    "pos": "n.",
+    "zh": "手肘",
+    "e": "🦾",
+    "cat": "body",
+    "grade": 4,
+    "ex": [
+      ["Please keep your elbows off the dinner table while eating.", "吃饭的时候请不要把胳膊肘支在餐桌上。"],
+      ["I bumped my elbow on the wooden desk and it felt tingly.", "我的手肘不小心撞到了木桌，感觉麻麻的。"]
+    ]
+  },
+  {
+    "w": "wrist",
+    "p": "/rɪst/",
+    "pos": "n.",
+    "zh": "手腕",
+    "e": "⌚",
+    "cat": "body",
+    "grade": 4,
+    "ex": [
+      ["Amy wears a beaded friendship band around her left wrist.", "埃米在左手腕上戴着一条串珠友谊手环。"],
+      ["Turn your wrist gently when you bounce the ping-pong ball.", "打乒乓球时轻轻转动手腕。"]
+    ]
+  },
+  {
+    "w": "hand",
+    "p": "/hænd/",
+    "pos": "n.",
+    "zh": "手",
+    "e": "✋",
+    "cat": "body",
+    "grade": 1,
+    "ex": [
+      ["Hold my hand tightly when we cross the busy street.", "过这条热闹的马路时，紧紧拉住我的手。"],
+      ["Everyone raised a hand to volunteer for the class play.", "大家都举起手，争着报名参加班级话剧。"]
+    ]
+  },
+  {
+    "w": "palm",
+    "p": "/pɑːm/",
+    "pos": "n.",
+    "zh": "手掌",
+    "e": "🖐️",
+    "cat": "body",
+    "grade": 5,
+    "ex": [
+      ["A tiny ladybug crawled slowly across my open palm.", "一只小小的瓢虫在我摊开的手掌上慢慢爬行。"],
+      ["Rub your palms together quickly to warm them up in the snow.", "在雪地里把双手手掌快速搓一搓就能暖和起来。"]
+    ]
+  },
+  {
+    "w": "finger",
+    "p": "/ˈfɪŋɡər/",
+    "pos": "n.",
+    "zh": "手指",
+    "e": "☝️",
+    "cat": "body",
+    "grade": 1,
+    "ex": [
+      ["We counted ten shiny seashells on our fingers at the beach.", "我们在海滩上掰着手指头数出了十个亮晶晶的贝壳。"],
+      ["Lucy dipped her finger into bright yellow paint for finger painting.", "露西把手指蘸进亮黄色的颜料里画手指画。"]
+    ]
+  },
+  {
+    "w": "thumb",
+    "p": "/θʌm/",
+    "pos": "n.",
+    "zh": "大拇指",
+    "e": "👍",
+    "cat": "body",
+    "grade": 3,
+    "ex": [
+      ["Our coach gave us two thumbs up after our awesome dance practice.", "精彩的舞蹈排练结束后，教练朝我们竖起了两个大拇指。"],
+      ["You can press the sticker flat with your thumb.", "你可以用大拇指把贴纸按平。"]
+    ]
+  },
+  {
+    "w": "nail",
+    "p": "/neɪl/",
+    "pos": "n.",
+    "zh": "指甲",
+    "e": "💅",
+    "cat": "body",
+    "grade": 4,
+    "ex": [
+      ["Mom helps me trim my nails every Sunday evening.", "每周日晚上妈妈都会帮我剪指甲。"],
+      ["Keep your nails clean after digging in the school garden.", "在学校菜园挖完土后，要把指甲缝洗干净。"]
+    ]
+  },
+  {
+    "w": "chest",
+    "p": "/tʃest/",
+    "pos": "n.",
+    "zh": "胸部；胸膛",
+    "e": "🫁",
+    "cat": "body",
+    "grade": 4,
+    "ex": [
+      ["I hugged my soft teddy bear tight against my chest.", "我把软绵绵的泰迪熊紧紧抱在胸前。"],
+      ["Take a deep breath and feel your chest rise slowly.", "深吸一口气，感受你的胸膛慢慢起伏。"]
+    ]
+  },
+  {
+    "w": "back",
+    "p": "/bæk/",
+    "pos": "n.",
+    "zh": "背部；后背",
+    "e": "🎒",
+    "cat": "body",
+    "grade": 2,
+    "ex": [
+      ["Sit up straight so your back stays healthy while reading.", "看书时坐直身子，这样你的后背才会健康。"],
+      ["The friendly puppy rolled onto its back for a belly rub.", "那只友好的小狗翻过身四脚朝天，等着人挠痒痒。"]
+    ]
+  },
+  {
+    "w": "waist",
+    "p": "/weɪst/",
+    "pos": "n.",
+    "zh": "腰；腰部",
+    "e": "🪢",
+    "cat": "body",
+    "grade": 4,
+    "ex": [
+      ["Maya spun a bright pink hula hoop around her waist twenty times.", "玛雅在腰间转着亮粉色的呼啦圈，一口气转了二十圈。"],
+      ["Tie the apron strings neatly behind your waist before baking.", "烤饼干前，把围裙带子在腰后整齐地系好。"]
+    ]
+  },
+  {
+    "w": "stomach",
+    "p": "/ˈstʌmək/",
+    "pos": "n.",
+    "zh": "胃；肚子",
+    "e": "🍽️",
+    "cat": "body",
+    "grade": 3,
+    "ex": [
+      ["My stomach began to rumble right before the lunch bell rang.", "午饭铃快响的时候，我的肚子开始咕噜咕噜叫了。"],
+      ["Eating warm soup fills my stomach with comfort on rainy days.", "下雨天喝一碗热汤，胃里暖暖的特别舒服。"]
+    ]
+  },
+  {
+    "w": "belly",
+    "p": "/ˈbeli/",
+    "pos": "n.",
+    "zh": "小肚子；腹部",
+    "e": "🐼",
+    "cat": "body",
+    "grade": 3,
+    "ex": [
+      ["The giant panda has a round white belly and black legs.", "大熊猫有着圆滚滚的白肚子和黑黑的腿。"],
+      ["Our cat purred loudly when I tickled her fuzzy belly.", "我轻挠小猫毛绒绒的肚皮时，它大声呼噜呼噜起来。"]
+    ]
+  },
+  {
+    "w": "hip",
+    "p": "/hɪp/",
+    "pos": "n.",
+    "zh": "臀部；胯部",
+    "e": "💃",
+    "cat": "body",
+    "grade": 4,
+    "ex": [
+      ["Put both hands on your hips and hop like a kangaroo!", "双手叉腰，像袋鼠一样跳起来吧！"],
+      ["The dancers swayed their hips to the cheerful drumbeat.", "舞者们随着欢快的鼓点摆动着胯部。"]
+    ]
+  },
+  {
+    "w": "leg",
+    "p": "/leɡ/",
+    "pos": "n.",
+    "zh": "腿",
+    "e": "🦵",
+    "cat": "body",
+    "grade": 1,
+    "ex": [
+      ["A flamingo can balance calmly on just one slender leg.", "火烈鸟只用一条细长的腿就能稳稳地站着。"],
+      ["After hiking up the mountain, my legs felt tired but strong.", "爬完山后，我的腿虽然有点累，却觉得很有力量。"]
+    ]
+  },
+  {
+    "w": "knee",
+    "p": "/niː/",
+    "pos": "n.",
+    "zh": "膝盖",
+    "e": "🩹",
+    "cat": "body",
+    "grade": 2,
+    "ex": [
+      ["Bend your knees slightly before you jump over the rope.", "跳绳起跳前稍微弯一下膝盖。"],
+      ["Owen scraped his knee while learning to skateboard in the park.", "欧文在公园学滑板时不小心擦破了膝盖。"]
+    ]
+  },
+  {
+    "w": "ankle",
+    "p": "/ˈæŋkl/",
+    "pos": "n.",
+    "zh": "脚踝",
+    "e": "🦶",
+    "cat": "body",
+    "grade": 5,
+    "ex": [
+      ["Warm up your ankles carefully before running on the track.", "上跑道跑步前，要认真活动一下脚踝。"],
+      ["The cool stream water only came up to our ankles.", "清凉的小溪水只没过我们的脚踝。"]
+    ]
+  },
+  {
+    "w": "foot",
+    "p": "/fʊt/",
+    "pos": "n.",
+    "zh": "脚",
+    "e": "🦶",
+    "cat": "body",
+    "grade": 1,
+    "ex": [
+      ["Tap your feet gently to keep time with the piano song.", "轻轻点着脚，跟着钢琴曲打拍子。"],
+      ["We left funny footprints with our bare feet in the wet sand.", "我们在湿漉漉的沙滩上光着脚印出了一串有趣的脚印。"]
+    ]
+  },
+  {
+    "w": "heel",
+    "p": "/hiːl/",
+    "pos": "n.",
+    "zh": "脚后跟",
+    "e": "👟",
+    "cat": "body",
+    "grade": 5,
+    "ex": [
+      ["Lift your heels off the ground and walk softly on tiptoe.", "把脚后跟抬离地面，像小猫一样踮着脚轻轻走。"],
+      ["These new cushioned socks keep my heels comfy all day.", "这双带气垫的新袜子让我的脚后跟一整天都很舒服。"]
+    ]
+  },
+  {
+    "w": "toe",
+    "p": "/toʊ/",
+    "pos": "n.",
+    "zh": "脚趾",
+    "e": "👣",
+    "cat": "body",
+    "grade": 2,
+    "ex": [
+      ["I wiggled my toes in the warm golden beach sand.", "我在暖烘烘的金沙滩里扭动着脚趾头。"],
+      ["Can you bend forward and touch your toes without bending your knees?", "你能弯下腰，不弯膝盖摸到自己的脚趾吗？"]
+    ]
+  },
+  {
+    "w": "skin",
+    "p": "/skɪn/",
+    "pos": "n.",
+    "zh": "皮肤",
+    "e": "🧴",
+    "cat": "body",
+    "grade": 3,
+    "ex": [
+      ["Always put on sunscreen to protect your skin on sunny days.", "大晴天一定要涂防晒霜，保护好你的皮肤。"],
+      ["Drink plenty of water every day to keep your skin fresh.", "每天多喝水，让皮肤保持水润清爽。"]
+    ]
+  },
+  {
+    "w": "bone",
+    "p": "/boʊn/",
+    "pos": "n.",
+    "zh": "骨头；骨骼",
+    "e": "🦴",
+    "cat": "body",
+    "grade": 3,
+    "ex": [
+      ["Drinking milk helps growing kids build strong healthy bones.", "喝牛奶能帮助成长中的小朋友长出强壮健康的骨骼。"],
+      ["We saw giant dinosaur bones at the science museum last weekend.", "上周末我们在科技馆看到了巨大的恐龙骨骼。"]
+    ]
+  },
+  {
+    "w": "muscle",
+    "p": "/ˈmʌsl/",
+    "pos": "n.",
+    "zh": "肌肉",
+    "e": "💪",
+    "cat": "body",
+    "grade": 4,
+    "ex": [
+      ["Swimming every week works almost every muscle in your body.", "每周游泳能锻炼到你全身几乎每一块肌肉。"],
+      ["Stretch your leg muscles gently after finishing gym class.", "体育课结束后，轻轻拉伸一下腿部肌肉吧。"]
+    ]
+  },
+  {
+    "w": "blood",
+    "p": "/blʌd/",
+    "pos": "n.",
+    "zh": "血液；血",
+    "e": "🩸",
+    "cat": "body",
+    "grade": 4,
+    "ex": [
+      ["Our heart pumps fresh blood to every corner of our body.", "我们的心脏把新鲜的血液输送到身体的每一个角落。"],
+      ["The kind school nurse cleaned the tiny drop of blood on my finger.", "温柔的校医帮我擦掉了手指上那一小滴血。"]
+    ]
+  },
+  {
+    "w": "heart",
+    "p": "/hɑːrt/",
+    "pos": "n.",
+    "zh": "心脏；心",
+    "e": "❤️",
+    "cat": "body",
+    "grade": 2,
+    "ex": [
+      ["After sprinting across the playground, I could feel my heart thumping fast.", "冲过操场后，我能感觉到心脏扑通扑通跳得很快。"],
+      ["Put your hand on your chest and listen to your steady heart.", "把手放在胸口，感受你平稳的心跳。"]
+    ]
+  },
+  {
+    "w": "brain",
+    "p": "/breɪn/",
+    "pos": "n.",
+    "zh": "大脑",
+    "e": "🧠",
+    "cat": "body",
+    "grade": 4,
+    "ex": [
+      ["Reading interesting books and solving riddles give your brain a great workout.", "读有趣的书和猜谜语对大脑是极好的锻炼。"],
+      ["Getting enough sleep helps your brain remember new English words.", "充足的睡眠能让大脑牢牢记住新的英语单词。"]
+    ]
+  },
+  {
+    "w": "lung",
+    "p": "/lʌŋ/",
+    "pos": "n.",
+    "zh": "肺",
+    "e": "🫁",
+    "cat": "body",
+    "grade": 5,
+    "ex": [
+      ["Fill your lungs with crisp fresh air when you walk in the forest.", "在森林里散步时，让你的肺吸满清新的空气。"],
+      ["Our two lungs help us breathe smoothly day and night.", "我们的两片肺叶日夜不停地帮助我们顺畅呼吸。"]
+    ]
+  },
+  {
+    "w": "voice",
+    "p": "/vɔɪs/",
+    "pos": "n.",
+    "zh": "声音；嗓音",
+    "e": "🎤",
+    "cat": "body",
+    "grade": 3,
+    "ex": [
+      ["Chloe sang the lullaby in a sweet and gentle voice.", "克洛伊用甜美温柔的声音唱了这首摇篮曲。"],
+      ["Use your quiet indoor voice when you read inside the library.", "在图书馆里看书时，请用轻声的室内音量说话。"]
+    ]
+  },
+  {
+    "w": "breath",
+    "p": "/breθ/",
+    "pos": "n.",
+    "zh": "呼吸；气息",
+    "e": "💨",
+    "cat": "body",
+    "grade": 4,
+    "ex": [
+      ["On frosty mornings, you can see little clouds of breath in the air.", "在结霜的早晨，你能看见呼出的气息在空中变成小白雾。"],
+      ["Take a calm deep breath before going onstage to give your speech.", "上台演讲前，先平静地深吸一口气吧。"]
+    ]
+  },
+  {
+    "w": "tear",
+    "p": "/tɪr/",
+    "pos": "n.",
+    "zh": "眼泪",
+    "e": "💧",
+    "cat": "body",
+    "grade": 3,
+    "ex": [
+      ["We laughed so hard at the clown that happy tears rolled down our faces.", "小丑把我们逗得哈哈大笑，开心的眼泪都流下来了。"],
+      ["Chopping raw onions always brings tears to Dad's eyes.", "切生洋葱总是让爸爸直流眼泪。"]
+    ]
+  },
+  {
+    "w": "sweat",
+    "p": "/swet/",
+    "pos": "n.",
+    "zh": "汗水；汗",
+    "e": "💦",
+    "cat": "body",
+    "grade": 4,
+    "ex": [
+      ["Jack wiped the sweat off his brow after playing basketball.", "打完篮球后，杰克擦掉了额头上的汗水。"],
+      ["Bring a small towel to dry your sweat during summer sports.", "夏天运动时带条小毛巾擦汗吧。"]
+    ]
+  },
+  {
+    "w": "smile",
+    "p": "/smaɪl/",
+    "pos": "n.",
+    "zh": "微笑",
+    "e": "😄",
+    "cat": "body",
+    "grade": 1,
+    "ex": [
+      ["A friendly smile is the easiest way to make a new friend.", "一个友好的微笑是结交新朋友最简单的方法。"],
+      ["Our class photo turned out awesome because everyone had a big smile.", "我们的班级合照拍得棒极了，因为每个人都笑得很灿烂。"]
+    ]
+  },
+  {
+    "w": "cough",
+    "p": "/kɔːf/",
+    "pos": "v.",
+    "zh": "咳嗽",
+    "e": "😷",
+    "cat": "body",
+    "grade": 4,
+    "ex": [
+      ["Cover your mouth with your elbow whenever you need to cough.", "想咳嗽的时候，记得用手肘遮住嘴巴。"],
+      ["Max coughed a little this morning, so he drank warm pear water.", "麦克斯今天早上有点咳嗽，所以喝了温热的梨水。"]
+    ]
+  },
+  {
+    "w": "sneeze",
+    "p": "/sniːz/",
+    "pos": "v.",
+    "zh": "打喷嚏",
+    "e": "🤧",
+    "cat": "body",
+    "grade": 4,
+    "ex": [
+      ["A tickle of black pepper made the little chef sneeze loudly.", "一点点黑胡椒粉呛得这位小小厨师响亮地打了个喷嚏。"],
+      ["Grab a clean tissue quickly if you feel like you are about to sneeze.", "感觉快要打喷嚏时，赶快抽一张干净纸巾。"]
+    ]
+  },
+  {
+    "w": "fever",
+    "p": "/ˈfiːvər/",
+    "pos": "n.",
+    "zh": "发烧",
+    "e": "🤒",
+    "cat": "body",
+    "grade": 4,
+    "ex": [
+      ["Ethan stayed in bed and rested all day because he had a fever.", "伊桑发烧了，所以一整天都乖乖躺在床上休息。"],
+      ["After drinking lots of water and napping, her fever finally went down.", "多喝水又睡了一觉后，她的烧终于退了。"]
+    ]
+  },
+  {
+    "w": "headache",
+    "p": "/ˈhedeɪk/",
+    "pos": "n.",
+    "zh": "头痛",
+    "e": "🤕",
+    "cat": "body",
+    "grade": 4,
+    "ex": [
+      ["Staring at a bright tablet screen too long can give you a headache.", "盯着亮亮的平板屏幕看太久会让你头痛。"],
+      ["Lying in a quiet dim room helped Mom's headache disappear.", "在安静昏暗的房间里躺一会儿，妈妈的头痛就消失了。"]
+    ]
+  },
+  {
+    "w": "toothache",
+    "p": "/ˈtuːθeɪk/",
+    "pos": "n.",
+    "zh": "牙痛",
+    "e": "🦷",
+    "cat": "body",
+    "grade": 4,
+    "ex": [
+      ["Eating too much sticky candy without brushing can cause a toothache.", "吃太多黏牙糖又不刷牙会引起牙痛。"],
+      ["The dentist fixed Ryan's toothache in just a few gentle minutes.", "牙医温柔地忙活了几分钟，就治好了瑞安的牙痛。"]
+    ]
+  },
+  {
+    "w": "stomachache",
+    "p": "/ˈstʌməkeɪk/",
+    "pos": "n.",
+    "zh": "肚子痛；胃痛",
+    "e": "😣",
+    "cat": "body",
+    "grade": 4,
+    "ex": [
+      ["Eating three icy cones too fast gave Tim a stomachache.", "一口气吃太快吞下三个冰甜筒，蒂姆肚子痛了。"],
+      ["Grandma rubbed warm oil gently on my belly to soothe my stomachache.", "奶奶在我的小肚子上轻轻揉了点温油，缓解我的肚子痛。"]
+    ]
+  },
+  {
+    "w": "cold",
+    "p": "/koʊld/",
+    "pos": "n.",
+    "zh": "感冒",
+    "e": "🤧",
+    "cat": "body",
+    "grade": 3,
+    "ex": [
+      ["Wear a warm coat in autumn so you do not catch a cold.", "秋天要穿暖和的外套，才不容易感冒。"],
+      ["Ruby stayed home with a mild cold and read her favorite storybook.", "露比有点轻微感冒，在家休息看她最爱的故事书。"]
+    ]
+  },
+  {
+    "w": "flu",
+    "p": "/fluː/",
+    "pos": "n.",
+    "zh": "流感",
+    "e": "🌡️",
+    "cat": "body",
+    "grade": 5,
+    "ex": [
+      ["Washing hands with soap is a smart way to keep the flu away.", "用肥皂洗手是预防流感的好办法。"],
+      ["Our doctor recommended getting a flu shot before winter arrives.", "医生建议我们在冬天来临前打一针流感疫苗。"]
+    ]
+  },
+  {
+    "w": "ache",
+    "p": "/eɪk/",
+    "pos": "n.",
+    "zh": "隐隐作痛；疼痛",
+    "e": "😖",
+    "cat": "body",
+    "grade": 5,
+    "ex": [
+      ["A warm bubble bath washed away the dull ache in my tired legs.", "泡个温暖的泡泡澡，赶走了我双腿酸累的隐痛。"],
+      ["After carrying a heavy backpack up the hill, I felt an ache in my shoulders.", "背着重重的书包爬上山后，我觉得肩膀酸痛。"]
+    ]
+  },
+  {
+    "w": "pain",
+    "p": "/peɪn/",
+    "pos": "n.",
+    "zh": "疼痛；痛楚",
+    "e": "⚡",
+    "cat": "body",
+    "grade": 5,
+    "ex": [
+      ["Tell a grown-up right away if you feel any sharp pain while playing.", "玩耍时如果觉得哪里剧烈疼痛，要立刻告诉大人。"],
+      ["An ice pack quickly eased the pain on my bumped knee.", "冰袋很快缓解了我磕碰到的膝盖上的疼痛。"]
+    ]
+  },
+  {
+    "w": "wound",
+    "p": "/wuːnd/",
+    "pos": "n.",
+    "zh": "伤口",
+    "e": "🩹",
+    "cat": "body",
+    "grade": 6,
+    "ex": [
+      ["Always wash a small wound with clean water before covering it.", "包扎小伤口之前，一定要先用清水冲洗干净。"],
+      ["The gentle vet wrapped the stray puppy's paw wound carefully.", "温柔的兽医细心地给流浪小狗包扎好爪子上的伤口。"]
+    ]
+  },
+  {
+    "w": "medicine",
+    "p": "/ˈmedɪsn/",
+    "pos": "n.",
+    "zh": "药；药物",
+    "e": "💊",
+    "cat": "body",
+    "grade": 4,
+    "ex": [
+      ["Take your orange-flavored medicine after dinner just like the doctor said.", "按照医生的嘱咐，晚饭后喝掉这杯橙子味的药吧。"],
+      ["Keep all bottles of medicine high up on a safe shelf.", "所有药瓶都要放在高处安全的架子上。"]
+    ]
+  },
+  {
+    "w": "pill",
+    "p": "/pɪl/",
+    "pos": "n.",
+    "zh": "药片；药丸",
+    "e": "💊",
+    "cat": "body",
+    "grade": 5,
+    "ex": [
+      ["Dad swallowed a tiny vitamin pill with a full glass of water.", "爸爸喝了一大杯水，吞下了一颗小小的维生素药片。"],
+      ["Never taste a pill unless your parents or a doctor give it to you.", "除非爸爸妈妈或医生给你，否则绝对不要乱吃药片。"]
+    ]
+  },
+  {
+    "w": "bandage",
+    "p": "/ˈbændɪdʒ/",
+    "pos": "n.",
+    "zh": "创可贴；绷带",
+    "e": "🩹",
+    "cat": "body",
+    "grade": 4,
+    "ex": [
+      ["The nurse stuck a cheerful dinosaur bandage over my paper cut.", "护士在我被纸划伤的手指上贴了个可爱的恐龙创可贴。"],
+      ["We keep clean bandages inside our family camping first-aid kit.", "我们在家里的露营急救包里常备着干净绷带。"]
+    ]
+  },
+  {
+    "w": "health",
+    "p": "/helθ/",
+    "pos": "n.",
+    "zh": "健康",
+    "e": "🌿",
+    "cat": "body",
+    "grade": 4,
+    "ex": [
+      ["Fresh vegetables, happy play, and good sleep are great for your health.", "新鲜蔬菜、开心玩耍和好睡眠对你的健康大有好处。"],
+      ["Our class learned ten fun habits for better health this week.", "这周我们班学了十个有益健康的有趣好习惯。"]
+    ]
+  },
+  {
+    "w": "clothes",
+    "p": "/kloʊðz/",
+    "pos": "n.",
+    "zh": "衣服；服装",
+    "e": "👕",
+    "cat": "body",
+    "grade": 2,
+    "ex": [
+      ["Fold your clean clothes neatly and place them inside the drawer.", "把洗干净的衣服叠整齐放进抽屉里。"],
+      ["We packed light summer clothes for our sunny island vacation.", "我们为阳光明媚的海岛假期打包了轻便的夏装。"]
+    ]
+  },
+  {
+    "w": "shirt",
+    "p": "/ʃɜːrt/",
+    "pos": "n.",
+    "zh": "衬衫",
+    "e": "👔",
+    "cat": "body",
+    "grade": 2,
+    "ex": [
+      ["Oliver wore a crisp white shirt for the school choir concert.", "奥利弗穿着一件挺括的白衬衫参加学校合唱团音乐会。"],
+      ["Oops, a drop of blueberry jam landed right on my new shirt!", "哎呀，一滴蓝莓果酱正好滴在了我的新衬衫上！"]
+    ]
+  },
+  {
+    "w": "blouse",
+    "p": "/blaʊs/",
+    "pos": "n.",
+    "zh": "女式衬衫",
+    "e": "👚",
+    "cat": "body",
+    "grade": 4,
+    "ex": [
+      ["Mom picked out a soft floral blouse for the spring garden party.", "妈妈挑了一件柔软的碎花衬衫去参加春日花园派对。"],
+      ["My sister ironed her sky-blue blouse before picture day.", "拍照日前，姐姐把她的天蓝色女式衬衫熨得平平整整。"]
+    ]
+  },
+  {
+    "w": "sweater",
+    "p": "/ˈswetər/",
+    "pos": "n.",
+    "zh": "毛衣",
+    "e": "🧶",
+    "cat": "body",
+    "grade": 2,
+    "ex": [
+      ["Grandma knitted a cozy striped sweater with bright red stars on it.", "奶奶织了一件暖呼呼的条纹毛衣，上面还有亮红色的星星。"],
+      ["Slip on a warm sweater because the evening breeze is getting cool.", "套上一件暖和的毛衣吧，晚风渐渐变凉了。"]
+    ]
+  },
+  {
+    "w": "hoodie",
+    "p": "/ˈhʊdi/",
+    "pos": "n.",
+    "zh": "连帽卫衣",
+    "e": "🧥",
+    "cat": "body",
+    "grade": 4,
+    "ex": [
+      ["Liam loves his green dinosaur hoodie with little spikes along the hood.", "利亚姆超爱他的绿色恐龙连帽卫衣，帽子上还有一排小尖刺。"],
+      ["I tucked both cold hands into the front pouch of my hoodie.", "我把冰凉的双手揣进了连帽卫衣前面的大口袋里。"]
+    ]
+  },
+  {
+    "w": "jacket",
+    "p": "/ˈdʒækɪt/",
+    "pos": "n.",
+    "zh": "夹克；短外套",
+    "e": "🧥",
+    "cat": "body",
+    "grade": 2,
+    "ex": [
+      ["Zip up your windproof jacket before riding your bicycle to school.", "骑自行车去上学前，把防风夹克的拉链拉好。"],
+      ["Wait, you left your blue denim jacket on the playground bench!", "等等，你把蓝色牛仔夹克忘在操场长椅上啦！"]
+    ]
+  },
+  {
+    "w": "coat",
+    "p": "/koʊt/",
+    "pos": "n.",
+    "zh": "外套；大衣",
+    "e": "🧥",
+    "cat": "body",
+    "grade": 2,
+    "ex": [
+      ["Hang your thick winter coat on the wooden hook near the doorway.", "把你的厚冬衣挂在门口的木挂钩上。"],
+      ["My fluffy puffy coat makes me feel like a warm marshmallow.", "穿上蓬松的羽绒大衣，我感觉自己像一颗暖融融的棉花糖。"]
+    ]
+  },
+  {
+    "w": "raincoat",
+    "p": "/ˈreɪnkoʊt/",
+    "pos": "n.",
+    "zh": "雨衣",
+    "e": "🌧️",
+    "cat": "body",
+    "grade": 3,
+    "ex": [
+      ["Wearing her bright yellow raincoat, Ella splashed happily through puddles.", "埃拉穿着亮黄色的小雨衣，开心地踩着水坑溅起水花。"],
+      ["Shake the raindrops off your raincoat before stepping inside the hall.", "走进大厅前，先抖掉雨衣上的雨滴。"]
+    ]
+  },
+  {
+    "w": "vest",
+    "p": "/vest/",
+    "pos": "n.",
+    "zh": "背心；马甲",
+    "e": "🦺",
+    "cat": "body",
+    "grade": 3,
+    "ex": [
+      ["Every child wore a bright orange life vest on the sailboat trip.", "帆船旅行时，每个小朋友都穿上了亮橙色的救生背心。"],
+      ["A light fleece vest keeps my chest warm while my arms stay free.", "轻便的抓绒马甲既能护住胸口保暖，又不妨碍手臂活动。"]
+    ]
+  },
+  {
+    "w": "suit",
+    "p": "/suːt/",
+    "pos": "n.",
+    "zh": "西装；套装",
+    "e": "🤵",
+    "cat": "body",
+    "grade": 4,
+    "ex": [
+      ["Dad looked very handsome in his navy blue suit at Auntie's wedding.", "姑姑婚礼上，爸爸穿着深蓝色西装帅气极了。"],
+      ["The astronaut's bulky white space suit helps her float safely in space.", "宇航员那身厚实的白色太空服能帮助她在太空安全漂浮。"]
+    ]
+  },
+  {
+    "w": "dress",
+    "p": "/dres/",
+    "pos": "n.",
+    "zh": "连衣裙",
+    "e": "👗",
+    "cat": "body",
+    "grade": 2,
+    "ex": [
+      ["Sophia twirled around in her sparkly purple party dress.", "索菲亚穿着闪闪发光的紫色派对连衣裙转起了圈圈。"],
+      ["This breezy cotton dress is perfect for a hot July picnic.", "这条透气的棉质连衣裙最适合七月炎热天气去野餐穿了。"]
+    ]
+  },
+  {
+    "w": "skirt",
+    "p": "/skɜːrt/",
+    "pos": "n.",
+    "zh": "短裙；半身裙",
+    "e": "🩰",
+    "cat": "body",
+    "grade": 2,
+    "ex": [
+      ["The ballerina danced across the stage in a snowy white tulle skirt.", "芭蕾舞者穿着雪白的纱裙在舞台上翩翩起舞。"],
+      ["Zoe paired her plaid skirt with knee-high socks for school.", "佐伊上学时用格子短裙配了过膝长袜。"]
+    ]
+  },
+  {
+    "w": "jeans",
+    "p": "/dʒiːnz/",
+    "pos": "n.",
+    "zh": "牛仔裤",
+    "e": "👖",
+    "cat": "body",
+    "grade": 2,
+    "ex": [
+      ["Tough blue jeans are great for climbing trees and exploring the woods.", "耐磨的蓝色牛仔裤特别适合爬树和探索树林。"],
+      ["I patched a cute star onto the knee of my favorite old jeans.", "我在最喜欢的旧牛仔裤膝盖处缝了一颗可爱的星星补丁。"]
+    ]
+  },
+  {
+    "w": "pants",
+    "p": "/pænts/",
+    "pos": "n.",
+    "zh": "长裤；裤子",
+    "e": "👖",
+    "cat": "body",
+    "grade": 2,
+    "ex": [
+      ["Change into comfy jogging pants before our Saturday morning hike.", "周六早上徒步前，换上舒服的运动长裤吧。"],
+      ["My mud-splattered pants went straight into the washing machine.", "我沾满泥点的裤子直接进了洗衣机。"]
+    ]
+  },
+  {
+    "w": "trousers",
+    "p": "/ˈtraʊzərz/",
+    "pos": "n.",
+    "zh": "长裤（英式）",
+    "e": "👖",
+    "cat": "body",
+    "grade": 3,
+    "ex": [
+      ["Our school uniform includes neat gray trousers and a green tie.", "我们的校服包括整洁的灰色长裤和绿色领带。"],
+      ["The tailor shortened the long trousers so they fit Henry perfectly.", "裁缝把长裤改短了一点，正好合亨利的身。"]
+    ]
+  },
+  {
+    "w": "shorts",
+    "p": "/ʃɔːrts/",
+    "pos": "n.",
+    "zh": "短裤",
+    "e": "🩳",
+    "cat": "body",
+    "grade": 2,
+    "ex": [
+      ["All the players wore matching red shorts on the sunny soccer field.", "阳光明媚的足球场上，所有队员都穿着配套的红短裤。"],
+      ["Bring your swim shorts so we can splash in the cool pool!", "带上你的泳裤，我们去清凉的泳池里戏水吧！"]
+    ]
+  },
+  {
+    "w": "pajamas",
+    "p": "/pəˈdʒɑːməz/",
+    "pos": "n.",
+    "zh": "睡衣",
+    "e": "🌙",
+    "cat": "body",
+    "grade": 3,
+    "ex": [
+      ["We had a cozy movie night wearing our soft star-patterned pajamas.", "我们穿着软绵绵的星星睡衣，度过了一个温馨的电影之夜。"],
+      ["After taking a warm bath, Maya put on her fresh pajamas.", "洗完热水澡后，玛雅换上了干净的睡衣。"]
+    ]
+  },
+  {
+    "w": "sock",
+    "p": "/sɑːk/",
+    "pos": "n.",
+    "zh": "短袜",
+    "e": "🧦",
+    "cat": "body",
+    "grade": 1,
+    "ex": [
+      ["Oh no, our playful puppy ran off with one of my striped socks!", "糟糕，调皮的小狗叼着我的一只条纹袜子跑啦！"],
+      ["On Crazy Sock Day, I wore a polka-dot sock and a rainbow sock.", "在疯狂袜子日，我一只脚穿波点袜，另一只脚穿彩虹袜。"]
+    ]
+  },
+  {
+    "w": "shoe",
+    "p": "/ʃuː/",
+    "pos": "n.",
+    "zh": "鞋子",
+    "e": "👞",
+    "cat": "body",
+    "grade": 1,
+    "ex": [
+      ["Please tie your shoe laces tightly so you do not trip.", "请把鞋带系紧，免得绊倒哦。"],
+      ["Line up your muddy shoes neatly on the mat beside the door.", "把沾了泥的鞋子整齐地排在门边的地垫上。"]
+    ]
+  },
+  {
+    "w": "boot",
+    "p": "/buːt/",
+    "pos": "n.",
+    "zh": "靴子",
+    "e": "🥾",
+    "cat": "body",
+    "grade": 2,
+    "ex": [
+      ["Rubber rain boots keep my feet completely dry on stormy days.", "橡胶雨靴让我的双脚在暴风雨天也完全干爽。"],
+      ["We laced up our warm snow boots to build an igloo outside.", "我们系好保暖雪地靴，准备去外面搭一座冰屋。"]
+    ]
+  },
+  {
+    "w": "sneaker",
+    "p": "/ˈsniːkər/",
+    "pos": "n.",
+    "zh": "运动鞋；球鞋",
+    "e": "👟",
+    "cat": "body",
+    "grade": 3,
+    "ex": [
+      ["My new bouncy sneakers make me feel as fast as a cheetah!", "穿上弹力十足的新球鞋，我感觉自己跑得像猎豹一样快！"],
+      ["Remember to wear clean sneakers on the wooden gym floor.", "记得穿干净的运动鞋进体育馆木地板场地哦。"]
+    ]
+  },
+  {
+    "w": "sandal",
+    "p": "/ˈsændl/",
+    "pos": "n.",
+    "zh": "凉鞋",
+    "e": "👡",
+    "cat": "body",
+    "grade": 3,
+    "ex": [
+      ["Open sandals let cool ocean breezes tickle your feet in summer.", "夏天穿露趾凉鞋，清凉的海风会轻轻拂过脚面。"],
+      ["I shook tiny grains of beach sand out of my sandals.", "我把凉鞋里的细沙子抖了出来。"]
+    ]
+  },
+  {
+    "w": "slipper",
+    "p": "/ˈslɪpər/",
+    "pos": "n.",
+    "zh": "拖鞋",
+    "e": "🩴",
+    "cat": "body",
+    "grade": 3,
+    "ex": [
+      ["My fuzzy bunny slippers have long floppy ears that bounce when I walk.", "我的毛绒兔子拖鞋有一对长耳朵，走起路来一晃一晃的。"],
+      ["Slip into your indoor slippers as soon as you step onto the warm floor.", "一进门踏上暖暖的地板，就换上你的室内拖鞋吧。"]
+    ]
+  },
+  {
+    "w": "hat",
+    "p": "/hæt/",
+    "pos": "n.",
+    "zh": "帽子",
+    "e": "🎩",
+    "cat": "body",
+    "grade": 1,
+    "ex": [
+      ["The smiling magician pulled a fluffy white rabbit out of his tall hat.", "面带微笑的魔术师从高礼帽里变出了一只毛茸茸的小白兔。"],
+      ["Wear a wide straw hat to shade your face at the sunny zoo.", "大晴天去动物园，戴一顶宽边草帽遮遮脸吧。"]
+    ]
+  },
+  {
+    "w": "cap",
+    "p": "/kæp/",
+    "pos": "n.",
+    "zh": "鸭舌帽；棒球帽",
+    "e": "🧢",
+    "cat": "body",
+    "grade": 1,
+    "ex": [
+      ["Lucas wore his lucky red baseball cap to the weekend game.", "卢卡斯戴着他的幸运红色棒球帽去参加周末比赛。"],
+      ["Turn your swim cap right side out before jumping into the pool.", "跳进泳池前，先把泳帽翻到正面戴好。"]
+    ]
+  },
+  {
+    "w": "helmet",
+    "p": "/ˈhelmɪt/",
+    "pos": "n.",
+    "zh": "头盔",
+    "e": "🪖",
+    "cat": "body",
+    "grade": 3,
+    "ex": [
+      ["Always buckle your bike helmet snug before pedaling down the lane.", "骑车上路前，一定要把自行车头盔的卡扣扣牢。"],
+      ["I decorated my shiny blue helmet with glowing planet stickers.", "我用夜光行星贴纸装饰了我亮闪闪的蓝色头盔。"]
+    ]
+  },
+  {
+    "w": "crown",
+    "p": "/kraʊn/",
+    "pos": "n.",
+    "zh": "皇冠；王冠",
+    "e": "👑",
+    "cat": "body",
+    "grade": 3,
+    "ex": [
+      ["We crafted a sparkling golden paper crown for the birthday girl.", "我们为过生日的小寿星做了一顶闪亮的金色纸皇冠。"],
+      ["Daisy wove a tiny crown of white wildflowers in the meadow.", "黛西在草地上用白色野花编了一顶小花冠。"]
+    ]
+  },
+  {
+    "w": "scarf",
+    "p": "/skɑːrf/",
+    "pos": "n.",
+    "zh": "围巾",
+    "e": "🧣",
+    "cat": "body",
+    "grade": 2,
+    "ex": [
+      ["The cheerful snowman looked extra dashing with a plaid scarf.", "围上格子围巾后，这只笑眯眯的雪人显得格外神气。"],
+      ["My long wool scarf fluttered behind me like a superhero cape.", "我长长的羊毛围巾在身后飘扬，像超级英雄的斗篷一样。"]
+    ]
+  },
+  {
+    "w": "tie",
+    "p": "/taɪ/",
+    "pos": "n.",
+    "zh": "领带",
+    "e": "👔",
+    "cat": "body",
+    "grade": 3,
+    "ex": [
+      ["Grandpa taught me how to knot a neat striped tie for Father's Day.", "父亲节那天，爷爷教我怎么把条纹领带打得整整齐齐。"],
+      ["Our music teacher wears a playful piano-key tie every Friday.", "每周五，我们的音乐老师都会戴一条有趣的琴键领带。"]
+    ]
+  },
+  {
+    "w": "belt",
+    "p": "/belt/",
+    "pos": "n.",
+    "zh": "腰带；皮带",
+    "e": "🥋",
+    "cat": "body",
+    "grade": 3,
+    "ex": [
+      ["Hannah earned her bright yellow belt in karate class this afternoon.", "今天下午，汉娜在空手道课上拿到了亮黄色的腰带。"],
+      ["Fasten your brown leather belt so your pants stay comfortably in place.", "系好棕色皮带，裤子穿着才不会往下掉。"]
+    ]
+  },
+  {
+    "w": "glove",
+    "p": "/ɡlʌv/",
+    "pos": "n.",
+    "zh": "手套",
+    "e": "🧤",
+    "cat": "body",
+    "grade": 2,
+    "ex": [
+      ["Put on thick waterproof gloves before having a snowball fight.", "打雪仗之前要戴上厚厚的防水手套。"],
+      ["The baseball catcher snapped his leather glove around the fast ball.", "棒球捕手戴着皮手套啪地一下接住了快速飞来的球。"]
+    ]
+  },
+  {
+    "w": "pocket",
+    "p": "/ˈpɑːkɪt/",
+    "pos": "n.",
+    "zh": "口袋",
+    "e": "🦘",
+    "cat": "body",
+    "grade": 3,
+    "ex": [
+      ["I found three shiny marbles hiding deep inside my coat pocket.", "我在大衣口袋深处找到了三颗亮晶晶的弹珠。"],
+      ["Check every pocket for tissues before putting clothes in the wash.", "洗衣服前，检查一下每个口袋里有没有纸巾。"]
+    ]
+  },
+  {
+    "w": "button",
+    "p": "/ˈbʌtn/",
+    "pos": "n.",
+    "zh": "纽扣",
+    "e": "🔘",
+    "cat": "body",
+    "grade": 3,
+    "ex": [
+      ["Mom sewed a bright wooden button back onto my favorite cardigan.", "妈妈把一颗亮亮的木纽扣重新缝回了我最喜欢的开衫上。"],
+      ["We used three black buttons to make eyes and a nose for the sock puppet.", "我们用三颗黑纽扣给袜子木偶做了眼睛和鼻子。"]
+    ]
+  },
+  {
+    "w": "zipper",
+    "p": "/ˈzɪpər/",
+    "pos": "n.",
+    "zh": "拉链",
+    "e": "🤐",
+    "cat": "body",
+    "grade": 4,
+    "ex": [
+      ["Pull the smooth silver zipper all the way up on your sleeping bag.", "把睡袋上顺滑的银色拉链一路拉到顶。"],
+      ["My backpack zipper has a cute tiny panda keychain hanging from it.", "我的书包拉链上挂着一个可爱的小熊猫钥匙扣。"]
+    ]
+  },
+  {
+    "w": "collar",
+    "p": "/ˈkɑːlər/",
+    "pos": "n.",
+    "zh": "衣领",
+    "e": "👔",
+    "cat": "body",
+    "grade": 5,
+    "ex": [
+      ["Turn up your coat collar to block the chilly autumn wind.", "把外套衣领竖起来，挡住凉飕飕的秋风。"],
+      ["Mia neatly flattened the crisp white collar of her school blouse.", "米娅把校服衬衫挺括的白衣领仔仔细细抚平。"]
+    ]
+  },
+  {
+    "w": "sleeve",
+    "p": "/sliːv/",
+    "pos": "n.",
+    "zh": "袖子",
+    "e": "👕",
+    "cat": "body",
+    "grade": 4,
+    "ex": [
+      ["Roll up both sleeves before painting with bright watercolors.", "用鲜艳的水彩画画前，先把两只袖子卷起来。"],
+      ["This giant sweater's sleeves are so long they cover my fingertips!", "这件大毛衣的袖子太长了，都盖住我的指尖啦！"]
+    ]
+  },
+  {
+    "w": "ribbon",
+    "p": "/ˈrɪbən/",
+    "pos": "n.",
+    "zh": "丝带；缎带",
+    "e": "🎀",
+    "cat": "body",
+    "grade": 3,
+    "ex": [
+      ["Grace tied a shiny satin ribbon into her ponytail before the recital.", "演出前，格蕾丝在马尾辫上系了一条亮晶晶的丝带。"],
+      ["Colorful dancing ribbons swirled through the air like rainbows.", "五彩斑斓的舞动彩带像彩虹一样在空中飞舞。"]
+    ]
+  },
+  {
+    "w": "glasses",
+    "p": "/ˈɡlæsɪz/",
+    "pos": "n.",
+    "zh": "眼镜",
+    "e": "👓",
+    "cat": "body",
+    "grade": 2,
+    "ex": [
+      ["With his new round glasses, Leo can read the farthest blackboard clearly.", "戴上新的圆框眼镜后，利奥连最远的黑板字都能看得清清楚楚。"],
+      ["Wipe your glasses gently with a soft cloth so there are no smudges.", "用软布轻轻擦拭眼镜，这样就不会留下指纹啦。"]
+    ]
+  },
+  {
+    "w": "sunglasses",
+    "p": "/ˈsʌnɡlæsɪz/",
+    "pos": "n.",
+    "zh": "太阳镜；墨镜",
+    "e": "🕶️",
+    "cat": "body",
+    "grade": 3,
+    "ex": [
+      ["Cool star-shaped sunglasses protect my eyes on bright beach afternoons.", "酷酷的星星太阳镜在阳光灿烂的海滩午后保护我的眼睛。"],
+      ["Even our stuffed teddy bear wore tiny sunglasses for the picnic photo!", "野餐合照时，连我们的毛绒泰迪熊都戴上了小墨镜！"]
+    ]
+  },
+  {
+    "w": "watch",
+    "p": "/wɑːtʃ/",
+    "pos": "n.",
+    "zh": "手表",
+    "e": "⌚",
+    "cat": "body",
+    "grade": 2,
+    "ex": [
+      ["My glow-in-the-dark watch helps me tell time even in a camping tent.", "我的夜光手表让我在露营帐篷里也能看清时间。"],
+      ["I glanced down at my watch and saw it was almost recess!", "我低头看了一眼手表，发现马上就要下课休息啦！"]
+    ]
+  },
+  {
+    "w": "ring",
+    "p": "/rɪŋ/",
+    "pos": "n.",
+    "zh": "戒指；指环",
+    "e": "💍",
+    "cat": "body",
+    "grade": 3,
+    "ex": [
+      ["A tiny clover ring slipped onto Lily's finger during our garden game.", "花园游戏时，莉莉手指上戴着一枚小小的四叶草戒指。"],
+      ["Mom keeps her sparkling silver ring in a velvet music box.", "妈妈把她闪闪发亮的银戒指收在天鹅绒音乐盒里。"]
+    ]
+  },
+  {
+    "w": "necklace",
+    "p": "/ˈnekləs/",
+    "pos": "n.",
+    "zh": "项链",
+    "e": "📿",
+    "cat": "body",
+    "grade": 4,
+    "ex": [
+      ["We strung painted pasta beads to make a cheerful necklace for Mom.", "我们把涂了颜色的意面珠子串起来，给妈妈做了一条可爱的项链。"],
+      ["In Hawaii, visitors are greeted with a sweet flower necklace.", "在夏威夷，游客会收到用芬芳鲜花串成的花环项链作为欢迎礼。"]
+    ]
+  },
+  {
+    "w": "bracelet",
+    "p": "/ˈbreɪslət/",
+    "pos": "n.",
+    "zh": "手链；手镯",
+    "e": "✨",
+    "cat": "body",
+    "grade": 4,
+    "ex": [
+      ["Chloe braided a rainbow yarn bracelet for every friend in her group.", "克洛伊用彩虹毛线给小组里的每个朋友都编了一条手链。"],
+      ["The little silver bells on her bracelet jingled softly as she clapped.", "她鼓掌时，手链上的小银铃发出清脆的叮当声。"]
+    ]
+  },
+  {
+    "w": "umbrella",
+    "p": "/ʌmˈbrelə/",
+    "pos": "n.",
+    "zh": "雨伞",
+    "e": "☂️",
+    "cat": "body",
+    "grade": 2,
+    "ex": [
+      ["I shared my big frog umbrella with my classmate during the sudden shower.", "突降阵雨时，我和同学共撑着我的大青蛙雨伞。"],
+      ["Bright beach umbrellas dotted the golden shoreline like giant mushrooms.", "五颜六色的沙滩遮阳伞像大蘑菇一样点缀着金色海岸线。"]
+    ]
+  },
+  {
+    "w": "mask",
+    "p": "/mæsk/",
+    "pos": "n.",
+    "zh": "口罩；面具",
+    "e": "😷",
+    "cat": "body",
+    "grade": 3,
+    "ex": [
+      ["Wear a clean mask when you visit a crowded clinic in winter.", "冬天去人多的诊所看病时，记得戴上干净的口罩。"],
+      ["Noah painted a fierce orange tiger mask for the school costume parade.", "诺亚为学校的变装游行画了一个威风凛凛的橘色老虎面具。"]
+    ]
+  }
+]

@@ -1,0 +1,1432 @@
+[
+  {
+    "w": "school",
+    "p": "/skuːl/",
+    "pos": "n.",
+    "zh": "学校",
+    "e": "🏫",
+    "cat": "school",
+    "grade": 1,
+    "ex": [
+      ["Mia walks to school with her best friend every sunny morning.", "每个阳光明媚的早晨，米娅都和她最好的朋友一起走去学校。"],
+      ["Our school has a bright red gate and two tall willow trees.", "我们学校有一扇鲜红的大门和两棵高大的柳树。"]
+    ]
+  },
+  {
+    "w": "classroom",
+    "p": "/ˈklɑːsruːm/",
+    "pos": "n.",
+    "zh": "教室",
+    "e": "🧑‍🏫",
+    "cat": "school",
+    "grade": 1,
+    "ex": [
+      ["Sunlight pours through the big windows into our tidy classroom.", "阳光透过大窗户洒进我们整洁的教室。"],
+      ["We decorated the classroom with paper lanterns for the autumn party.", "为了秋游联欢会，我们用纸灯笼装饰了教室。"]
+    ]
+  },
+  {
+    "w": "desk",
+    "p": "/desk/",
+    "pos": "n.",
+    "zh": "书桌；课桌",
+    "e": "🪑",
+    "cat": "school",
+    "grade": 1,
+    "ex": [
+      ["Leo keeps his green pencil case in the top corner of his desk.", "利奥把他的绿色铅笔盒放在课桌的右上角。"],
+      ["Please clear your desks before we start the clay sculpting activity.", "在开始捏黏土活动之前，请先把课桌收拾干净。"]
+    ]
+  },
+  {
+    "w": "chair",
+    "p": "/tʃeə/",
+    "pos": "n.",
+    "zh": "椅子",
+    "e": "💺",
+    "cat": "school",
+    "grade": 1,
+    "ex": [
+      ["Don't forget to push your chair under the table when class ends.", "下课的时候别忘了把椅子推进桌子底下。"],
+      ["Grandpa painted a tiny wooden chair sky blue for my study corner.", "爷爷给我学习角的一把小木椅刷成了天蓝色。"]
+    ]
+  },
+  {
+    "w": "blackboard",
+    "p": "/ˈblækbɔːd/",
+    "pos": "n.",
+    "zh": "黑板",
+    "e": "⬛",
+    "cat": "school",
+    "grade": 2,
+    "ex": [
+      ["Who is on duty to wipe the blackboard clean after math class?", "数学课后轮到谁值日擦黑板呀？"],
+      ["Ms. Lin drew a smiling sun and three fluffy clouds on the blackboard.", "林老师在黑板上画了一个微笑的太阳和三朵蓬松的云。"]
+    ]
+  },
+  {
+    "w": "whiteboard",
+    "p": "/ˈwaɪtbɔːd/",
+    "pos": "n.",
+    "zh": "白板",
+    "e": "⬜",
+    "cat": "school",
+    "grade": 3,
+    "ex": [
+      ["Our science teacher stuck colorful planet magnets onto the whiteboard.", "科学老师把彩色的行星磁铁贴在了白板上。"],
+      ["You can easily erase silly doodles from a smooth whiteboard.", "你可以轻松把有趣的涂鸦从光滑的白板上擦掉。"]
+    ]
+  },
+  {
+    "w": "chalk",
+    "p": "/tʃɔːk/",
+    "pos": "n.",
+    "zh": "粉笔",
+    "e": "🖍️",
+    "cat": "school",
+    "grade": 2,
+    "ex": [
+      ["The piece of yellow chalk snapped in half with a soft click.", "那支黄粉笔啪地一声轻响断成了两截。"],
+      ["During recess, the twins drew a giant hopscotch grid with sidewalk chalk.", "课间休息时，双胞胎用彩色粉笔在地上画了一个大大的跳房子格子。"]
+    ]
+  },
+  {
+    "w": "eraser",
+    "p": "/ɪˈreɪzə/",
+    "pos": "n.",
+    "zh": "橡皮擦",
+    "e": "🧼",
+    "cat": "school",
+    "grade": 1,
+    "ex": [
+      ["My new eraser looks just like a tiny pink strawberry cake.", "我的新橡皮擦看起来就像一块小小的粉色草莓蛋糕。"],
+      ["May I borrow your eraser to fix this crooked number seven?", "我可以借一下你的橡皮擦，把这个写歪了的数字七改一改吗？"]
+    ]
+  },
+  {
+    "w": "rubber",
+    "p": "/ˈrʌbə/",
+    "pos": "n.",
+    "zh": "橡皮（英式）",
+    "e": "🧽",
+    "cat": "school",
+    "grade": 2,
+    "ex": [
+      ["Ben dropped his white rubber and watched it bounce twice across the floor.", "本掉了他的白橡皮，眼睁睁看着它在地板上弹了两下。"],
+      ["Always keep a spare rubber in your pouch when sketching animals.", "画小动物素描时，袋子里最好多备一块橡皮。"]
+    ]
+  },
+  {
+    "w": "pencil",
+    "p": "/ˈpensl/",
+    "pos": "n.",
+    "zh": "铅笔",
+    "e": "✏️",
+    "cat": "school",
+    "grade": 1,
+    "ex": [
+      ["Every first grader learns to write neat letters with a sharp pencil.", "每个一年级小朋友都学会用削尖的铅笔写工整的字母。"],
+      ["Lily lined up six striped pencils in rainbow order beside her book.", "莉莉把六支条纹铅笔按彩虹顺序排在书本旁边。"]
+    ]
+  },
+  {
+    "w": "pen",
+    "p": "/pen/",
+    "pos": "n.",
+    "zh": "钢笔；圆珠笔",
+    "e": "🖊️",
+    "cat": "school",
+    "grade": 1,
+    "ex": [
+      ["Dad gave me a shiny fountain pen when I started fourth grade.", "我上四年级时，爸爸送给我一支闪亮的钢笔。"],
+      ["Remember to click the cap back onto your gel pen so the ink stays wet.", "记得把中性笔的笔帽盖好，免得墨水干掉。"]
+    ]
+  },
+  {
+    "w": "crayon",
+    "p": "/ˈkreɪən/",
+    "pos": "n.",
+    "zh": "蜡笔",
+    "e": "🎨",
+    "cat": "school",
+    "grade": 1,
+    "ex": [
+      ["Sam colored the dragon's wings with his favorite emerald crayon.", "山姆用他最喜欢的翠绿色蜡笔给龙的翅膀涂了色。"],
+      ["A fresh box of twenty-four crayons smells wonderfully waxy.", "一盒崭新的二十四色蜡笔闻起来有一股好闻的蜡香味。"]
+    ]
+  },
+  {
+    "w": "marker",
+    "p": "/ˈmɑːkə/",
+    "pos": "n.",
+    "zh": "马克笔；记号笔",
+    "e": "🖌️",
+    "cat": "school",
+    "grade": 2,
+    "ex": [
+      ["Use a bold black marker to outline your comic book hero.", "用一支粗黑的马克笔勾勒出你漫画英雄的轮廓吧。"],
+      ["These washable markers rinse right off your fingers with warm water.", "这些水洗马克笔用温水一冲就能从手指上洗干净。"]
+    ]
+  },
+  {
+    "w": "brush",
+    "p": "/brʌʃ/",
+    "pos": "n.",
+    "zh": "画笔；毛笔",
+    "e": "🪮",
+    "cat": "school",
+    "grade": 2,
+    "ex": [
+      ["Dip your soft brush gently into the water jar before changing colors.", "换颜色之前，先把软毛画笔轻轻蘸进水罐里洗一洗。"],
+      ["In calligraphy club, we practice bamboo strokes with ink brushes.", "在书法社团里，我们用毛笔练习画竹子的笔触。"]
+    ]
+  },
+  {
+    "w": "ruler",
+    "p": "/ˈruːlə/",
+    "pos": "n.",
+    "zh": "尺子",
+    "e": "📏",
+    "cat": "school",
+    "grade": 1,
+    "ex": [
+      ["Hold the wooden ruler steady so your triangle has super straight sides.", "按稳木尺子，这样你画出来的三角形边线才会笔直。"],
+      ["Owen measured his pet caterpillar with a clear plastic ruler.", "欧文用一把透明塑料尺量了量他的宠物毛毛虫。"]
+    ]
+  },
+  {
+    "w": "scissors",
+    "p": "/ˈsɪzəz/",
+    "pos": "n.",
+    "zh": "剪刀",
+    "e": "✂️",
+    "cat": "school",
+    "grade": 2,
+    "ex": [
+      ["Always pass scissors handle-first to keep your classmates safe.", "递剪刀时一定要把把手朝向对方，这样才能保护同学的安全。"],
+      ["Chloe folded the red square and snipped out a snowflake with round-tip scissors.", "克洛伊把红正方形折好，用圆头剪刀剪出了一片雪花。"]
+    ]
+  },
+  {
+    "w": "glue",
+    "p": "/ɡluː/",
+    "pos": "n.",
+    "zh": "胶水",
+    "e": "🧴",
+    "cat": "school",
+    "grade": 2,
+    "ex": [
+      ["A tiny dab of white glue is enough to stick the golden star onto the card.", "只要一点点白胶水，就足够把金星星粘在卡片上了。"],
+      ["Wait two minutes for the glue to dry before lifting your paper bridge.", "等两分钟让胶水干透，再把你的纸桥拿起来。"]
+    ]
+  },
+  {
+    "w": "tape",
+    "p": "/teɪp/",
+    "pos": "n.",
+    "zh": "胶带",
+    "e": "🩹",
+    "cat": "school",
+    "grade": 3,
+    "ex": [
+      ["Noah mended the torn corner of his kite using clear sticky tape.", "诺亚用透明胶带修补好了风筝撕破的一角。"],
+      ["We rolled small loops of tape to hang our watercolor paintings on the wall.", "我们把胶带卷成小圈，把水彩画贴在了墙上。"]
+    ]
+  },
+  {
+    "w": "stapler",
+    "p": "/ˈsteɪplə/",
+    "pos": "n.",
+    "zh": "订书机",
+    "e": "📎",
+    "cat": "school",
+    "grade": 4,
+    "ex": [
+      ["Press the blue stapler firmly to bind all six pages of your mini book.", "用力按下蓝色订书机，把你的迷你小书的六页装订在一起。"],
+      ["Our class stapler ran out of staples right before we collected the worksheets.", "刚要收练习纸的时候，班里的订书机没钉子了。"]
+    ]
+  },
+  {
+    "w": "clip",
+    "p": "/klɪp/",
+    "pos": "n.",
+    "zh": "回形针；夹子",
+    "e": "🖇️",
+    "cat": "school",
+    "grade": 4,
+    "ex": [
+      ["Emma fastened her field-trip slip and lunch ticket together with a silver clip.", "艾玛用一枚银色回形针把郊游回执和午餐券别在一起。"],
+      ["Can a magnet really lift a chain of ten metal paper clips?", "磁铁真的能吸起一串十个金属回形针吗？"]
+    ]
+  },
+  {
+    "w": "sharpener",
+    "p": "/ˈʃɑːpnə/",
+    "pos": "n.",
+    "zh": "卷笔刀",
+    "e": "⚙️",
+    "cat": "school",
+    "grade": 2,
+    "ex": [
+      ["Turn the handle of the frog-shaped sharpener slowly to get a neat point.", "慢慢摇动青蛙形状卷笔刀的手柄，就能削出工整的笔尖。"],
+      ["Empty the curly wood shavings from your sharpener into the bin.", "把卷笔刀里卷卷的木屑倒进垃圾桶吧。"]
+    ]
+  },
+  {
+    "w": "notebook",
+    "p": "/ˈnəʊtbʊk/",
+    "pos": "n.",
+    "zh": "笔记本",
+    "e": "📓",
+    "cat": "school",
+    "grade": 2,
+    "ex": [
+      ["Every evening, Kai writes three fun English phrases in his pocket notebook.", "每天晚上，凯都会在口袋笔记本里写下三个有趣的英语短语。"],
+      ["Her spiral notebook has cute little pandas printed along every margin.", "她的活页笔记本每一页边上都印着可爱的小熊猫。"]
+    ]
+  },
+  {
+    "w": "textbook",
+    "p": "/ˈtekstbʊk/",
+    "pos": "n.",
+    "zh": "课本；教科书",
+    "e": "📘",
+    "cat": "school",
+    "grade": 3,
+    "ex": [
+      ["Open your English textbook to unit four and look at the picnic picture.", "把英语课本翻到第四单元，看看那幅野餐图。"],
+      ["At the start of term, we wrap every new textbook in protective clear film.", "开学时，我们都会给每本新课本包上透明保护书皮。"]
+    ]
+  },
+  {
+    "w": "workbook",
+    "p": "/ˈwɜːkbʊk/",
+    "pos": "n.",
+    "zh": "练习册",
+    "e": "📒",
+    "cat": "school",
+    "grade": 3,
+    "ex": [
+      ["Tonight's puzzles are on page twelve of our math workbook.", "今晚的趣味算术题在数学练习册的第十二页。"],
+      ["After checking her workbook, Maya spotted one missing plus sign.", "检查完练习册后，玛雅发现自己漏写了一个加号。"]
+    ]
+  },
+  {
+    "w": "book",
+    "p": "/bʊk/",
+    "pos": "n.",
+    "zh": "书；书籍",
+    "e": "📖",
+    "cat": "school",
+    "grade": 1,
+    "ex": [
+      ["Reading an exciting adventure book under a blanket is the coziest feeling.", "钻在被窝里读一本精彩的冒险书，感觉最舒服了。"],
+      ["Please place the tall picture books back upright on the bottom shelf.", "请把大本的绘本竖直放回最下层的书架上。"]
+    ]
+  },
+  {
+    "w": "storybook",
+    "p": "/ˈstɔːribʊk/",
+    "pos": "n.",
+    "zh": "故事书",
+    "e": "📚",
+    "cat": "school",
+    "grade": 2,
+    "ex": [
+      ["Grandma reads two chapters from my dinosaur storybook before bedtime.", "睡前奶奶会从我的恐龙故事书里读上两章。"],
+      ["Our reading corner is overflowing with colorful fairy-tale storybooks.", "我们的阅读角堆满了五彩缤纷的童话故事书。"]
+    ]
+  },
+  {
+    "w": "dictionary",
+    "p": "/ˈdɪkʃənri/",
+    "pos": "n.",
+    "zh": "词典；字典",
+    "e": "📕",
+    "cat": "school",
+    "grade": 4,
+    "ex": [
+      ["Whenever you meet a tricky word, look it up in an illustrated dictionary.", "每当你遇到生僻词，就去图文词典里查一查。"],
+      ["All the words in a dictionary are arranged neatly from A to Z.", "词典里的所有单词都是按照从 A 到 Z 的顺序整齐排列的。"]
+    ]
+  },
+  {
+    "w": "magazine",
+    "p": "/ˌmæɡəˈziːn/",
+    "pos": "n.",
+    "zh": "杂志",
+    "e": "🗞️",
+    "cat": "school",
+    "grade": 5,
+    "ex": [
+      ["This month's kids' science magazine has a poster of glowing deep-sea fish.", "这期的儿童科学杂志附赠了一张会发光的深海鱼海报。"],
+      ["Grace cut out bright photos of butterflies from old magazines for her collage.", "格蕾丝从旧杂志上剪下鲜艳的蝴蝶照片来做拼贴画。"]
+    ]
+  },
+  {
+    "w": "newspaper",
+    "p": "/ˈnjuːzpeɪpə/",
+    "pos": "n.",
+    "zh": "报纸",
+    "e": "📰",
+    "cat": "school",
+    "grade": 4,
+    "ex": [
+      ["Our fifth-grade class prints a cheerful school newspaper once a month.", "我们五年级每月印一期生动活泼的校园小报。"],
+      ["Spread old newspaper over the tables before we open the paint pots.", "在打开颜料罐之前，先把旧报纸铺在桌子上。"]
+    ]
+  },
+  {
+    "w": "paper",
+    "p": "/ˈpeɪpə/",
+    "pos": "n.",
+    "zh": "纸；纸张",
+    "e": "📄",
+    "cat": "school",
+    "grade": 2,
+    "ex": [
+      ["Fold the square of origami paper diagonally to begin your paper crane.", "把正方形折纸沿对角线折起来，就可以开始折千纸鹤了。"],
+      ["We save trees by printing on both sides of every piece of paper.", "我们在每张纸的正反两面都打印，这样就能节约树木。"]
+    ]
+  },
+  {
+    "w": "page",
+    "p": "/peɪdʒ/",
+    "pos": "n.",
+    "zh": "页；页面",
+    "e": "📃",
+    "cat": "school",
+    "grade": 2,
+    "ex": [
+      ["Turn the page gently so you don't crease the pop-up castle inside.", "轻轻翻页，别把里面的立体小城堡折皱了。"],
+      ["I slid a pressed maple leaf between the pages to save my spot.", "我把一片压平的枫叶夹在书页间当书签。"]
+    ]
+  },
+  {
+    "w": "sheet",
+    "p": "/ʃiːt/",
+    "pos": "n.",
+    "zh": "一张（纸）；表格",
+    "e": "🗒️",
+    "cat": "school",
+    "grade": 4,
+    "ex": [
+      ["Each contestant receives a fresh sheet of lined paper for the spelling bee.", "每位拼字比赛选手都会领到一张崭新的横格纸。"],
+      ["Remember to write your name at the top of the answer sheet.", "别忘了在答题纸的上方写上你的名字。"]
+    ]
+  },
+  {
+    "w": "card",
+    "p": "/kɑːd/",
+    "pos": "n.",
+    "zh": "卡片；贺卡",
+    "e": "🃏",
+    "cat": "school",
+    "grade": 1,
+    "ex": [
+      ["We handmade thank-you cards with dried flowers for Teachers' Day.", "我们在教师节亲手制作了带干花的感谢卡。"],
+      ["Flip a flash card over to test whether you remember the animal's name.", "把识字卡片翻过来，考考自己记不记得这种动物的名字。"]
+    ]
+  },
+  {
+    "w": "letter",
+    "p": "/ˈletə/",
+    "pos": "n.",
+    "zh": "字母；信",
+    "e": "✉️",
+    "cat": "school",
+    "grade": 2,
+    "ex": [
+      ["Can you sing all twenty-six letters of the English alphabet backwards?", "你能把二十六个英文字母倒着唱出来吗？"],
+      ["Sophie mailed a cheerful letter to her pen pal in Sydney.", "索菲给她在悉尼的笔友寄去了一封快乐的信。"]
+    ]
+  },
+  {
+    "w": "word",
+    "p": "/wɜːd/",
+    "pos": "n.",
+    "zh": "单词；词",
+    "e": "🔤",
+    "cat": "school",
+    "grade": 1,
+    "ex": [
+      ["Clap once for every syllable when you sound out a long English word.", "拼读一个长英语单词时，每读一个音节就拍一次手。"],
+      ["Kind words can brighten a classmate's whole afternoon.", "友善的话语能让同学整个下午都心情明朗。"]
+    ]
+  },
+  {
+    "w": "sentence",
+    "p": "/ˈsentəns/",
+    "pos": "n.",
+    "zh": "句子",
+    "e": "💬",
+    "cat": "school",
+    "grade": 3,
+    "ex": [
+      ["Every complete sentence starts with a capital letter and ends with a mark.", "每个完整的句子都以大写字母开头，以标点符号结尾。"],
+      ["Try making up a funny sentence that uses both 'monkey' and 'umbrella'.", "试着同时用“猴子”和“雨伞”造一个好玩的句子吧。"]
+    ]
+  },
+  {
+    "w": "paragraph",
+    "p": "/ˈpærəɡrɑːf/",
+    "pos": "n.",
+    "zh": "段落",
+    "e": "📑",
+    "cat": "school",
+    "grade": 5,
+    "ex": [
+      ["The opening paragraph of his story introduces a talking orange cat.", "他故事的第一段介绍了一只会说话的橘猫。"],
+      ["Read the second paragraph aloud and underline the main idea.", "大声朗读第二段，并把中心思想画上横线。"]
+    ]
+  },
+  {
+    "w": "story",
+    "p": "/ˈstɔːri/",
+    "pos": "n.",
+    "zh": "故事",
+    "e": "🧚",
+    "cat": "school",
+    "grade": 2,
+    "ex": [
+      ["Our librarian acts out every funny voice during Friday story hour.", "周五故事时间，图书管理员会把每个有趣角色的声音都演出来。"],
+      ["Lucas invented a bedtime story about a sleepy cloud that lost its rain.", "卢卡斯编了一个睡前故事，讲一朵爱打瞌睡的云弄丢了雨滴。"]
+    ]
+  },
+  {
+    "w": "poem",
+    "p": "/ˈpəʊɪm/",
+    "pos": "n.",
+    "zh": "诗；诗歌",
+    "e": "🪶",
+    "cat": "school",
+    "grade": 4,
+    "ex": [
+      ["Hannah wrote a short rhyming poem about crisp autumn leaves.", "汉娜写了一首关于脆爽秋叶的押韵小诗。"],
+      ["We recited a classic Chinese poem together under the blooming peach tree.", "我们在盛开的桃树下一起朗诵了一首经典古诗。"]
+    ]
+  },
+  {
+    "w": "essay",
+    "p": "/ˈeseɪ/",
+    "pos": "n.",
+    "zh": "作文；短文",
+    "e": "📝",
+    "cat": "school",
+    "grade": 6,
+    "ex": [
+      ["Max won first place for his lively essay about protecting wild birds.", "马克斯凭借他那篇关于保护野生鸟类的生动作文获得了一等奖。"],
+      ["Planning three key points first makes writing a neat essay much easier.", "先列好三个要点，写起工整的作文来就会轻松得多。"]
+    ]
+  },
+  {
+    "w": "title",
+    "p": "/ˈtaɪtl/",
+    "pos": "n.",
+    "zh": "标题；书名",
+    "e": "🏷️",
+    "cat": "school",
+    "grade": 4,
+    "ex": [
+      ["A catchy title makes readers eager to open your story right away.", "一个吸引人的标题会让读者迫不及待地翻开你的故事。"],
+      ["Write the title neatly in the center of the very first line.", "把标题工工整整地写在第一行的正中间。"]
+    ]
+  },
+  {
+    "w": "note",
+    "p": "/nəʊt/",
+    "pos": "n.",
+    "zh": "笔记；便条",
+    "e": "🗒️",
+    "cat": "school",
+    "grade": 3,
+    "ex": [
+      ["Mom tucked a cheerful lunchbox note beside my peanut butter sandwich.", "妈妈在我花生酱三明治旁边塞了一张温暖的午餐便条。"],
+      ["Taking clear notes during nature walks helps us remember each plant.", "在自然观察散步时记下清晰的笔记，能帮我们记住每种植物。"]
+    ]
+  },
+  {
+    "w": "list",
+    "p": "/lɪst/",
+    "pos": "n.",
+    "zh": "清单；列表",
+    "e": "📋",
+    "cat": "school",
+    "grade": 3,
+    "ex": [
+      ["Before the camping trip, we checked every item off our packing list.", "去露营前，我们把行李清单上的每样东西都打钩核对了一遍。"],
+      ["Look at the new reading list pinned near the library door.", "快看贴在图书馆门旁的新书单。"]
+    ]
+  },
+  {
+    "w": "map",
+    "p": "/mæp/",
+    "pos": "n.",
+    "zh": "地图",
+    "e": "🗺️",
+    "cat": "school",
+    "grade": 2,
+    "ex": [
+      ["Trace the winding Yellow River with your finger on the wall map.", "用手指在墙上的地图里描一描蜿蜒的黄河吧。"],
+      ["For treasure hunt day, Mr. Zhao drew a secret map of the campus.", "为了寻宝日，赵老师画了一张神秘的校园藏宝图。"]
+    ]
+  },
+  {
+    "w": "globe",
+    "p": "/ɡləʊb/",
+    "pos": "n.",
+    "zh": "地球仪",
+    "e": "🌍",
+    "cat": "school",
+    "grade": 4,
+    "ex": [
+      ["Spin the classroom globe and see which ocean your thumb lands on.", "转动教室里的地球仪，看看你的大拇指停在哪个大洋上。"],
+      ["The blue globe shows how much of Earth is covered by sparkling water.", "蓝色的地球仪展示了地球有多大面积被闪亮的海水覆盖。"]
+    ]
+  },
+  {
+    "w": "chart",
+    "p": "/tʃɑːt/",
+    "pos": "n.",
+    "zh": "图表；挂图",
+    "e": "📊",
+    "cat": "school",
+    "grade": 4,
+    "ex": [
+      ["Our class weather chart has twenty sunny stickers this month.", "我们班的天气记录图表上这个月贴了二十个晴天贴纸。"],
+      ["A colorful bar chart lets everyone compare favorite fruits at a glance.", "一张彩色的柱状图让大家一眼就能看出大家最喜欢的水果。"]
+    ]
+  },
+  {
+    "w": "poster",
+    "p": "/ˈpəʊstə/",
+    "pos": "n.",
+    "zh": "海报",
+    "e": "🖼️",
+    "cat": "school",
+    "grade": 4,
+    "ex": [
+      ["Our eco-team painted a bright poster reminding kids to recycle bottles.", "我们的环保小队画了一张鲜艳的海报，提醒大家回收塑料瓶。"],
+      ["A huge concert poster hangs outside the music room doorway.", "音乐教室门外挂着一张大大的音乐会海报。"]
+    ]
+  },
+  {
+    "w": "flag",
+    "p": "/flæɡ/",
+    "pos": "n.",
+    "zh": "旗帜；国旗",
+    "e": "🚩",
+    "cat": "school",
+    "grade": 2,
+    "ex": [
+      ["Every Monday morning, we stand tall and watch the red flag rise in the breeze.", "每个星期一早晨，我们都站得笔直，看着红旗在微风中升起。"],
+      ["Each team waved a bright triangle flag on sports day.", "运动会那天，每支队伍都挥舞着鲜艳的三角队旗。"]
+    ]
+  },
+  {
+    "w": "bell",
+    "p": "/bel/",
+    "pos": "n.",
+    "zh": "铃；钟声",
+    "e": "🔔",
+    "cat": "school",
+    "grade": 2,
+    "ex": [
+      ["When the cheerful recess bell rings, laughter fills the courtyard.", "欢快的下课铃一响，笑声就充满了整个操场。"],
+      ["Hurry inside—the warning bell means science class begins in two minutes!", "快进教室吧——预备铃响了，说明科学课两分钟后就开始！"]
+    ]
+  },
+  {
+    "w": "clock",
+    "p": "/klɒk/",
+    "pos": "n.",
+    "zh": "时钟",
+    "e": "🕰️",
+    "cat": "school",
+    "grade": 1,
+    "ex": [
+      ["The round clock above the doorway ticks softly during quiet reading.", "安静阅读时，门上方的圆形时钟轻轻地滴答走着。"],
+      ["In math class, we moved plastic clock hands to show half past three.", "数学课上，我们拨动塑料时钟指针来摆出三点半。"]
+    ]
+  },
+  {
+    "w": "calendar",
+    "p": "/ˈkælɪndə/",
+    "pos": "n.",
+    "zh": "日历",
+    "e": "📅",
+    "cat": "school",
+    "grade": 3,
+    "ex": [
+      ["Ella circled her birthday on the kitchen calendar with a purple star.", "艾拉用一颗紫色星星在厨房日历上圈出了自己的生日。"],
+      ["Check the wall calendar to see how many days remain until winter vacation.", "看看墙上的日历，离寒假还有几天呀。"]
+    ]
+  },
+  {
+    "w": "timetable",
+    "p": "/ˈtaɪmteɪbl/",
+    "pos": "n.",
+    "zh": "课程表；时间表",
+    "e": "🗓️",
+    "cat": "school",
+    "grade": 4,
+    "ex": [
+      ["According to our weekly timetable, we have music and PE on Thursdays.", "按照我们的每周课程表，星期四有音乐课和体育课。"],
+      ["David taped a neat copy of his timetable inside his locker door.", "大卫在储物柜门内侧贴了一张工整的课程表。"]
+    ]
+  },
+  {
+    "w": "schedule",
+    "p": "/ˈʃedjuːl/",
+    "pos": "n.",
+    "zh": "日程表；安排表",
+    "e": "⏰",
+    "cat": "school",
+    "grade": 5,
+    "ex": [
+      ["Our science fair schedule starts with robot demos at nine o'clock.", "我们科技节的日程安排从九点的机器人展示开始。"],
+      ["Following a simple after-school schedule leaves plenty of time for play.", "照着简单的课后日程表来，就能留出大把玩耍的时间。"]
+    ]
+  },
+  {
+    "w": "backpack",
+    "p": "/ˈbækpæk/",
+    "pos": "n.",
+    "zh": "双肩背包",
+    "e": "🎒",
+    "cat": "school",
+    "grade": 2,
+    "ex": [
+      ["Don't stuff too many heavy rocks into your backpack after our field trip!", "郊游后可别往双肩包里塞太多重石头呀！"],
+      ["Zoe zipped up her teal backpack and clipped a tiny astronaut charm onto it.", "佐伊拉上青色双肩包的拉链，还扣上了一个小宇航员挂件。"]
+    ]
+  },
+  {
+    "w": "schoolbag",
+    "p": "/ˈskuːlbæɡ/",
+    "pos": "n.",
+    "zh": "书包",
+    "e": "💼",
+    "cat": "school",
+    "grade": 1,
+    "ex": [
+      ["Pack your schoolbag the night before so mornings feel calm and easy.", "头天晚上收拾好书包，第二天早上就会从容又轻松。"],
+      ["Wait—did a curious kitten just climb inside my open schoolbag?", "等等——刚刚是不是有一只好奇的小猫钻进我敞开的书包里了？"]
+    ]
+  },
+  {
+    "w": "locker",
+    "p": "/ˈlɒkə/",
+    "pos": "n.",
+    "zh": "储物柜",
+    "e": "🗄️",
+    "cat": "school",
+    "grade": 4,
+    "ex": [
+      ["Put your wet umbrella and rain boots neatly inside your hallway locker.", "把湿雨伞和雨靴整齐地放进走廊的储物柜里吧。"],
+      ["Every student in grade five has a numbered locker with a tiny brass key.", "五年级每个学生都有一个带编号的储物柜和一把小铜钥匙。"]
+    ]
+  },
+  {
+    "w": "uniform",
+    "p": "/ˈjuːnɪfɔːm/",
+    "pos": "n.",
+    "zh": "校服；制服",
+    "e": "👕",
+    "cat": "school",
+    "grade": 3,
+    "ex": [
+      ["Our spring school uniform is a crisp white shirt with navy trim.", "我们的春季校服是一件配着藏蓝色镶边的挺括白衬衫。"],
+      ["Everyone looked super neat in their clean uniforms for the class photo.", "拍班级合影时，大家穿着干净的校服看起来精神极了。"]
+    ]
+  },
+  {
+    "w": "badge",
+    "p": "/bædʒ/",
+    "pos": "n.",
+    "zh": "徽章；校徽",
+    "e": "📛",
+    "cat": "school",
+    "grade": 4,
+    "ex": [
+      ["Ryan proudly pinned his golden reading-star badge onto his collar.", "瑞安自豪地把金色“阅读之星”徽章别在了衣领上。"],
+      ["Our school badge features an open book shaped like two soaring wings.", "我们的校徽图案是一本摊开的书，形状像一对展翅高飞的翅膀。"]
+    ]
+  },
+  {
+    "w": "homework",
+    "p": "/ˈhəʊmwɜːk/",
+    "pos": "n.",
+    "zh": "家庭作业",
+    "e": "🏡",
+    "cat": "school",
+    "grade": 2,
+    "ex": [
+      ["Once I finish my spelling homework, I get to ride my scooter in the park.", "只要我写完拼写家庭作业，就能去公园骑滑板车啦。"],
+      ["Our fun weekend homework is to observe the shape of the moon each night.", "这周末有趣的家庭作业是每天晚上观察月亮的形状。"]
+    ]
+  },
+  {
+    "w": "project",
+    "p": "/ˈprɒdʒekt/",
+    "pos": "n.",
+    "zh": "课题；小项目",
+    "e": "🛠️",
+    "cat": "school",
+    "grade": 4,
+    "ex": [
+      ["For our volcano science project, we used baking soda and red vinegar.", "做火山科学小项目时，我们用到了小苏打和红色醋。"],
+      ["Working together on a solar-system project made our team even closer.", "一起合作完成太阳系课题，让我们小组的关系更亲密了。"]
+    ]
+  },
+  {
+    "w": "report",
+    "p": "/rɪˈpɔːt/",
+    "pos": "n.",
+    "zh": "报告；汇报",
+    "e": "📑",
+    "cat": "school",
+    "grade": 4,
+    "ex": [
+      ["Claire gave a sparkling book report about a brave little sea otter.", "克莱尔做了一场精彩的读书报告，讲的是一只勇敢的小海獭。"],
+      ["At the end of the semester, parents receive a detailed progress report.", "学期结束时，家长们会收到一份详细的学习进步报告。"]
+    ]
+  },
+  {
+    "w": "quiz",
+    "p": "/kwɪz/",
+    "pos": "n.",
+    "zh": "小测验；问答比赛",
+    "e": "❓",
+    "cat": "school",
+    "grade": 4,
+    "ex": [
+      ["We played a lively five-minute vocabulary quiz at the end of English class.", "英语课结束前，我们玩了一场热闹的五分钟词汇小测验。"],
+      ["Don't worry about the Friday map quiz—you already know all seven continents!", "别担心周五的地图小测验——你早就记住七大洲啦！"]
+    ]
+  },
+  {
+    "w": "test",
+    "p": "/test/",
+    "pos": "n.",
+    "zh": "测验；测试",
+    "e": "✍️",
+    "cat": "school",
+    "grade": 3,
+    "ex": [
+      ["A good night's sleep helps your brain stay sharp for the math test.", "睡个好觉能让你的大脑在数学测验时保持清醒敏锐。"],
+      ["Our paper airplanes passed the flight test across the entire gym!", "我们的纸飞机飞越了整个体育馆，顺利通过了飞行测试！"]
+    ]
+  },
+  {
+    "w": "exam",
+    "p": "/ɪɡˈzæm/",
+    "pos": "n.",
+    "zh": "考试",
+    "e": "📄",
+    "cat": "school",
+    "grade": 4,
+    "ex": [
+      ["Before the final exam, we review our favorite stories and key rules together.", "期末考试前，我们一起复习最喜欢的故事和重点规则。"],
+      ["Take a slow deep breath and read each exam instruction carefully.", "慢慢做个深呼吸，仔细读清楚每一道考试题目要求。"]
+    ]
+  },
+  {
+    "w": "grade",
+    "p": "/ɡreɪd/",
+    "pos": "n.",
+    "zh": "年级；成绩等级",
+    "e": "🎓",
+    "cat": "school",
+    "grade": 2,
+    "ex": [
+      ["Next September, my little brother will proudly step into first grade.", "明年九月，我弟弟就要自豪地迈入一年级啦。"],
+      ["Hard practice earned Ivy a shining A grade on her violin recital.", "刻苦练习让艾薇在小提琴演奏中拿到了闪亮的 A 等成绩。"]
+    ]
+  },
+  {
+    "w": "score",
+    "p": "/skɔː/",
+    "pos": "n.",
+    "zh": "分数；得分",
+    "e": "💯",
+    "cat": "school",
+    "grade": 3,
+    "ex": [
+      ["The cheering crowd jumped up when our basketball score tied at twenty.", "当我们的篮球比分追平到二十分时，欢呼的人群都跳了起来。"],
+      ["Jack beamed with joy after beating his own high score in the spelling game.", "杰克在拼词游戏里打破了自己的最高分，乐得眉开眼笑。"]
+    ]
+  },
+  {
+    "w": "mark",
+    "p": "/mɑːk/",
+    "pos": "n.",
+    "zh": "分数；记号",
+    "e": "✔️",
+    "cat": "school",
+    "grade": 3,
+    "ex": [
+      ["Ms. Chen drew a bright red check mark and a happy face beside my answer.", "陈老师在我的答案旁边画了一个鲜红的对号和一张笑脸。"],
+      ["Careful handwriting always earns an extra neatness mark.", "工整的书写总能赢得额外的卷面分。"]
+    ]
+  },
+  {
+    "w": "prize",
+    "p": "/praɪz/",
+    "pos": "n.",
+    "zh": "奖品；奖项",
+    "e": "🎁",
+    "cat": "school",
+    "grade": 3,
+    "ex": [
+      ["The top prize in the riddle contest was a glowing star projector.", "猜谜大赛的一等奖是一台会发光的星空投影仪。"],
+      ["Even without a prize, building our cardboard castle was tons of fun.", "就算没有拿到奖品，一起搭纸箱城堡也超级好玩。"]
+    ]
+  },
+  {
+    "w": "award",
+    "p": "/əˈwɔːd/",
+    "pos": "n.",
+    "zh": "奖；奖励",
+    "e": "🌟",
+    "cat": "school",
+    "grade": 5,
+    "ex": [
+      ["Lily received the Helping Hand Award for always guiding new students.", "莉莉因为总是热心帮助新同学，获得了“乐于助人奖”。"],
+      ["Everyone clapped loudly during the spring art award ceremony.", "在春季艺术颁奖典礼上，大家都热烈地鼓起了掌。"]
+    ]
+  },
+  {
+    "w": "medal",
+    "p": "/ˈmedl/",
+    "pos": "n.",
+    "zh": "奖牌；勋章",
+    "e": "🏅",
+    "cat": "school",
+    "grade": 4,
+    "ex": [
+      ["A shiny bronze medal hung from a silky red ribbon around Tim's neck.", "蒂姆脖子上挂着一条丝滑红丝带系着的闪亮铜牌。"],
+      ["Our relay runners practiced every morning and brought home four gold medals.", "我们的接力小将每天早晨坚持训练，捧回了四枚金牌。"]
+    ]
+  },
+  {
+    "w": "trophy",
+    "p": "/ˈtrəʊfi/",
+    "pos": "n.",
+    "zh": "奖杯",
+    "e": "🏆",
+    "cat": "school",
+    "grade": 4,
+    "ex": [
+      ["The silver choir trophy gleams inside the glass cabinet near the entrance.", "银色的合唱团奖杯在入口处的玻璃橱窗里熠熠生辉。"],
+      ["All ten teammates lifted the soccer trophy high into the sunny sky.", "十名队友一起把足球奖杯高高举向阳光灿烂的天空。"]
+    ]
+  },
+  {
+    "w": "certificate",
+    "p": "/səˈtɪfɪkət/",
+    "pos": "n.",
+    "zh": "证书；奖状",
+    "e": "📜",
+    "cat": "school",
+    "grade": 5,
+    "ex": [
+      ["Grandpa framed my swimming certificate and hung it above the bookshelf.", "爷爷把我的游泳证书装进相框，挂在了书架上方。"],
+      ["Every child who finishes twenty summer books earns a colorful reading certificate.", "每个暑假读完二十本书的小朋友都能获得一张彩色阅读奖状。"]
+    ]
+  },
+  {
+    "w": "class",
+    "p": "/klɑːs/",
+    "pos": "n.",
+    "zh": "班级；课",
+    "e": "👨‍👩‍👧‍👦",
+    "cat": "school",
+    "grade": 1,
+    "ex": [
+      ["Class Three planted twenty bright sunflowers along the garden fence.", "三班沿着花园篱笆种下了二十棵向日葵。"],
+      ["Don't be late for dance class—we are learning the ribbon twirl today!", "舞蹈课别迟到呀——我们今天要学转彩带呢！"]
+    ]
+  },
+  {
+    "w": "lesson",
+    "p": "/ˈlesn/",
+    "pos": "n.",
+    "zh": "一节课；功课",
+    "e": "📖",
+    "cat": "school",
+    "grade": 2,
+    "ex": [
+      ["Today's science lesson taught us how tiny seeds sprout after spring rain.", "今天的科学课教了我们小种子在春雨后是怎样发芽的。"],
+      ["After piano lessons on Saturdays, Mom buys me a warm red-bean bun.", "周六上完钢琴课，妈妈会给我买一个热乎乎的豆沙包。"]
+    ]
+  },
+  {
+    "w": "course",
+    "p": "/kɔːs/",
+    "pos": "n.",
+    "zh": "课程",
+    "e": "🧭",
+    "cat": "school",
+    "grade": 5,
+    "ex": [
+      ["Our school opened an exciting robotics course for curious fifth graders.", "我们学校为充满好奇心的五年级学生开设了有趣的机器人课程。"],
+      ["In the summer pottery course, I shaped a speckled blue cereal bowl.", "在暑期陶艺课上，我捏出了一只带斑点的蓝色麦片碗。"]
+    ]
+  },
+  {
+    "w": "subject",
+    "p": "/ˈsʌbdʒɪkt/",
+    "pos": "n.",
+    "zh": "学科；科目",
+    "e": "📚",
+    "cat": "school",
+    "grade": 3,
+    "ex": [
+      ["Art is my favorite school subject because I adore mixing bright colors.", "美术是我最喜欢的学校科目，因为我超爱调配鲜艳的颜色。"],
+      ["Which subject makes you feel most excited when you see it on Monday?", "星期一课表上出现哪一门学科时，你会觉得最开心？"]
+    ]
+  },
+  {
+    "w": "Chinese",
+    "p": "/ˌtʃaɪˈniːz/",
+    "pos": "n.",
+    "zh": "语文；汉语",
+    "e": "🏮",
+    "cat": "school",
+    "grade": 2,
+    "ex": [
+      ["In Chinese class today, we acted out a witty fable about a clever fox.", "今天语文课上，我们表演了一则关于聪明狐狸的有趣寓言。"],
+      ["Writing neat Chinese characters feels like painting tiny squares of art.", "写出工整的汉字，感觉就像在方格里画小小的艺术画。"]
+    ]
+  },
+  {
+    "w": "English",
+    "p": "/ˈɪŋɡlɪʃ/",
+    "pos": "n.",
+    "zh": "英语",
+    "e": "🔤",
+    "cat": "school",
+    "grade": 1,
+    "ex": [
+      ["Singing silly rhymes makes learning English feel like a joyful game.", "唱着好玩的歌谣，学英语就像玩一场开心的游戏。"],
+      ["Can you introduce your favorite pet in three simple English sentences?", "你能用三句简单的英语介绍一下你最喜欢的宠物吗？"]
+    ]
+  },
+  {
+    "w": "math",
+    "p": "/mæθ/",
+    "pos": "n.",
+    "zh": "数学",
+    "e": "➕",
+    "cat": "school",
+    "grade": 2,
+    "ex": [
+      ["Solving a tricky math riddle gives you a wonderful lightbulb moment.", "解出一道巧妙的数学谜题，会让你有种豁然开朗的奇妙感觉。"],
+      ["We used colorful wooden blocks in math to explore shapes and patterns.", "数学课上，我们用彩色木积木来探索图形和规律。"]
+    ]
+  },
+  {
+    "w": "science",
+    "p": "/ˈsaɪəns/",
+    "pos": "n.",
+    "zh": "科学",
+    "e": "🔬",
+    "cat": "school",
+    "grade": 3,
+    "ex": [
+      ["In science today, we built a tiny lemon battery that lit up an LED bulb!", "今天的科学课上，我们用柠檬做了小电池，点亮了一颗小灯泡！"],
+      ["Science helps curious kids discover why rainbows arch across the sky.", "科学帮助充满好奇心的孩子发现彩虹为什么会横跨天空。"]
+    ]
+  },
+  {
+    "w": "music",
+    "p": "/ˈmjuːzɪk/",
+    "pos": "n.",
+    "zh": "音乐",
+    "e": "🎵",
+    "cat": "school",
+    "grade": 1,
+    "ex": [
+      ["Sweet melodies float down the hall whenever fourth grade has music.", "每当四年级上音乐课时，动听的旋律就会飘满走廊。"],
+      ["We tapped wooden rhythm sticks in time to the cheerful folk music.", "我们随着欢快的民谣音乐节拍敲起木头节奏棒。"]
+    ]
+  },
+  {
+    "w": "art",
+    "p": "/ɑːt/",
+    "pos": "n.",
+    "zh": "美术；艺术",
+    "e": "🖼️",
+    "cat": "school",
+    "grade": 1,
+    "ex": [
+      ["Every Friday afternoon, our art room smells of fresh clay and tempera paint.", "每周五下午，我们的美术教室里都飘着新鲜黏土和颜料的味道。"],
+      ["You don't need expensive tools to create joyful art with fallen leaves.", "不用昂贵的工具，用落叶也能创作出快乐的艺术作品。"]
+    ]
+  },
+  {
+    "w": "history",
+    "p": "/ˈhɪstri/",
+    "pos": "n.",
+    "zh": "历史",
+    "e": "🏛️",
+    "cat": "school",
+    "grade": 5,
+    "ex": [
+      ["History stories let us travel back in time to meet ancient inventors.", "历史故事带我们穿越时空，去认识古代的发明家。"],
+      ["At the museum, we saw clay bowls from three thousand years of history.", "在博物馆里，我们见到了有着三千年历史的陶碗。"]
+    ]
+  },
+  {
+    "w": "geography",
+    "p": "/dʒiˈɒɡrəfi/",
+    "pos": "n.",
+    "zh": "地理",
+    "e": "⛰️",
+    "cat": "school",
+    "grade": 5,
+    "ex": [
+      ["Geography taught us how snowy mountains feed mighty rivers below.", "地理课告诉我们，覆雪的高山是如何滋养山脚下奔腾的河流的。"],
+      ["Using clay, our geography group built a miniature island with a bay.", "我们地理小组用黏土做了一座带海湾的迷你小岛。"]
+    ]
+  },
+  {
+    "w": "biology",
+    "p": "/baɪˈɒlədʒi/",
+    "pos": "n.",
+    "zh": "生物",
+    "e": "🦋",
+    "cat": "school",
+    "grade": 6,
+    "ex": [
+      ["In our biology corner, we watched a green caterpillar spin its cocoon.", "在我们的生物观察角，我们看着一条绿毛毛虫吐丝结茧。"],
+      ["Biology explains how bees dance to tell their hive where sweet flowers bloom.", "生物学解释了蜜蜂怎样通过跳舞告诉蜂巢哪里有甜甜的花朵盛开。"]
+    ]
+  },
+  {
+    "w": "computer",
+    "p": "/kəmˈpjuːtə/",
+    "pos": "n.",
+    "zh": "电脑；计算机",
+    "e": "💻",
+    "cat": "school",
+    "grade": 2,
+    "ex": [
+      ["In computer class, we coded a little cartoon crab to scuttle across the beach.", "电脑课上，我们编了程，让一只卡通小螃蟹在沙滩上跑来跑去。"],
+      ["Remember to rest your eyes after looking at the computer screen for twenty minutes.", "看电脑屏幕二十分钟后，记得让眼睛休息一下哦。"]
+    ]
+  },
+  {
+    "w": "reading",
+    "p": "/ˈriːdɪŋ/",
+    "pos": "n.",
+    "zh": "阅读",
+    "e": "📖",
+    "cat": "school",
+    "grade": 2,
+    "ex": [
+      ["Silent reading time after lunch makes our whole classroom peaceful and cozy.", "午饭后的安静阅读时间让整间教室都宁静又温馨。"],
+      ["Daily reading builds a magical bridge to faraway worlds and new ideas.", "每天坚持阅读，就能搭起一座通往遥远世界与新奇想法的魔法桥。"]
+    ]
+  },
+  {
+    "w": "writing",
+    "p": "/ˈraɪtɪŋ/",
+    "pos": "n.",
+    "zh": "写作；书写",
+    "e": "✒️",
+    "cat": "school",
+    "grade": 3,
+    "ex": [
+      ["In creative writing club, we imagine dialogues between talking shoes.", "在创意写作社团里，我们想象两只会说话的鞋子之间的对话。"],
+      ["Slow down a tiny bit and your cursive writing will look smooth and clear.", "稍微放慢一点点速度，你的连笔书写就会看起来流畅又清晰。"]
+    ]
+  },
+  {
+    "w": "spelling",
+    "p": "/ˈspelɪŋ/",
+    "pos": "n.",
+    "zh": "拼写",
+    "e": "🐝",
+    "cat": "school",
+    "grade": 3,
+    "ex": [
+      ["Tracing tricky words in the air helps Mia ace her weekly spelling check.", "在空中比画难拼的单词，帮米娅轻松拿下了每周拼写小测。"],
+      ["Our class cheered when Oscar nailed the spelling of 'butterfly' on stage.", "当奥斯卡在台上准确拼出“butterfly”时，全班都欢呼起来。"]
+    ]
+  },
+  {
+    "w": "grammar",
+    "p": "/ˈɡræmə/",
+    "pos": "n.",
+    "zh": "语法",
+    "e": "🧩",
+    "cat": "school",
+    "grade": 5,
+    "ex": [
+      ["Think of grammar as friendly puzzle rules that fit words together neatly.", "把语法想象成友好的拼图规则，它能把单词整齐地拼在一起。"],
+      ["Playing silly sentence-building games makes practicing grammar super lively.", "玩好玩的造句游戏，能让练习语法变得特别生动有趣。"]
+    ]
+  },
+  {
+    "w": "library",
+    "p": "/ˈlaɪbrəri/",
+    "pos": "n.",
+    "zh": "图书馆",
+    "e": "📚",
+    "cat": "school",
+    "grade": 2,
+    "ex": [
+      ["Soft beanbags wait by the sunny window of our school library.", "我们学校图书馆阳光明媚的窗边摆着软软的懒人沙发。"],
+      ["Don't forget to return your borrowed space comic to the library by Friday.", "别忘了周五前把借的太空漫画书还回图书馆哦。"]
+    ]
+  },
+  {
+    "w": "lab",
+    "p": "/læb/",
+    "pos": "n.",
+    "zh": "实验室",
+    "e": "🧪",
+    "cat": "school",
+    "grade": 4,
+    "ex": [
+      ["We slipped on white coats and safety goggles before entering the science lab.", "进科学实验室前，我们穿上了白大褂，戴好了护目镜。"],
+      ["In the bright computer lab, every student has a sleek keyboard and headset.", "在明亮的电脑实验室里，每位同学都有一套精致的键盘和耳机。"]
+    ]
+  },
+  {
+    "w": "gym",
+    "p": "/dʒɪm/",
+    "pos": "n.",
+    "zh": "体育馆",
+    "e": "🏀",
+    "cat": "school",
+    "grade": 2,
+    "ex": [
+      ["When rain clouds roll in, we play dodgeball inside the spacious gym.", "乌云飘来下雨时，我们就在宽敞的体育馆里玩躲避球。"],
+      ["Squeaky sneakers echo cheerfully across the polished floor of the gym.", "球鞋摩擦光滑体育馆地板的吱吱声欢快地回荡着。"]
+    ]
+  },
+  {
+    "w": "playground",
+    "p": "/ˈpleɪɡraʊnd/",
+    "pos": "n.",
+    "zh": "操场；游乐场",
+    "e": "🛝",
+    "cat": "school",
+    "grade": 1,
+    "ex": [
+      ["Kites danced high above our green playground on a breezy spring afternoon.", "一个微风习习的春日午后，风筝在我们绿色的操场上空高高起舞。"],
+      ["Wait your turn at the top of the yellow slide on the playground!", "在操场黄色滑梯顶上要排队等轮到你哦！"]
+    ]
+  },
+  {
+    "w": "canteen",
+    "p": "/kænˈtiːn/",
+    "pos": "n.",
+    "zh": "食堂",
+    "e": "🍱",
+    "cat": "school",
+    "grade": 3,
+    "ex": [
+      ["Delicious smells of steamed dumplings drift out of the school canteen at noon.", "中午时分，蒸饺的香味从学校食堂里飘了出来。"],
+      ["After lunch, we carry our trays carefully to the canteen washing window.", "吃完午饭，我们小心翼翼地把餐盘端到食堂的洗碗窗口。"]
+    ]
+  },
+  {
+    "w": "hallway",
+    "p": "/ˈhɔːlweɪ/",
+    "pos": "n.",
+    "zh": "走廊；过道",
+    "e": "🚪",
+    "cat": "school",
+    "grade": 3,
+    "ex": [
+      ["Please walk quietly in the hallway because other classes are still taking notes.", "在走廊里请轻轻走路，因为其他班还在认真记笔记呢。"],
+      ["Paper butterflies flutter from ribbons along the second-floor hallway.", "二楼走廊的彩带上挂着随风轻舞的纸蝴蝶。"]
+    ]
+  },
+  {
+    "w": "office",
+    "p": "/ˈɒfɪs/",
+    "pos": "n.",
+    "zh": "办公室",
+    "e": "🏢",
+    "cat": "school",
+    "grade": 2,
+    "ex": [
+      ["Knock politely before stepping into the teachers' office with our notebooks.", "抱着作业本进老师办公室之前，要先礼貌地敲门。"],
+      ["The nurse's office always keeps cool ice packs ready for scraped knees.", "医务室里总是备着凉冰袋，专门照顾擦伤的小膝盖。"]
+    ]
+  },
+  {
+    "w": "student",
+    "p": "/ˈstjuːdnt/",
+    "pos": "n.",
+    "zh": "学生",
+    "e": "🧑‍🎓",
+    "cat": "school",
+    "grade": 1,
+    "ex": [
+      ["Every student in our class received a tiny sunflower seed to grow at home.", "我们班每个学生都领到了一颗小小的向日葵种子带回家种。"],
+      ["A curious student asks wonderful 'why' questions every single day.", "爱思考的学生每天都会提出奇妙的“为什么”。"]
+    ]
+  },
+  {
+    "w": "pupil",
+    "p": "/ˈpjuːpl/",
+    "pos": "n.",
+    "zh": "小学生",
+    "e": "🧒",
+    "cat": "school",
+    "grade": 2,
+    "ex": [
+      ["Smiling pupils waved goodbye from the window of the yellow field-trip bus.", "面带笑容的小学生们从黄色郊游大巴的车窗里挥手道别。"],
+      ["As a polite pupil, Andy always greets the school guard with a bright hello.", "作为一名有礼貌的小学生，安迪每天都会响亮地向校门保安问好。"]
+    ]
+  },
+  {
+    "w": "classmate",
+    "p": "/ˈklɑːsmeɪt/",
+    "pos": "n.",
+    "zh": "同班同学",
+    "e": "🤝",
+    "cat": "school",
+    "grade": 2,
+    "ex": [
+      ["When a new classmate joined us from Chengdu, we showed her the whole campus.", "一位从成都转来的新同学加入我们班时，我们带她逛遍了整个校园。"],
+      ["Sharing a spare umbrella with a classmate makes rainy walks feel sunny.", "和同班同学共撑一把备用雨伞，连雨天走路都觉得暖洋洋的。"]
+    ]
+  },
+  {
+    "w": "monitor",
+    "p": "/ˈmɒnɪtə/",
+    "pos": "n.",
+    "zh": "班长；课代表",
+    "e": "⭐",
+    "cat": "school",
+    "grade": 4,
+    "ex": [
+      ["Our kind class monitor helps organize morning exercises and collects slips.", "我们热心的班长帮忙组织早操，还负责收发通知回执。"],
+      ["This week, Leo is the plant monitor in charge of watering our windowsill ferns.", "这周利奥当绿植小班长，负责给窗台上的蕨类植物浇水。"]
+    ]
+  },
+  {
+    "w": "teacher",
+    "p": "/ˈtiːtʃə/",
+    "pos": "n.",
+    "zh": "老师；教师",
+    "e": "👩‍🏫",
+    "cat": "school",
+    "grade": 1,
+    "ex": [
+      ["Our music teacher can play both the cheerful accordion and the grand piano.", "我们的音乐老师既会拉欢快的手风琴，又会弹大钢琴。"],
+      ["Ms. Wu is a patient teacher who turns tricky fractions into pizza slices.", "吴老师是一位很有耐心的老师，总把难懂的分数变成披萨切片来讲。"]
+    ]
+  },
+  {
+    "w": "principal",
+    "p": "/ˈprɪnsəpl/",
+    "pos": "n.",
+    "zh": "校长",
+    "e": "🎩",
+    "cat": "school",
+    "grade": 4,
+    "ex": [
+      ["Principal Zhang greets children with high-fives at the front gate every morning.", "每天早上，张校长都在校门口用击掌的方式迎接小朋友们。"],
+      ["The principal read a funny story over the speaker to celebrate Book Week.", "为了庆祝读书周，校长通过校园广播给大家读了一个有趣的故事。"]
+    ]
+  },
+  {
+    "w": "coach",
+    "p": "/kəʊtʃ/",
+    "pos": "n.",
+    "zh": "教练",
+    "e": "📣",
+    "cat": "school",
+    "grade": 3,
+    "ex": [
+      ["Coach Wang blew his shiny silver whistle to start our warm-up jog.", "王教练吹响了他闪亮的银哨子，开始我们的热身慢跑。"],
+      ["Our swim coach cheered from poolside as Tina swam her very first full lap.", "蒂娜第一次游完全程时，游泳教练在池边大声为她喝彩。"]
+    ]
+  },
+  {
+    "w": "team",
+    "p": "/tiːm/",
+    "pos": "n.",
+    "zh": "团队；队伍",
+    "e": "⚽",
+    "cat": "school",
+    "grade": 2,
+    "ex": [
+      ["Our tug-of-war team leaned back together and shouted one, two, pull!", "我们的拔河队一起往后倾，齐声喊着“一、二，拉！”"],
+      ["Every player on the chess team shook hands warmly before the match.", "象棋队的每位小选手在比赛前都友好地握了握手。"]
+    ]
+  },
+  {
+    "w": "club",
+    "p": "/klʌb/",
+    "pos": "n.",
+    "zh": "社团；俱乐部",
+    "e": "🎭",
+    "cat": "school",
+    "grade": 3,
+    "ex": [
+      ["On Wednesday afternoons, the drama club rehearses plays in the auditorium.", "每周三下午，戏剧社团都会在大礼堂排练剧目。"],
+      ["Join the gardening club if you love harvesting crisp cherry tomatoes!", "如果你喜欢亲手摘脆甜的小番茄，就加入园艺社团吧！"]
+    ]
+  },
+  {
+    "w": "group",
+    "p": "/ɡruːp/",
+    "pos": "n.",
+    "zh": "小组；群体",
+    "e": "👥",
+    "cat": "school",
+    "grade": 2,
+    "ex": [
+      ["Please form a group of four and brainstorm three ways to save clean water.", "请四人结成一个小组，集思广益想出三个节约清水的好办法。"],
+      ["Our reading group sat in a circle on the sunny grass beneath the oak tree.", "我们的阅读小组围坐在橡树下晒满阳光的草地上。"]
+    ]
+  },
+  {
+    "w": "partner",
+    "p": "/ˈpɑːtnə/",
+    "pos": "n.",
+    "zh": "搭档；伙伴",
+    "e": "👯",
+    "cat": "school",
+    "grade": 3,
+    "ex": [
+      ["Turn to your desk partner and practice asking each other about hobbies.", "转过头和你的同桌搭档互相练习问一问对方的爱好吧。"],
+      ["In the three-legged race, you must match your steps with your partner.", "玩两人三足比赛时，你得和搭档迈出一致的步伐。"]
+    ]
+  },
+  {
+    "w": "question",
+    "p": "/ˈkwestʃən/",
+    "pos": "n.",
+    "zh": "问题；提问",
+    "e": "🙋",
+    "cat": "school",
+    "grade": 2,
+    "ex": [
+      ["Raise your hand whenever a curious question pops into your head.", "每当你脑海里冒出好奇的问题，尽管举起手来问。"],
+      ["The astronomer smiled at Tom's clever question about Saturn's icy rings.", "听到汤姆关于土星冰环的聪明提问，天文学家微笑了起来。"]
+    ]
+  },
+  {
+    "w": "answer",
+    "p": "/ˈɑːnsə/",
+    "pos": "n.",
+    "zh": "答案；回答",
+    "e": "💡",
+    "cat": "school",
+    "grade": 2,
+    "ex": [
+      ["Double-check your addition before calling out the final answer.", "大声说出最终答案之前，先把加法再核对一遍。"],
+      ["Sometimes a tough riddle has a surprisingly simple and funny answer.", "有时候一道难猜的谜语，答案却出乎意料地简单又搞笑。"]
+    ]
+  }
+]

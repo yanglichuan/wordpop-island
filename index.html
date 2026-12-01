@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>单词泡泡岛 · WordPop Island — 1500小学趣味英语乐园</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&family=ZCOOL+KuaiLe&family=Noto+Sans+SC:wght@500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles/theme.css" />
+  <link rel="stylesheet" href="./styles/layout.css" />
+  <link rel="stylesheet" href="./styles/components.css" />
+  <link rel="stylesheet" href="./styles/games.css" />
+  <link rel="stylesheet" href="./styles/animations.css" />
+</head>
+<body>
+  <div class="sky-backdrop" aria-hidden="true">
+    <div class="cloud cloud-1"></div>
+    <div class="cloud cloud-2"></div>
+    <div class="cloud cloud-3"></div>
+  </div>
+
+  <div id="app-shell" class="app-shell">
+    <header class="top-bar">
+      <div class="brand-cluster">
+        <button id="brand-home-btn" class="brand-logo" type="button" aria-label="回到单词泡泡岛首页">
+          <span class="brand-bubble">🫧</span>
+          <span class="brand-text">
+            <strong>单词泡泡岛</strong>
+            <small>WordPop · 1500小学词库</small>
+          </span>
+        </button>
+      </div>
+
+      <nav class="main-nav" aria-label="主导航">
+        <button class="nav-pill is-active" data-view="islands" type="button">🗺️ 冒险岛屿</button>
+        <button class="nav-pill" data-view="flashcards" type="button">🃏 趣味闪卡</button>
+        <button class="nav-pill" data-view="games" type="button">🎮 游乐场</button>
+        <button class="nav-pill" data-view="dictionary" type="button">📖 1500词典</button>
+        <button class="nav-pill" data-view="pet" type="button">🐾 团子小屋</button>
+      </nav>
+
+      <div class="hud-cluster">
+        <div class="hud-chip hud-streak" title="连续打卡天数">
+          <span>🔥</span><strong id="hud-streak-val">1天</strong>
+        </div>
+        <div class="hud-chip hud-coins" title="星星币（可买零食喂小团子）">
+          <span>🪙</span><strong id="hud-coins-val">30</strong>
+        </div>
+        <div class="hud-chip hud-progress" title="已掌握单词数">
+          <span>⭐</span><strong id="hud-mastered-val">0 / 1500</strong>
+        </div>
+        <button id="accent-toggle-btn" class="icon-chip" type="button" title="切换美音/英音">🇺🇸 美音</button>
+        <button id="sound-toggle-btn" class="icon-chip" type="button" title="开关音效">🔊</button>
+      </div>
+    </header>
+
+    <main id="view-root" class="view-root" tabindex="-1"></main>
+  </div>
+
+  <div id="word-modal-root" class="modal-backdrop is-hidden" role="dialog" aria-modal="true" aria-hidden="true"></div>
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1432 @@
+[
+  {
+    "w": "family",
+    "p": "/ˈfæməli/",
+    "pos": "n.",
+    "zh": "家庭；家人",
+    "e": "👨‍👩‍👧‍👦",
+    "cat": "family",
+    "grade": 1,
+    "ex": [
+      ["My family loves having picnics in the park on sunny Sundays.", "我们一家人喜欢在阳光明媚的星期天去公园野餐。"],
+      ["There are four people in Lily's happy family.", "莉莉幸福的家里有四口人。"]
+    ]
+  },
+  {
+    "w": "parent",
+    "p": "/ˈperənt/",
+    "pos": "n.",
+    "zh": "父亲或母亲；家长",
+    "e": "🧑‍🤝‍🧑",
+    "cat": "family",
+    "grade": 3,
+    "ex": [
+      ["Every parent clapped loudly at the school concert.", "每位家长都在学校音乐会上热烈鼓掌。"],
+      ["My parents taught me how to ride a bike last summer.", "去年夏天，我的父母教我骑自行车。"]
+    ]
+  },
+  {
+    "w": "father",
+    "p": "/ˈfɑːðər/",
+    "pos": "n.",
+    "zh": "父亲；爸爸",
+    "e": "👨",
+    "cat": "family",
+    "grade": 1,
+    "ex": [
+      ["Her father makes the funniest faces to cheer her up.", "她的父亲总是做最搞笑的鬼脸来逗她开心。"],
+      ["Tom walked hand in hand with his father to the zoo.", "汤姆和他的父亲手牵手去动物园。"]
+    ]
+  },
+  {
+    "w": "dad",
+    "p": "/dæd/",
+    "pos": "n.",
+    "zh": "爸爸；爹地",
+    "e": "👨‍👧",
+    "cat": "family",
+    "grade": 1,
+    "ex": [
+      ["Dad lifted me onto his shoulders so I could see the parade.", "爸爸把我举到肩膀上，这样我就能看到游行队伍了。"],
+      ["Can you help me fix this toy train, Dad?", "爸爸，你能帮我修好这辆玩具小火车吗？"]
+    ]
+  },
+  {
+    "w": "mother",
+    "p": "/ˈmʌðər/",
+    "pos": "n.",
+    "zh": "母亲；妈妈",
+    "e": "👩",
+    "cat": "family",
+    "grade": 1,
+    "ex": [
+      ["My mother reads me a cozy bedtime story every night.", "我的母亲每天晚上都会给我读一个温馨的睡前故事。"],
+      ["I drew a bouquet of yellow tulips for my mother.", "我给母亲画了一束黄色的郁金香。"]
+    ]
+  },
+  {
+    "w": "mom",
+    "p": "/mɑːm/",
+    "pos": "n.",
+    "zh": "妈妈；妈咪",
+    "e": "👩‍👦",
+    "cat": "family",
+    "grade": 1,
+    "ex": [
+      ["Mom packed fresh strawberries in my lunchbox today.", "妈妈今天在我的午餐盒里装了新鲜的草莓。"],
+      ["Look, Mom! I learned how to tie my shoelaces all by myself.", "快看，妈妈！我学会自己系鞋带了。"]
+    ]
+  },
+  {
+    "w": "brother",
+    "p": "/ˈbrʌðər/",
+    "pos": "n.",
+    "zh": "哥哥；弟弟",
+    "e": "👦",
+    "cat": "family",
+    "grade": 1,
+    "ex": [
+      ["My little brother giggles whenever our puppy licks his nose.", "每当小狗舔我弟弟的鼻子时，他就会咯咯笑个不停。"],
+      ["Jack and his older brother built a tall Lego tower together.", "杰克和他哥哥一起搭了一座高高的乐高塔。"]
+    ]
+  },
+  {
+    "w": "sister",
+    "p": "/ˈsɪstər/",
+    "pos": "n.",
+    "zh": "姐姐；妹妹",
+    "e": "👧",
+    "cat": "family",
+    "grade": 1,
+    "ex": [
+      ["My sister braided colorful ribbons into her hair for the party.", "为了参加派对，我姐姐把彩色的丝带编进了头发里。"],
+      ["Emma always shares her crayons with her younger sister.", "艾玛总是把蜡笔分给妹妹用。"]
+    ]
+  },
+  {
+    "w": "son",
+    "p": "/sʌn/",
+    "pos": "n.",
+    "zh": "儿子",
+    "e": "🧒",
+    "cat": "family",
+    "grade": 2,
+    "ex": [
+      ["Mr. Green is very proud of his clever little son.", "格林先生为他聪明的小儿子感到非常骄傲。"],
+      ["The baker taught his son how to knead soft bread dough.", "面包师教他的儿子怎么揉松软的面团。"]
+    ]
+  },
+  {
+    "w": "daughter",
+    "p": "/ˈdɔːtər/",
+    "pos": "n.",
+    "zh": "女儿",
+    "e": "👧",
+    "cat": "family",
+    "grade": 2,
+    "ex": [
+      ["Mrs. Lin cheered as her daughter crossed the finish line.", "看到女儿冲过终点线，林太太欢呼起来。"],
+      ["The king gave his kind daughter a shining silver flute.", "国王送给他善良的女儿一支闪亮的银笛。"]
+    ]
+  },
+  {
+    "w": "baby",
+    "p": "/ˈbeɪbi/",
+    "pos": "n.",
+    "zh": "婴儿；宝宝",
+    "e": "👶",
+    "cat": "family",
+    "grade": 1,
+    "ex": [
+      ["The sleepy baby yawned and hugged her fluffy teddy bear.", "困倦的小宝宝打了个哈欠，抱紧了毛茸茸的泰迪熊。"],
+      ["Please tiptoe softly because the baby is taking a nap.", "请轻轻踮着脚走，因为小宝宝正在午睡。"]
+    ]
+  },
+  {
+    "w": "child",
+    "p": "/tʃaɪld/",
+    "pos": "n.",
+    "zh": "儿童；小孩",
+    "e": "🧒",
+    "cat": "family",
+    "grade": 2,
+    "ex": [
+      ["A curious child chased soap bubbles across the green lawn.", "一个好奇的小孩追着肥皂泡跑过绿色的草坪。"],
+      ["All the children shouted with joy when snow began to fall.", "雪花开始飘落时，所有的孩子都高兴地欢呼起来。"]
+    ]
+  },
+  {
+    "w": "kid",
+    "p": "/kɪd/",
+    "pos": "n.",
+    "zh": "小孩；孩子",
+    "e": "🧢",
+    "cat": "family",
+    "grade": 2,
+    "ex": [
+      ["The kids on our street love playing hide-and-seek after school.", "我们这条街上的孩子们放学后最喜欢玩捉迷藏。"],
+      ["You are such a brave kid for climbing to the top of the slide!", "你能爬到滑梯顶上，真是个勇敢的孩子！"]
+    ]
+  },
+  {
+    "w": "boy",
+    "p": "/bɔɪ/",
+    "pos": "n.",
+    "zh": "男孩",
+    "e": "👦",
+    "cat": "family",
+    "grade": 1,
+    "ex": [
+      ["The boy in the red cap flew a dragon kite high into the sky.", "戴红帽子的男孩把一只龙风筝放飞到了高空。"],
+      ["Two boys sat by the pond and folded paper boats.", "两个男孩坐在池塘边折纸船。"]
+    ]
+  },
+  {
+    "w": "girl",
+    "p": "/ɡɜːrl/",
+    "pos": "n.",
+    "zh": "女孩",
+    "e": "👧",
+    "cat": "family",
+    "grade": 1,
+    "ex": [
+      ["A cheerful girl skipped down the sidewalk singing a tune.", "一个开朗的女孩一边唱着小曲，一边蹦蹦跳跳地走过人行道。"],
+      ["That girl with glasses won first prize in the spelling bee.", "那个戴眼镜的女孩在拼字比赛中得了一等奖。"]
+    ]
+  },
+  {
+    "w": "twin",
+    "p": "/twɪn/",
+    "pos": "n.",
+    "zh": "双胞胎之一",
+    "e": "👯",
+    "cat": "family",
+    "grade": 4,
+    "ex": [
+      ["Mia and Maya are twins who even sneeze at the same time.", "米娅和玛雅是双胞胎，连打喷嚏都会同时打。"],
+      ["My twin brother borrowed my lucky socks for the soccer game.", "我的双胞胎弟弟借走了我的幸运袜去踢足球赛。"]
+    ]
+  },
+  {
+    "w": "grandpa",
+    "p": "/ˈɡrænpɑː/",
+    "pos": "n.",
+    "zh": "爷爷；外公",
+    "e": "👴",
+    "cat": "family",
+    "grade": 1,
+    "ex": [
+      ["Grandpa waters his blooming sunflowers early every morning.", "爷爷每天一大早就给他盛开的向日葵浇水。"],
+      ["I love listening to Grandpa tell stories about his childhood.", "我最喜欢听爷爷讲他小时候的故事。"]
+    ]
+  },
+  {
+    "w": "grandma",
+    "p": "/ˈɡrænmɑː/",
+    "pos": "n.",
+    "zh": "奶奶；外婆",
+    "e": "👵",
+    "cat": "family",
+    "grade": 1,
+    "ex": [
+      ["Grandma knitted a warm striped scarf for me this winter.", "奶奶今年冬天给我织了一条暖和的条纹围巾。"],
+      ["The kitchen always smells like sweet dumplings when Grandma visits.", "每次奶奶来家里，厨房里总是飘着香喷喷的饺子味。"]
+    ]
+  },
+  {
+    "w": "uncle",
+    "p": "/ˈʌŋkl/",
+    "pos": "n.",
+    "zh": "叔叔；伯伯；舅舅",
+    "e": "🧔",
+    "cat": "family",
+    "grade": 2,
+    "ex": [
+      ["My uncle showed me a cool coin trick at the dinner table.", "我叔叔在餐桌上给我表演了一个超酷的硬币魔术。"],
+      ["Uncle Sam drives a shiny yellow camper van to the mountains.", "山姆叔叔开着一辆亮黄色的露营车去山里玩。"]
+    ]
+  },
+  {
+    "w": "aunt",
+    "p": "/ænt/",
+    "pos": "n.",
+    "zh": "阿姨；姑姑；舅妈",
+    "e": "👩",
+    "cat": "family",
+    "grade": 2,
+    "ex": [
+      ["Aunt Lucy brought homemade mango pudding to our picnic.", "露西阿姨带了自制的芒果布丁来参加我们的野餐。"],
+      ["My aunt speaks three languages and travels around the world.", "我姑姑会说三种语言，还经常环游世界。"]
+    ]
+  },
+  {
+    "w": "cousin",
+    "p": "/ˈkʌzn/",
+    "pos": "n.",
+    "zh": "堂兄妹；表兄妹",
+    "e": "🧑‍🤝‍🧑",
+    "cat": "family",
+    "grade": 3,
+    "ex": [
+      ["During the Spring Festival, my cousins and I watch fireworks together.", "春节期间，我和表兄弟姐妹们一起看烟花。"],
+      ["My cousin Leo lives near the beach and collects pretty shells.", "我的表哥利奥住在海边，收集了许多漂亮的贝壳。"]
+    ]
+  },
+  {
+    "w": "husband",
+    "p": "/ˈhʌzbənd/",
+    "pos": "n.",
+    "zh": "丈夫",
+    "e": "🤵",
+    "cat": "family",
+    "grade": 5,
+    "ex": [
+      ["Aunt Mei and her husband opened a cozy little flower shop.", "梅阿姨和她的丈夫开了一家温馨的小花店。"],
+      ["Her husband surprised her with a handmade birthday cake.", "她的丈夫亲手做了一个生日蛋糕给她惊喜。"]
+    ]
+  },
+  {
+    "w": "wife",
+    "p": "/waɪf/",
+    "pos": "n.",
+    "zh": "妻子",
+    "e": "👰",
+    "cat": "family",
+    "grade": 5,
+    "ex": [
+      ["The kind fisherman lived by the blue sea with his wife.", "那位善良的渔夫和他的妻子住在蔚蓝的大海边。"],
+      ["Uncle Bob and his wife love dancing to jazz music on weekends.", "鲍勃叔叔和他的妻子喜欢周末跟着爵士乐跳舞。"]
+    ]
+  },
+  {
+    "w": "relative",
+    "p": "/ˈrelətɪv/",
+    "pos": "n.",
+    "zh": "亲戚；亲属",
+    "e": "🏡",
+    "cat": "family",
+    "grade": 5,
+    "ex": [
+      ["Many relatives came from far away to celebrate Grandpa's birthday.", "许多亲戚从很远的地方赶来庆祝爷爷的生日。"],
+      ["We visit our relatives and give them red envelopes at New Year.", "过年的时候我们去拜访亲戚，大家互送红包。"]
+    ]
+  },
+  {
+    "w": "friend",
+    "p": "/frend/",
+    "pos": "n.",
+    "zh": "朋友",
+    "e": "🤝",
+    "cat": "family",
+    "grade": 1,
+    "ex": [
+      ["A true friend always stands by you when you feel sad.", "真正的朋友会在你难过时一直陪在你身边。"],
+      ["My best friend and I trade comic books every Friday.", "我和我最好的朋友每个星期五都会交换漫画书。"]
+    ]
+  },
+  {
+    "w": "neighbor",
+    "p": "/ˈneɪbər/",
+    "pos": "n.",
+    "zh": "邻居",
+    "e": "🏘️",
+    "cat": "family",
+    "grade": 4,
+    "ex": [
+      ["Our friendly neighbor gave us a basket of fresh peaches from her tree.", "我们友善的邻居送了我们一篮她家树上摘的新鲜桃子。"],
+      ["I waved hello to my neighbor while walking my dog.", "我遛狗的时候向邻居挥手打招呼。"]
+    ]
+  },
+  {
+    "w": "guest",
+    "p": "/ɡest/",
+    "pos": "n.",
+    "zh": "客人；宾客",
+    "e": "🛎️",
+    "cat": "family",
+    "grade": 4,
+    "ex": [
+      ["We set out extra teacups because our guests will arrive soon.", "我们多摆了几个茶杯，因为客人们很快就要到了。"],
+      ["Every guest at the party received a colorful paper crown.", "派对上的每位客人都得到了一顶彩色的纸皇冠。"]
+    ]
+  },
+  {
+    "w": "host",
+    "p": "/hoʊst/",
+    "pos": "n.",
+    "zh": "主人；东道主",
+    "e": "🎉",
+    "cat": "family",
+    "grade": 5,
+    "ex": [
+      ["The warm host welcomed everyone at the front door with a big smile.", "热情的主人带着灿烂的笑容在前门欢迎大家。"],
+      ["Ben was the host of our class talent show and told funny jokes.", "本是我们班才艺表演的主持人，讲了好多有趣的笑话。"]
+    ]
+  },
+  {
+    "w": "person",
+    "p": "/ˈpɜːrsn/",
+    "pos": "n.",
+    "zh": "人；个人",
+    "e": "🧑",
+    "cat": "family",
+    "grade": 3,
+    "ex": [
+      ["Only one person can sit on this tiny wooden swing at a time.", "这个小小的木秋千一次只能坐一个人。"],
+      ["She is the kindest person I have ever met in my life.", "她是我这辈子遇到过的最善良的人。"]
+    ]
+  },
+  {
+    "w": "man",
+    "p": "/mæn/",
+    "pos": "n.",
+    "zh": "男人；男子",
+    "e": "👨",
+    "cat": "family",
+    "grade": 1,
+    "ex": [
+      ["The tall man helped a kitten climb down from the oak tree.", "那位高个子男人帮一只小猫从橡树上爬了下来。"],
+      ["Two men were playing chess under the shady willow tree.", "两位男士正在阴凉的柳树下下棋。"]
+    ]
+  },
+  {
+    "w": "woman",
+    "p": "/ˈwʊmən/",
+    "pos": "n.",
+    "zh": "女人；女子",
+    "e": "👩",
+    "cat": "family",
+    "grade": 1,
+    "ex": [
+      ["The woman holding a green umbrella smiled at the playful ducks.", "那位打着绿伞的女士看着嬉戏的鸭子笑了起来。"],
+      ["Several women practiced morning tai chi together in the square.", "几位女士在广场上一起练晨间太极拳。"]
+    ]
+  },
+  {
+    "w": "lady",
+    "p": "/ˈleɪdi/",
+    "pos": "n.",
+    "zh": "女士；淑女",
+    "e": "👒",
+    "cat": "family",
+    "grade": 3,
+    "ex": [
+      ["An old lady wearing a straw hat fed crumbs to the pigeons.", "一位戴草帽的老奶奶把面包屑撒给鸽子吃。"],
+      ["The polite boy offered his bus seat to a tired lady.", "有礼貌的男孩把公交车座位让给了一位疲惫的女士。"]
+    ]
+  },
+  {
+    "w": "teenager",
+    "p": "/ˈtiːneɪdʒər/",
+    "pos": "n.",
+    "zh": "青少年",
+    "e": "🎧",
+    "cat": "family",
+    "grade": 6,
+    "ex": [
+      ["My cousin just turned thirteen and is officially a teenager now.", "我表哥刚满十三岁，现在正式成为一名青少年了。"],
+      ["A group of teenagers volunteered to clean up the city park.", "一群青少年自愿去打扫城市公园。"]
+    ]
+  },
+  {
+    "w": "adult",
+    "p": "/əˈdʌlt/",
+    "pos": "n.",
+    "zh": "成年人；大人",
+    "e": "🧑‍💼",
+    "cat": "family",
+    "grade": 5,
+    "ex": [
+      ["Kids under ten must swim with an adult nearby.", "十岁以下的孩子游泳时身边必须有大人陪同。"],
+      ["When I become an adult, I want to design electric trains.", "等我长成大人以后，我想设计电动火车。"]
+    ]
+  },
+  {
+    "w": "hero",
+    "p": "/ˈhɪroʊ/",
+    "pos": "n.",
+    "zh": "英雄；榜样",
+    "e": "🦸",
+    "cat": "family",
+    "grade": 4,
+    "ex": [
+      ["The brave dog became a town hero after finding the lost hiker.", "那只勇敢的狗狗找到迷路的徒步者后，成了全镇的英雄。"],
+      ["In my eyes, my hardworking mom is my everyday hero.", "在我眼里，辛勤工作的妈妈就是我身边的日常英雄。"]
+    ]
+  },
+  {
+    "w": "king",
+    "p": "/kɪŋ/",
+    "pos": "n.",
+    "zh": "国王；君王",
+    "e": "🤴",
+    "cat": "family",
+    "grade": 3,
+    "ex": [
+      ["The wise king wore a golden crown and listened to his people.", "聪明的国王戴着金皇冠，倾听百姓的心声。"],
+      ["In our puppet show, Leo plays a silly king who loves jellybeans.", "在我们的木偶戏里，利奥演一个爱吃糖豆的傻国王。"]
+    ]
+  },
+  {
+    "w": "queen",
+    "p": "/kwiːn/",
+    "pos": "n.",
+    "zh": "王后；女王",
+    "e": "👸",
+    "cat": "family",
+    "grade": 3,
+    "ex": [
+      ["The queen invited all the woodland animals to a moonlit feast.", "女王邀请所有森林小动物参加月光盛宴。"],
+      ["A bee colony has one busy queen who rules the whole hive.", "一个蜂群里有一只忙碌的蜂王统领整个蜂巢。"]
+    ]
+  },
+  {
+    "w": "prince",
+    "p": "/prɪns/",
+    "pos": "n.",
+    "zh": "王子",
+    "e": "👑",
+    "cat": "family",
+    "grade": 3,
+    "ex": [
+      ["The young prince rode his white horse across the misty bridge.", "年轻的王子骑着白马穿过雾蒙蒙的小桥。"],
+      ["In the fairy tale, a green frog turns back into a handsome prince.", "在童话故事里，一只绿青蛙变回了英俊的王子。"]
+    ]
+  },
+  {
+    "w": "princess",
+    "p": "/ˈprɪnses/",
+    "pos": "n.",
+    "zh": "公主",
+    "e": "👸",
+    "cat": "family",
+    "grade": 3,
+    "ex": [
+      ["The clever princess solved the dragon's riddle without a sword.", "聪明的公主不用宝剑就解开了巨龙的谜题。"],
+      ["Mia dressed up as a star princess with a sparkling cape.", "米娅披上闪闪发光的斗篷，打扮成了星星公主。"]
+    ]
+  },
+  {
+    "w": "giant",
+    "p": "/ˈdʒaɪənt/",
+    "pos": "n.",
+    "zh": "巨人",
+    "e": "🗿",
+    "cat": "family",
+    "grade": 4,
+    "ex": [
+      ["A gentle giant used his big umbrella to keep the whole village dry.", "一位温柔的巨人用他的大伞为整个村庄遮雨。"],
+      ["Jack climbed the beanstalk and heard the giant snoring upstairs.", "杰克爬上魔豆藤，听见巨人在楼上打呼噜。"]
+    ]
+  },
+  {
+    "w": "fairy",
+    "p": "/ˈferi/",
+    "pos": "n.",
+    "zh": "仙女；小精灵",
+    "e": "🧚",
+    "cat": "family",
+    "grade": 4,
+    "ex": [
+      ["A tiny fairy with glowing wings slept inside a pink rosebud.", "一位长着发光翅膀的小仙女睡在粉红玫瑰花苞里。"],
+      ["I put my loose tooth under my pillow for the Tooth Fairy.", "我把掉下来的小牙放在枕头下面留给牙仙子。"]
+    ]
+  },
+  {
+    "w": "pirate",
+    "p": "/ˈpaɪrət/",
+    "pos": "n.",
+    "zh": "海盗",
+    "e": "🏴‍☠️",
+    "cat": "family",
+    "grade": 4,
+    "ex": [
+      ["The cartoon pirate had a talkative parrot perched on his shoulder.", "动画片里的海盗肩膀上站着一只爱说话的鹦鹉。"],
+      ["We followed a paper map to hunt for pirate treasure in the backyard.", "我们跟着纸地图在后院寻找海盗宝藏。"]
+    ]
+  },
+  {
+    "w": "wizard",
+    "p": "/ˈwɪzərd/",
+    "pos": "n.",
+    "zh": "巫师；魔法师",
+    "e": "🧙",
+    "cat": "family",
+    "grade": 4,
+    "ex": [
+      ["The friendly wizard waved his wand and made popcorn rain down.", "友善的魔法师挥动魔杖，天上就下起了爆米花雨。"],
+      ["His starry hat shows everyone that he is a grand wizard.", "他那顶满是星星的帽子让大家都知道他是一位大魔法师。"]
+    ]
+  },
+  {
+    "w": "robot",
+    "p": "/ˈroʊbɑːt/",
+    "pos": "n.",
+    "zh": "机器人",
+    "e": "🤖",
+    "cat": "family",
+    "grade": 3,
+    "ex": [
+      ["Our science club built a tiny robot that can sweep the floor.", "我们科学社团做了一个会扫地的小机器人。"],
+      ["The toy robot blinked its blue eyes and said hello to me.", "玩具机器人眨了眨蓝色的眼睛，跟我打了声招呼。"]
+    ]
+  },
+  {
+    "w": "doctor",
+    "p": "/ˈdɑːktər/",
+    "pos": "n.",
+    "zh": "医生；大夫",
+    "e": "👨‍⚕️",
+    "cat": "family",
+    "grade": 2,
+    "ex": [
+      ["The kind doctor checked my throat and gave me a smiley sticker.", "和蔼的医生检查了我的喉咙，还送了我一张笑脸贴纸。"],
+      ["Eating fresh fruit every day helps keep the doctor away.", "每天吃新鲜水果有助于远离医生。"]
+    ]
+  },
+  {
+    "w": "nurse",
+    "p": "/nɜːrs/",
+    "pos": "n.",
+    "zh": "护士",
+    "e": "👩‍⚕️",
+    "cat": "family",
+    "grade": 2,
+    "ex": [
+      ["The gentle nurse put a dinosaur bandage on my scraped knee.", "温柔的护士在我擦伤的膝盖上贴了一张恐龙创可贴。"],
+      ["Nurses work day and night to take good care of sick patients.", "护士们日夜工作，细心照顾生病的病人。"]
+    ]
+  },
+  {
+    "w": "dentist",
+    "p": "/ˈdentɪst/",
+    "pos": "n.",
+    "zh": "牙医",
+    "e": "🦷",
+    "cat": "family",
+    "grade": 4,
+    "ex": [
+      ["The dentist praised me because my teeth were sparkling clean.", "牙医夸奖了我，因为我的牙齿刷得雪白干净。"],
+      ["Remember to visit the dentist twice a year to keep your smile healthy.", "记得一年看两次牙医，让你的笑容一直健康灿烂。"]
+    ]
+  },
+  {
+    "w": "vet",
+    "p": "/vet/",
+    "pos": "n.",
+    "zh": "兽医",
+    "e": "🐾",
+    "cat": "family",
+    "grade": 4,
+    "ex": [
+      ["We took our sneezing rabbit to the vet this afternoon.", "今天下午我们带着打喷嚏的小兔子去看了兽医。"],
+      ["When Sophie grows up, she wants to be a vet and heal wild birds.", "索菲长大后想当一名兽医，去救治受伤的野鸟。"]
+    ]
+  },
+  {
+    "w": "farmer",
+    "p": "/ˈfɑːrmər/",
+    "pos": "n.",
+    "zh": "农民；农场主",
+    "e": "👩‍🌾",
+    "cat": "family",
+    "grade": 2,
+    "ex": [
+      ["The busy farmer harvested golden wheat under the autumn sun.", "忙碌的农民在秋天的阳光下收割金黄的小麦。"],
+      ["Farmers wake up before sunrise to milk the cows and feed the hens.", "农场主们在太阳升起前就起床挤牛奶、喂母鸡。"]
+    ]
+  },
+  {
+    "w": "worker",
+    "p": "/ˈwɜːrkər/",
+    "pos": "n.",
+    "zh": "工人；工作者",
+    "e": "👷",
+    "cat": "family",
+    "grade": 3,
+    "ex": [
+      ["The workers wore bright yellow helmets while building the new bridge.", "工人们在建造新桥时戴着亮黄色的安全帽。"],
+      ["Every factory worker checks the toys carefully before packing them.", "每位工厂工人在打包玩具前都会仔细检查一遍。"]
+    ]
+  },
+  {
+    "w": "driver",
+    "p": "/ˈdraɪvər/",
+    "pos": "n.",
+    "zh": "司机；驾驶员",
+    "e": "🚌",
+    "cat": "family",
+    "grade": 2,
+    "ex": [
+      ["Our school bus driver always greets us with a cheerful good morning.", "我们的校车司机总是开朗地跟我们说早上好。"],
+      ["The careful taxi driver stopped right before the red traffic light.", "细心的出租车司机在红灯前稳稳地停了下来。"]
+    ]
+  },
+  {
+    "w": "pilot",
+    "p": "/ˈpaɪlət/",
+    "pos": "n.",
+    "zh": "飞行员",
+    "e": "🧑‍✈️",
+    "cat": "family",
+    "grade": 4,
+    "ex": [
+      ["The pilot flew the airplane smoothly above the fluffy white clouds.", "飞行员驾驶着飞机平稳地飞过蓬松的白云。"],
+      ["My aunt is a pilot who knows how to read weather maps like a pro.", "我阿姨是一名飞行员，看天气图非常专业。"]
+    ]
+  },
+  {
+    "w": "sailor",
+    "p": "/ˈseɪlər/",
+    "pos": "n.",
+    "zh": "水手；海员",
+    "e": "⚓",
+    "cat": "family",
+    "grade": 5,
+    "ex": [
+      ["The sailor tied a strong knot to keep the boat steady at the dock.", "水手系了一个结实的绳结，让小船稳稳停靠在码头边。"],
+      ["In the old song, brave sailors steered their ship by the bright stars.", "在那首老歌里，勇敢的水手们看着明亮的星星掌舵航行。"]
+    ]
+  },
+  {
+    "w": "captain",
+    "p": "/ˈkæptɪn/",
+    "pos": "n.",
+    "zh": "船长；队长",
+    "e": "🚢",
+    "cat": "family",
+    "grade": 5,
+    "ex": [
+      ["The ship's captain looked through his binoculars and spotted dolphins.", "船长透过望远镜往远处看，发现了海豚群。"],
+      ["Maya was chosen as the captain of our school basketball team.", "玛雅被选为我们学校篮球队的队长。"]
+    ]
+  },
+  {
+    "w": "astronaut",
+    "p": "/ˈæstrənɔːt/",
+    "pos": "n.",
+    "zh": "宇航员；航天员",
+    "e": "👩‍🚀",
+    "cat": "family",
+    "grade": 4,
+    "ex": [
+      ["The astronaut floated inside the space station and waved at Earth.", "宇航员在空间站里飘浮着，朝地球挥手致意。"],
+      ["Astronauts wear special white suits when they walk on the moon.", "宇航员在月球上行走时会穿上特制的白色宇航服。"]
+    ]
+  },
+  {
+    "w": "scientist",
+    "p": "/ˈsaɪəntɪst/",
+    "pos": "n.",
+    "zh": "科学家",
+    "e": "👩‍🔬",
+    "cat": "family",
+    "grade": 4,
+    "ex": [
+      ["The curious scientist looked at butterfly wings under a microscope.", "好奇的科学家在显微镜下观察蝴蝶的翅膀。"],
+      ["Scientists are inventing cleaner ways to make solar energy.", "科学家们正在发明更环保的方式来利用太阳能。"]
+    ]
+  },
+  {
+    "w": "engineer",
+    "p": "/ˌendʒɪˈnɪr/",
+    "pos": "n.",
+    "zh": "工程师",
+    "e": "🛠️",
+    "cat": "family",
+    "grade": 5,
+    "ex": [
+      ["My uncle is an engineer who designs high-speed trains.", "我叔叔是一位设计高速列车的工程师。"],
+      ["The young engineer tested her tiny solar car on the sunny track.", "年轻的工程师在阳光灿烂的跑道上测试她的小型太阳能车。"]
+    ]
+  },
+  {
+    "w": "artist",
+    "p": "/ˈɑːrtɪst/",
+    "pos": "n.",
+    "zh": "艺术家；画家",
+    "e": "🎨",
+    "cat": "family",
+    "grade": 4,
+    "ex": [
+      ["A street artist drew a funny sketch of our puppy in five minutes.", "一位街头画家只用五分钟就给我们的小狗画了幅搞笑速写。"],
+      ["The talented artist mixed blue and yellow clay to sculpt a frog.", "才华横溢的艺术家把蓝色和黄色的黏土混在一起捏了只青蛙。"]
+    ]
+  },
+  {
+    "w": "painter",
+    "p": "/ˈpeɪntər/",
+    "pos": "n.",
+    "zh": "画家；油漆工",
+    "e": "🖌️",
+    "cat": "family",
+    "grade": 4,
+    "ex": [
+      ["The painter dipped his brush into bright orange paint to draw a sunset.", "画家把画笔蘸上亮橙色的颜料，画下了一幅日落。"],
+      ["Two painters rolled fresh mint-green paint onto our classroom walls.", "两位油漆工把我们教室的墙刷成了清新的薄荷绿色。"]
+    ]
+  },
+  {
+    "w": "singer",
+    "p": "/ˈsɪŋər/",
+    "pos": "n.",
+    "zh": "歌手；歌唱家",
+    "e": "🎤",
+    "cat": "family",
+    "grade": 3,
+    "ex": [
+      ["The famous singer sang a gentle lullaby that made the whole hall quiet.", "那位著名的歌手唱了一首轻柔的摇篮曲，全场顿时安静下来。"],
+      ["Everyone clapped in rhythm while the young singer performed on stage.", "年轻的歌手在舞台上演唱时，大家跟着节奏一起拍手。"]
+    ]
+  },
+  {
+    "w": "dancer",
+    "p": "/ˈdænsər/",
+    "pos": "n.",
+    "zh": "舞者；舞蹈家",
+    "e": "💃",
+    "cat": "family",
+    "grade": 3,
+    "ex": [
+      ["The ballet dancer spun gracefully across the stage like a snowflake.", "芭蕾舞者像雪花一样在舞台上优雅地旋转。"],
+      ["Colorful ribbon dancers led the joyful Dragon Boat Festival parade.", "彩带舞者们走在欢快的端午节游行队伍最前面。"]
+    ]
+  },
+  {
+    "w": "actor",
+    "p": "/ˈæktər/",
+    "pos": "n.",
+    "zh": "演员",
+    "e": "🎭",
+    "cat": "family",
+    "grade": 4,
+    "ex": [
+      ["The clever actor remembered all fifty lines of the school play.", "聪明的演员把校园话剧里全部五十句台词都背了下来。"],
+      ["After the show, the actors bowed together under the bright lights.", "演出结束后，演员们在明亮的灯光下一起鞠躬致谢。"]
+    ]
+  },
+  {
+    "w": "writer",
+    "p": "/ˈraɪtər/",
+    "pos": "n.",
+    "zh": "作家；作者",
+    "e": "✍️",
+    "cat": "family",
+    "grade": 4,
+    "ex": [
+      ["My favorite children's writer visited our library and signed my book.", "我最喜欢的儿童文学作家来到我们图书馆，还给我的书签了名。"],
+      ["Every good writer keeps a little notebook for sudden story ideas.", "每位优秀的作家都会随身带个小本子，记下突然冒出的故事灵感。"]
+    ]
+  },
+  {
+    "w": "cook",
+    "p": "/kʊk/",
+    "pos": "n.",
+    "zh": "厨师；炊事员",
+    "e": "👨‍🍳",
+    "cat": "family",
+    "grade": 2,
+    "ex": [
+      ["The school cook flipped fluffy pancakes so high they nearly touched the lamp.", "学校的厨师把松软的煎饼抛得老高，差点碰到吊灯。"],
+      ["Grandpa is an amazing cook who makes crispy noodles from scratch.", "爷爷是个超厉害的厨师，连香脆的面条都是自己亲手做的。"]
+    ]
+  },
+  {
+    "w": "baker",
+    "p": "/ˈbeɪkər/",
+    "pos": "n.",
+    "zh": "面包师；烘焙师",
+    "e": "🥐",
+    "cat": "family",
+    "grade": 4,
+    "ex": [
+      ["The baker pulled warm cinnamon rolls straight out of the glowing oven.", "面包师把热乎乎的肉桂卷直接从发亮的烤箱里端了出来。"],
+      ["Flour dusted the cheerful baker's nose like tiny snowflakes.", "面粉落在了开朗的面包师鼻尖上，就像小小的雪花。"]
+    ]
+  },
+  {
+    "w": "waiter",
+    "p": "/ˈweɪtər/",
+    "pos": "n.",
+    "zh": "服务员；侍者",
+    "e": "🍽️",
+    "cat": "family",
+    "grade": 4,
+    "ex": [
+      ["The polite waiter balanced four bowls of hot soup on one tray.", "有礼貌的服务员用一个托盘稳稳端起了四碗热汤。"],
+      ["We thanked the waiter when he brought us extra lemon water.", "服务员给我们添了柠檬水，我们向他道了谢。"]
+    ]
+  },
+  {
+    "w": "postman",
+    "p": "/ˈpoʊstmæn/",
+    "pos": "n.",
+    "zh": "邮递员",
+    "e": "📮",
+    "cat": "family",
+    "grade": 3,
+    "ex": [
+      ["The postman rang his bicycle bell and handed me a postcard from Aunt May.", "邮递员按响自行车铃，递给我一张梅阿姨寄来的明信片。"],
+      ["Even on rainy mornings, the postman delivers letters right on time.", "就算在下雨的早晨，邮递员也会准时把信送到。"]
+    ]
+  },
+  {
+    "w": "policeman",
+    "p": "/pəˈliːsmən/",
+    "pos": "n.",
+    "zh": "警察；警官",
+    "e": "👮",
+    "cat": "family",
+    "grade": 3,
+    "ex": [
+      ["The kind policeman helped a lost boy find his mom at the fair.", "好心的警察在集市上帮一个迷路的小男孩找到了妈妈。"],
+      ["A policeman stood at the crosswalk to guide students safely across.", "一位警察站在斑马线旁，护送学生们安全过马路。"]
+    ]
+  },
+  {
+    "w": "firefighter",
+    "p": "/ˈfaɪərfaɪtər/",
+    "pos": "n.",
+    "zh": "消防员",
+    "e": "👩‍🚒",
+    "cat": "family",
+    "grade": 4,
+    "ex": [
+      ["The brave firefighter sprayed water to put out the campfire quickly.", "勇敢的消防员迅速喷水把着起来的野火扑灭了。"],
+      ["Firefighters visited our school and let us try on their heavy boots.", "消防员们来到我们学校，还让我们试穿了他们厚重的靴子。"]
+    ]
+  },
+  {
+    "w": "soldier",
+    "p": "/ˈsoʊldʒər/",
+    "pos": "n.",
+    "zh": "士兵；军人",
+    "e": "🪖",
+    "cat": "family",
+    "grade": 5,
+    "ex": [
+      ["The toy soldiers stood in a neat straight row along the bookshelf.", "玩具士兵们沿着书架排成了笔直整齐的一排。"],
+      ["Brave soldiers worked together to rescue villagers after the flood.", "洪水过后，勇敢的士兵们齐心协力救助村民。"]
+    ]
+  },
+  {
+    "w": "home",
+    "p": "/hoʊm/",
+    "pos": "n.",
+    "zh": "家；家园",
+    "e": "🏠",
+    "cat": "family",
+    "grade": 1,
+    "ex": [
+      ["After a long day of hiking, it felt wonderful to come back home.", "徒步了一整天，回到家的感觉真是太棒了。"],
+      ["The little squirrel built a cozy winter home inside a hollow tree.", "小松鼠在空心树洞里搭了一个温暖的过冬小家。"]
+    ]
+  },
+  {
+    "w": "house",
+    "p": "/haʊs/",
+    "pos": "n.",
+    "zh": "房子；住宅",
+    "e": "🏡",
+    "cat": "family",
+    "grade": 1,
+    "ex": [
+      ["My grandparents live in a white house with a red tile roof.", "我爷爷奶奶住在一栋有着红瓦屋顶的白房子里。"],
+      ["We built a gingerbread house covered with colorful candy buttons.", "我们做了一座粘满彩色糖豆的姜饼屋。"]
+    ]
+  },
+  {
+    "w": "apartment",
+    "p": "/əˈpɑːrtmənt/",
+    "pos": "n.",
+    "zh": "公寓；套房",
+    "e": "🏢",
+    "cat": "family",
+    "grade": 4,
+    "ex": [
+      ["From our tenth-floor apartment, we can see the whole sparkling river.", "从我们十楼的公寓望出去，可以看到整条波光粼粼的大河。"],
+      ["Lucy's new apartment is just two blocks away from the subway station.", "露西家的新公寓离地铁站只有两个街区。"]
+    ]
+  },
+  {
+    "w": "castle",
+    "p": "/ˈkæsl/",
+    "pos": "n.",
+    "zh": "城堡",
+    "e": "🏰",
+    "cat": "family",
+    "grade": 4,
+    "ex": [
+      ["At the beach, we sculpted a huge sand castle with four tall towers.", "在海滩上，我们堆了一座有四座高塔的大沙堡。"],
+      ["The ancient stone castle sat proudly on top of a misty hill.", "古老的石头城堡巍然屹立在云雾缭绕的小山顶上。"]
+    ]
+  },
+  {
+    "w": "room",
+    "p": "/ruːm/",
+    "pos": "n.",
+    "zh": "房间；空间",
+    "e": "🚪",
+    "cat": "family",
+    "grade": 1,
+    "ex": [
+      ["I hung paper stars across my room to make it look like the night sky.", "我在房间里挂满了纸星星，让它看起来像夜空一样。"],
+      ["Is there enough room in the backpack for my water bottle?", "书包里还有足够的空间装我的水壶吗？"]
+    ]
+  },
+  {
+    "w": "bedroom",
+    "p": "/ˈbedruːm/",
+    "pos": "n.",
+    "zh": "卧室",
+    "e": "🛏️",
+    "cat": "family",
+    "grade": 2,
+    "ex": [
+      ["Every Saturday morning, I tidy my bedroom and fold my pajamas.", "每个星期六早上，我都会整理卧室、叠好睡衣。"],
+      ["Sunlight poured through the window and lit up my blue bedroom.", "阳光透过窗户洒进来，照亮了我蓝色的卧室。"]
+    ]
+  },
+  {
+    "w": "bathroom",
+    "p": "/ˈbæθruːm/",
+    "pos": "n.",
+    "zh": "浴室；洗手间",
+    "e": "🛁",
+    "cat": "family",
+    "grade": 2,
+    "ex": [
+      ["Don't forget to wash your muddy hands in the bathroom before dinner.", "晚饭前别忘了去洗手间把沾满泥巴的小手洗干净。"],
+      ["My little brother likes floating rubber ducks in the bathroom.", "我弟弟喜欢在浴室里玩漂在水上的橡皮小鸭。"]
+    ]
+  },
+  {
+    "w": "hall",
+    "p": "/hɔːl/",
+    "pos": "n.",
+    "zh": "大厅；走廊；门厅",
+    "e": "🏛️",
+    "cat": "family",
+    "grade": 4,
+    "ex": [
+      ["We left our wet rain boots neatly in the front hall.", "我们把湿漉漉的雨靴整齐地摆在了前门厅里。"],
+      ["The music echoed beautifully through the grand concert hall.", "美妙的音乐在宏伟的音乐厅里回荡。"]
+    ]
+  },
+  {
+    "w": "balcony",
+    "p": "/ˈbælkəni/",
+    "pos": "n.",
+    "zh": "阳台",
+    "e": "🪴",
+    "cat": "family",
+    "grade": 5,
+    "ex": [
+      ["Mom grows cherry tomatoes and sweet mint on our sunny balcony.", "妈妈在我们向阳的阳台上种了小番茄和香甜的薄荷。"],
+      ["We stepped onto the balcony to feel the cool evening breeze.", "我们走到阳台上，感受凉爽的晚风。"]
+    ]
+  },
+  {
+    "w": "garage",
+    "p": "/ɡəˈrɑːʒ/",
+    "pos": "n.",
+    "zh": "车库",
+    "e": "🚗",
+    "cat": "family",
+    "grade": 4,
+    "ex": [
+      ["Dad parks the family car and hangs our bicycles inside the garage.", "爸爸把家里的车停在车库里，还把我们的自行车挂在里面。"],
+      ["We painted a wooden birdhouse together in the garage on a rainy day.", "下雨天，我们在车库里一起给一个木制鸟屋涂上了颜色。"]
+    ]
+  },
+  {
+    "w": "yard",
+    "p": "/jɑːrd/",
+    "pos": "n.",
+    "zh": "院子；庭院",
+    "e": "🌳",
+    "cat": "family",
+    "grade": 3,
+    "ex": [
+      ["Autumn leaves blew across the yard like tiny orange boats.", "秋天的落叶像小小的橙色小船一样飘过院子。"],
+      ["Our puppy dug a funny little hole in the corner of the yard.", "我们的小狗在院子角落挖了个搞笑的小坑。"]
+    ]
+  },
+  {
+    "w": "roof",
+    "p": "/ruːf/",
+    "pos": "n.",
+    "zh": "屋顶；房顶",
+    "e": "🏠",
+    "cat": "family",
+    "grade": 3,
+    "ex": [
+      ["Raindrops tapped a gentle drumbeat on the tin roof all night.", "雨滴在铁皮屋顶上轻轻敲了一整晚的鼓点。"],
+      ["A sleepy gray cat stretched out on the warm sunny roof.", "一只犯困的灰猫在晒得暖洋洋的屋顶上伸了个懒腰。"]
+    ]
+  },
+  {
+    "w": "floor",
+    "p": "/flɔːr/",
+    "pos": "n.",
+    "zh": "地板；楼层",
+    "e": "🪵",
+    "cat": "family",
+    "grade": 2,
+    "ex": [
+      ["We spread the giant puzzle pieces all over the wooden floor.", "我们把超大块的拼图铺满了整个木地板。"],
+      ["Our art studio is on the third floor right next to the library.", "我们的美术教室在三楼，就在图书馆隔壁。"]
+    ]
+  },
+  {
+    "w": "wall",
+    "p": "/wɔːl/",
+    "pos": "n.",
+    "zh": "墙；墙壁",
+    "e": "🧱",
+    "cat": "family",
+    "grade": 2,
+    "ex": [
+      ["We taped a big world map onto the wall above my study corner.", "我们在我学习角上方的墙上贴了一张大世界地图。"],
+      ["Green ivy climbed all the way up the old brick garden wall.", "绿色的常春藤一路爬上了古老的红砖花园墙。"]
+    ]
+  },
+  {
+    "w": "door",
+    "p": "/dɔːr/",
+    "pos": "n.",
+    "zh": "门",
+    "e": "🚪",
+    "cat": "family",
+    "grade": 1,
+    "ex": [
+      ["Please knock gently on the door before walking into Grandma's room.", "走进奶奶房间前，请先轻轻敲门。"],
+      ["Our golden retriever wagged his tail right by the front door.", "我们的金毛犬就在前门旁边欢快地摇着尾巴。"]
+    ]
+  },
+  {
+    "w": "window",
+    "p": "/ˈwɪndoʊ/",
+    "pos": "n.",
+    "zh": "窗户",
+    "e": "🪟",
+    "cat": "family",
+    "grade": 1,
+    "ex": [
+      ["Frost painted delicate icy ferns across my bedroom window.", "寒霜在我卧室的窗户上画出了精致的冰晶蕨叶。"],
+      ["Open the window a little so fresh spring air can drift inside.", "把窗户稍微打开一点，让清新的春风吹进来吧。"]
+    ]
+  },
+  {
+    "w": "stair",
+    "p": "/ster/",
+    "pos": "n.",
+    "zh": "楼梯；台阶",
+    "e": "🪜",
+    "cat": "family",
+    "grade": 3,
+    "ex": [
+      ["Walk slowly down the stairs and hold onto the wooden handrail.", "下楼梯时要慢慢走，扶好木扶手。"],
+      ["I counted every single stair from the garden up to our porch.", "我数了从花园一直通到门廊的每一级台阶。"]
+    ]
+  },
+  {
+    "w": "bed",
+    "p": "/bed/",
+    "pos": "n.",
+    "zh": "床",
+    "e": "🛏️",
+    "cat": "family",
+    "grade": 1,
+    "ex": [
+      ["I make my bed every morning right after jumping out of it.", "每天早上一跳下床，我就会把床铺整理好。"],
+      ["Our fluffy cat curled into a warm ball at the foot of my bed.", "我们毛茸茸的小猫蜷成一团暖球睡在我的床尾。"]
+    ]
+  },
+  {
+    "w": "pillow",
+    "p": "/ˈpɪloʊ/",
+    "pos": "n.",
+    "zh": "枕头",
+    "e": "🛌",
+    "cat": "family",
+    "grade": 3,
+    "ex": [
+      ["My star-shaped pillow feels as soft as a summer cloud.", "我的星星形状枕头摸起来像夏天的云朵一样软。"],
+      ["My brother and I laughed during a gentle pillow fight before bed.", "睡前我和哥哥轻轻打了一场枕头仗，笑个不停。"]
+    ]
+  },
+  {
+    "w": "blanket",
+    "p": "/ˈblæŋkɪt/",
+    "pos": "n.",
+    "zh": "毯子；毛毯",
+    "e": "🧶",
+    "cat": "family",
+    "grade": 3,
+    "ex": [
+      ["We wrapped ourselves in a checkered blanket to watch the meteor shower.", "我们裹着格子毛毯一起看流星雨。"],
+      ["On rainy afternoons, I build a cozy fort using chairs and a blanket.", "下雨的下午，我喜欢用椅子和毛毯搭一座温馨的秘密堡垒。"]
+    ]
+  },
+  {
+    "w": "sofa",
+    "p": "/ˈsoʊfə/",
+    "pos": "n.",
+    "zh": "沙发",
+    "e": "🛋️",
+    "cat": "family",
+    "grade": 2,
+    "ex": [
+      ["The whole family snuggled on the big sofa to watch a cartoon movie.", "全家人挤在大沙发上一起看动画电影。"],
+      ["I found my missing marble hiding underneath the blue sofa cushions.", "我在蓝色沙发垫底下找到了不见的玻璃弹珠。"]
+    ]
+  },
+  {
+    "w": "table",
+    "p": "/ˈteɪbl/",
+    "pos": "n.",
+    "zh": "桌子；餐桌",
+    "e": "🪵",
+    "cat": "family",
+    "grade": 1,
+    "ex": [
+      ["Help me set the round table with chopsticks and soup spoons.", "帮我在圆餐桌上摆好筷子和汤勺吧。"],
+      ["A bright yellow vase of daisies stood in the middle of the table.", "桌子正中央摆着一个插满雏菊的亮黄色花瓶。"]
+    ]
+  },
+  {
+    "w": "shelf",
+    "p": "/ʃelf/",
+    "pos": "n.",
+    "zh": "架子；搁板",
+    "e": "📚",
+    "cat": "family",
+    "grade": 3,
+    "ex": [
+      ["I lined up all my dinosaur models neatly on the top shelf.", "我把所有的恐龙模型整整齐齐排在了最上面的架子上。"],
+      ["Mom put the cookie jar on a high shelf so I wouldn't snack before dinner.", "妈妈把饼干罐放到高架子上，免得我饭前偷吃零食。"]
+    ]
+  },
+  {
+    "w": "drawer",
+    "p": "/drɔːr/",
+    "pos": "n.",
+    "zh": "抽屉",
+    "e": "🗄️",
+    "cat": "family",
+    "grade": 4,
+    "ex": [
+      ["Check the second drawer if you are looking for colorful stickers.", "如果你在找彩色贴纸，去看看第二个抽屉吧。"],
+      ["He keeps his treasure box of shiny pebbles in his secret drawer.", "他把装着亮晶晶鹅卵石的百宝箱藏在自己的秘密抽屉里。"]
+    ]
+  },
+  {
+    "w": "closet",
+    "p": "/ˈklɑːzɪt/",
+    "pos": "n.",
+    "zh": "衣橱；壁橱",
+    "e": "🚪",
+    "cat": "family",
+    "grade": 4,
+    "ex": [
+      ["Hang your winter coat inside the closet so it stays clean.", "把你的冬大衣挂进衣橱里，这样才不会弄脏。"],
+      ["My rain jacket and colorful umbrella live in the hallway closet.", "我的雨衣和彩色雨伞都放在走廊壁橱里。"]
+    ]
+  },
+  {
+    "w": "mirror",
+    "p": "/ˈmɪrər/",
+    "pos": "n.",
+    "zh": "镜子",
+    "e": "🪞",
+    "cat": "family",
+    "grade": 3,
+    "ex": [
+      ["I practiced my funny pirate voice in front of the bathroom mirror.", "我对着浴室镜子练习我搞笑的海盗腔。"],
+      ["The calm lake shone like a giant silver mirror at sunrise.", "日出时，平静的湖面像一面巨大的银镜一样闪闪发光。"]
+    ]
+  },
+  {
+    "w": "lamp",
+    "p": "/læmp/",
+    "pos": "n.",
+    "zh": "台灯；灯",
+    "e": "💡",
+    "cat": "family",
+    "grade": 2,
+    "ex": [
+      ["Turn on the warm reading lamp before you start your storybook.", "看故事书之前先把温暖的阅读台灯打开吧。"],
+      ["My moon-shaped bedside lamp glows softly in the dark.", "我床头那盏月亮形状的小台灯在黑暗中发出柔和的光。"]
+    ]
+  },
+  {
+    "w": "curtain",
+    "p": "/ˈkɜːrtn/",
+    "pos": "n.",
+    "zh": "窗帘；幕布",
+    "e": "🪟",
+    "cat": "family",
+    "grade": 4,
+    "ex": [
+      ["A playful summer breeze made the white curtains dance softly.", "调皮的夏风把白色窗帘吹得轻轻起舞。"],
+      ["When the red velvet curtain opened, the puppet show began.", "红色丝绒大幕一拉开，木偶戏就开始了。"]
+    ]
+  },
+  {
+    "w": "carpet",
+    "p": "/ˈkɑːrpɪt/",
+    "pos": "n.",
+    "zh": "地毯",
+    "e": "🧶",
+    "cat": "family",
+    "grade": 4,
+    "ex": [
+      ["We sat cross-legged on the soft carpet and played board games.", "我们盘腿坐在柔软的地毯上玩桌游。"],
+      ["Be careful not to spill grape juice on the cream-colored carpet!", "小心别把葡萄汁洒到米白色的地毯上啦！"]
+    ]
+  },
+  {
+    "w": "broom",
+    "p": "/bruːm/",
+    "pos": "n.",
+    "zh": "扫帚",
+    "e": "🧹",
+    "cat": "family",
+    "grade": 4,
+    "ex": [
+      ["I grabbed the straw broom to sweep up the biscuit crumbs.", "我拿起扫帚把饼干碎屑扫干净。"],
+      ["In the story, a friendly witch zooms across the moon on her broom.", "故事里，一位友善的小女巫骑着扫帚飞过月亮。"]
+    ]
+  },
+  {
+    "w": "soap",
+    "p": "/soʊp/",
+    "pos": "n.",
+    "zh": "肥皂；香皂",
+    "e": "🧼",
+    "cat": "family",
+    "grade": 3,
+    "ex": [
+      ["Rub your hands with bubbly peach soap for twenty seconds.", "用起泡的桃子味香皂搓手二十秒钟吧。"],
+      ["The slippery bar of soap popped right out of my wet hands.", "湿滑的肥皂一下子从我湿漉漉的手里溜了出去。"]
+    ]
+  },
+  {
+    "w": "towel",
+    "p": "/ˈtaʊəl/",
+    "pos": "n.",
+    "zh": "毛巾；浴巾",
+    "e": "🛁",
+    "cat": "family",
+    "grade": 3,
+    "ex": [
+      ["Mom wrapped a fluffy yellow towel around me after swimming class.", "游泳课后，妈妈用一条蓬松的黄色大浴巾把我裹了起来。"],
+      ["Hang your damp towel on the sunny balcony to dry quickly.", "把湿毛巾挂到向阳的阳台上，很快就能晾干。"]
+    ]
+  },
+  {
+    "w": "toothbrush",
+    "p": "/ˈtuːθbrʌʃ/",
+    "pos": "n.",
+    "zh": "牙刷",
+    "e": "🪥",
+    "cat": "family",
+    "grade": 3,
+    "ex": [
+      ["My new green toothbrush has a cute frog handle.", "我的新绿色牙刷上有一个可爱的小青蛙手柄。"],
+      ["Remember to pack your toothbrush and slippers for summer camp.", "参加夏令营别忘了带上你的牙刷和拖鞋。"]
+    ]
+  },
+  {
+    "w": "comb",
+    "p": "/koʊm/",
+    "pos": "n.",
+    "zh": "梳子",
+    "e": "🪮",
+    "cat": "family",
+    "grade": 4,
+    "ex": [
+      ["Grandma gently untangled my curls with a smooth wooden comb.", "奶奶用一把光滑的木梳轻轻梳顺了我的卷发。"],
+      ["After the windy bike ride, I really needed a pocket comb.", "迎风骑完自行车，我真需要一把随身小梳子。"]
+    ]
+  },
+  {
+    "w": "shower",
+    "p": "/ˈʃaʊər/",
+    "pos": "n.",
+    "zh": "淋浴；阵雨",
+    "e": "🚿",
+    "cat": "family",
+    "grade": 4,
+    "ex": [
+      ["A warm shower feels amazing after playing soccer in the mud.", "在泥地里踢完足球，洗个热水淋浴真是太舒服了。"],
+      ["Dad always sings cheerful old songs while taking a shower.", "爸爸每次淋浴时都会唱起欢快的老歌。"]
+    ]
+  },
+  {
+    "w": "key",
+    "p": "/kiː/",
+    "pos": "n.",
+    "zh": "钥匙；关键",
+    "e": "🔑",
+    "cat": "family",
+    "grade": 2,
+    "ex": [
+      ["My house key hangs on a shiny blue whale keychain.", "我家的钥匙挂在一个亮晶晶的蓝鲸钥匙扣上。"],
+      ["Practice and curiosity are the keys to learning any new skill.", "练习和好奇心是学会任何新技能的关键。"]
+    ]
+  },
+  {
+    "w": "lock",
+    "p": "/lɑːk/",
+    "pos": "n.",
+    "zh": "锁；锁头",
+    "e": "🔒",
+    "cat": "family",
+    "grade": 4,
+    "ex": [
+      ["My diary has a tiny heart-shaped lock to keep my stories safe.", "我的日记本上有一把小小的心形锁，保护着我的小秘密。"],
+      ["Dad oiled the squeaky front-door lock so it turned smoothly.", "爸爸给吱呀响的前门锁上了点油，现在转动起来顺滑多了。"]
+    ]
+  },
+  {
+    "w": "candle",
+    "p": "/ˈkændl/",
+    "pos": "n.",
+    "zh": "蜡烛",
+    "e": "🕯️",
+    "cat": "family",
+    "grade": 3,
+    "ex": [
+      ["Make a secret wish before you blow out all eight birthday candles!", "吹灭这八根生日蜡烛前，先偷偷许个愿吧！"],
+      ["When the lights went out during the storm, we lit a vanilla candle.", "暴风雨导致停电时，我们点亮了一支香草蜡烛。"]
+    ]
+  },
+  {
+    "w": "fan",
+    "p": "/fæn/",
+    "pos": "n.",
+    "zh": "电风扇；扇子",
+    "e": "🪭",
+    "cat": "family",
+    "grade": 3,
+    "ex": [
+      ["The electric fan spun quietly and cooled our cozy living room.", "电风扇静静地转着，给我们温馨的客厅送来凉风。"],
+      ["Grandpa painted bamboo leaves on a folding paper fan.", "爷爷在一把折扇上画了翠绿的竹叶。"]
+    ]
+  },
+  {
+    "w": "phone",
+    "p": "/foʊn/",
+    "pos": "n.",
+    "zh": "电话；手机",
+    "e": "📱",
+    "cat": "family",
+    "grade": 2,
+    "ex": [
+      ["I called Grandma on the phone to tell her about my gold star.", "我给奶奶打了个电话，告诉她我得了一颗金星。"],
+      ["Please put away your phone so we can chat happily at dinner.", "请把手机收起来，这样我们吃晚饭时就能开心地聊聊天。"]
+    ]
+  }
+]

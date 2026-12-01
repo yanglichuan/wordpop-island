@@ -1,0 +1,1432 @@
+[
+  {
+    "w": "animal",
+    "p": "/ˈænɪml/",
+    "pos": "n.",
+    "zh": "动物",
+    "e": "🐾",
+    "cat": "animals",
+    "grade": 1,
+    "ex": [
+      ["My favorite animal has black and white fur.", "我最喜欢的动物长着黑白相间的毛。"],
+      ["Many wild animals live together in the green forest.", "许多野生动物一起生活在绿色的森林里。"]
+    ]
+  },
+  {
+    "w": "pet",
+    "p": "/pet/",
+    "pos": "n.",
+    "zh": "宠物",
+    "e": "🐕",
+    "cat": "animals",
+    "grade": 1,
+    "ex": [
+      ["Mia brushes her little pet every Sunday morning.", "米娅每个星期天早上都会给她的小宠物梳毛。"],
+      ["Would you like to keep a quiet pet in your bedroom?", "你想在卧室里养一只安静的宠物吗？"]
+    ]
+  },
+  {
+    "w": "cat",
+    "p": "/kæt/",
+    "pos": "n.",
+    "zh": "猫",
+    "e": "🐱",
+    "cat": "animals",
+    "grade": 1,
+    "ex": [
+      ["Our orange cat loves napping on the warm sofa.", "我们家的橘猫喜欢在暖和的沙发上打盹。"],
+      ["Two friendly cats walked across the quiet garden wall.", "两只友好的猫走过了安静的花园围墙。"]
+    ]
+  },
+  {
+    "w": "dog",
+    "p": "/dɒɡ/",
+    "pos": "n.",
+    "zh": "狗",
+    "e": "🐶",
+    "cat": "animals",
+    "grade": 1,
+    "ex": [
+      ["Grandpa's brown dog waits happily by the front door.", "爷爷的棕色小狗开心地在大门口等着。"],
+      ["The smart dog brought my yellow ball right back to me.", "这只聪明的狗把我的黄球直接叼回给了我。"]
+    ]
+  },
+  {
+    "w": "puppy",
+    "p": "/ˈpʌpi/",
+    "pos": "n.",
+    "zh": "小狗",
+    "e": "🐶",
+    "cat": "animals",
+    "grade": 3,
+    "ex": [
+      ["The playful puppy tried to catch its own fluffy tail.", "这只爱玩的小狗试着去抓自己毛茸茸的尾巴。"],
+      ["Three tiny puppies fell asleep inside a soft cardboard box.", "三只小小狗在一个柔软的纸箱里睡着了。"]
+    ]
+  },
+  {
+    "w": "kitten",
+    "p": "/ˈkɪtn/",
+    "pos": "n.",
+    "zh": "小猫",
+    "e": "🐱",
+    "cat": "animals",
+    "grade": 3,
+    "ex": [
+      ["A curious kitten batted at a rolling ball of red yarn.", "一只好奇的小猫拍打着滚来滚去的红毛线球。"],
+      ["The mother cat licked her sleepy kittens clean after dinner.", "晚饭后，猫妈妈把困倦的小猫们舔得干干净净。"]
+    ]
+  },
+  {
+    "w": "rabbit",
+    "p": "/ˈræbɪt/",
+    "pos": "n.",
+    "zh": "兔子",
+    "e": "🐰",
+    "cat": "animals",
+    "grade": 1,
+    "ex": [
+      ["A snow-white rabbit nibbled on a crunchy orange carrot.", "一只雪白的兔子啃着一根脆脆的橙色胡萝卜。"],
+      ["Rabbits wiggle their pink noses when they smell fresh grass.", "兔子闻到新鲜青草的味道时，会动动它们粉红的小鼻子。"]
+    ]
+  },
+  {
+    "w": "bunny",
+    "p": "/ˈbʌni/",
+    "pos": "n.",
+    "zh": "小兔子",
+    "e": "🐇",
+    "cat": "animals",
+    "grade": 2,
+    "ex": [
+      ["The shy bunny hopped quickly behind a big leafy bush.", "那只害羞的小兔子飞快地跳到了一棵茂密的灌木后面。"],
+      ["Lily drew two smiling bunnies wearing bright blue hats.", "莉莉画了两只戴着亮蓝色帽子的微笑小兔子。"]
+    ]
+  },
+  {
+    "w": "hamster",
+    "p": "/ˈhæmstə/",
+    "pos": "n.",
+    "zh": "仓鼠",
+    "e": "🐹",
+    "cat": "animals",
+    "grade": 3,
+    "ex": [
+      ["My chubby hamster runs on its plastic wheel every night.", "我那只胖乎乎的仓鼠每天晚上都在塑料跑轮上奔跑。"],
+      ["The hamster stuffed five sunflower seeds into its round cheeks.", "仓鼠往圆鼓鼓的腮帮子里塞了五颗葵花籽。"]
+    ]
+  },
+  {
+    "w": "goldfish",
+    "p": "/ˈɡəʊldfɪʃ/",
+    "pos": "n.",
+    "zh": "金鱼",
+    "e": "🐠",
+    "cat": "animals",
+    "grade": 2,
+    "ex": [
+      ["Three shiny goldfish swim in circles inside the glass bowl.", "三条闪闪发光的金鱼在玻璃鱼缸里转圈游泳。"],
+      ["Don't forget to sprinkle a pinch of food for the goldfish.", "别忘了给金鱼撒一点点鱼食哦。"]
+    ]
+  },
+  {
+    "w": "mouse",
+    "p": "/maʊs/",
+    "pos": "n.",
+    "zh": "老鼠",
+    "e": "🐭",
+    "cat": "animals",
+    "grade": 2,
+    "ex": [
+      ["A tiny gray mouse tiptoed past the sleeping farmer.", "一只小小的灰老鼠踮着脚尖溜过了正在睡觉的农夫。"],
+      ["In the storybook, a brave mouse helped a giant lion.", "在故事书里，一只勇敢的小老鼠帮助了一头大狮子。"]
+    ]
+  },
+  {
+    "w": "rat",
+    "p": "/ræt/",
+    "pos": "n.",
+    "zh": "大老鼠",
+    "e": "🐀",
+    "cat": "animals",
+    "grade": 5,
+    "ex": [
+      ["A clever rat found a secret hole under the old barn.", "一只聪明的大老鼠在旧谷仓下面找到了一个秘密洞口。"],
+      ["In the Chinese zodiac, the rat won the very first race.", "在中国十二生肖里，老鼠赢得了第一场比赛的冠军。"]
+    ]
+  },
+  {
+    "w": "cow",
+    "p": "/kaʊ/",
+    "pos": "n.",
+    "zh": "奶牛；母牛",
+    "e": "🐄",
+    "cat": "animals",
+    "grade": 1,
+    "ex": [
+      ["The spotted cow chewed sweet clover in the sunny meadow.", "这头花斑奶牛在阳光明媚的草地上嚼着甜甜的三叶草。"],
+      ["Dairy cows give us fresh milk to drink at breakfast.", "奶牛为我们提供早餐喝的新鲜牛奶。"]
+    ]
+  },
+  {
+    "w": "pig",
+    "p": "/pɪɡ/",
+    "pos": "n.",
+    "zh": "猪",
+    "e": "🐷",
+    "cat": "animals",
+    "grade": 1,
+    "ex": [
+      ["A cheerful pink pig splashed happily in a cool mud puddle.", "一只开心的小粉猪在凉爽的泥坑里欢快地戏水。"],
+      ["Three little pigs built sturdy houses to stay safe.", "三只小猪盖了结实的房子来保护自己。"]
+    ]
+  },
+  {
+    "w": "sheep",
+    "p": "/ʃiːp/",
+    "pos": "n.",
+    "zh": "绵羊",
+    "e": "🐑",
+    "cat": "animals",
+    "grade": 1,
+    "ex": [
+      ["Fluffy white sheep looked like soft clouds on the hillside.", "毛茸茸的白绵羊在山坡上看起来就像一朵朵柔软的云。"],
+      ["Uncle Tom counts twenty sheep before locking the wooden gate.", "汤姆叔叔锁上木门前数了数二十只绵羊。"]
+    ]
+  },
+  {
+    "w": "lamb",
+    "p": "/læm/",
+    "pos": "n.",
+    "zh": "小羊；羔羊",
+    "e": "🐑",
+    "cat": "animals",
+    "grade": 4,
+    "ex": [
+      ["The newborn lamb stayed close beside its gentle mother.", "刚出生的小羊紧紧地待在温柔的妈妈身边。"],
+      ["Little lambs love leaping over small rocks in spring.", "春天里，小羊羔们喜欢跳过小石头。"]
+    ]
+  },
+  {
+    "w": "goat",
+    "p": "/ɡəʊt/",
+    "pos": "n.",
+    "zh": "山羊",
+    "e": "🐐",
+    "cat": "animals",
+    "grade": 2,
+    "ex": [
+      ["That nimble mountain goat climbed straight up the steep cliff.", "那只灵活的山羊笔直地爬上了陡峭的悬崖。"],
+      ["The old white goat shook its funny little beard at us.", "那只老白山羊对着我们摇了摇它有趣的小胡子。"]
+    ]
+  },
+  {
+    "w": "horse",
+    "p": "/hɔːs/",
+    "pos": "n.",
+    "zh": "马",
+    "e": "🐴",
+    "cat": "animals",
+    "grade": 2,
+    "ex": [
+      ["A fast brown horse galloped freely across the wide grassland.", "一匹飞快的棕马在辽阔的草原上自由奔跑。"],
+      ["We gave the gentle horse a crisp red apple from our hands.", "我们亲手喂了这匹温顺的马一个脆甜的红苹果。"]
+    ]
+  },
+  {
+    "w": "pony",
+    "p": "/ˈpəʊni/",
+    "pos": "n.",
+    "zh": "小马",
+    "e": "🐎",
+    "cat": "animals",
+    "grade": 4,
+    "ex": [
+      ["Emma rode a friendly spotted pony around the country fair.", "埃玛在乡村集市上骑了一匹友好的斑点小马。"],
+      ["The little pony trotted over when it heard a cheerful whistle.", "小马听到欢快的口哨声就小跑了过来。"]
+    ]
+  },
+  {
+    "w": "donkey",
+    "p": "/ˈdɒŋki/",
+    "pos": "n.",
+    "zh": "驴",
+    "e": "🫏",
+    "cat": "animals",
+    "grade": 3,
+    "ex": [
+      ["The patient donkey carried two heavy baskets of ripe peaches.", "这头耐心的驴驮着两筐沉甸甸的熟桃子。"],
+      ["Our farm donkey has long gray ears and a loud bray.", "我们农场里的驴长着长长的灰耳朵，叫声很响亮。"]
+    ]
+  },
+  {
+    "w": "duck",
+    "p": "/dʌk/",
+    "pos": "n.",
+    "zh": "鸭子",
+    "e": "🦆",
+    "cat": "animals",
+    "grade": 1,
+    "ex": [
+      ["A yellow duck paddled smoothly across the calm blue pond.", "一只黄鸭子平稳地划过平静的蓝色池塘。"],
+      ["When it began to rain, all the ducks quacked with joy.", "下起雨来时，所有的鸭子都高兴地嘎嘎叫起来。"]
+    ]
+  },
+  {
+    "w": "goose",
+    "p": "/ɡuːs/",
+    "pos": "n.",
+    "zh": "鹅",
+    "e": "🪿",
+    "cat": "animals",
+    "grade": 3,
+    "ex": [
+      ["A proud white goose stretched its long neck beside the lake.", "一只骄傲的大白鹅在湖边伸长了它长长的脖子。"],
+      ["Wild geese fly south in a neat V shape every autumn.", "每年秋天，大雁都会排成整齐的人字形飞往南方。"]
+    ]
+  },
+  {
+    "w": "hen",
+    "p": "/hen/",
+    "pos": "n.",
+    "zh": "母鸡",
+    "e": "🐔",
+    "cat": "animals",
+    "grade": 2,
+    "ex": [
+      ["The plump red hen laid a warm brown egg in the straw.", "这只胖乎乎的红母鸡在稻草里下了一个暖烘烘的褐色鸡蛋。"],
+      ["Several hens scratched the dry soil looking for tasty seeds.", "几只母鸡在干土里刨着，寻找美味的种子。"]
+    ]
+  },
+  {
+    "w": "rooster",
+    "p": "/ˈruːstə/",
+    "pos": "n.",
+    "zh": "公鸡",
+    "e": "🐓",
+    "cat": "animals",
+    "grade": 3,
+    "ex": [
+      ["The colorful rooster wakes the whole village up at sunrise.", "这只色彩斑斓的大公鸡在日出时叫醒了整个村庄。"],
+      ["A proud rooster perched on the wooden fence and crowed loudly.", "一只神气的大公鸡站在木栅栏上高声打鸣。"]
+    ]
+  },
+  {
+    "w": "chick",
+    "p": "/tʃɪk/",
+    "pos": "n.",
+    "zh": "小鸡；雏鸟",
+    "e": "🐥",
+    "cat": "animals",
+    "grade": 2,
+    "ex": [
+      ["Six fluffy yellow chicks followed their mother across the yard.", "六只毛茸茸的小黄鸡跟着妈妈走过院子。"],
+      ["A tiny chick cracked open its shell and peeped softly.", "一只小小鸡啄破蛋壳，轻轻地叽叽叫了起来。"]
+    ]
+  },
+  {
+    "w": "turkey",
+    "p": "/ˈtɜːki/",
+    "pos": "n.",
+    "zh": "火鸡",
+    "e": "🦃",
+    "cat": "animals",
+    "grade": 4,
+    "ex": [
+      ["The big farm turkey fanned out its wide brown tail.", "农场里的大火鸡像扇子一样展开了它宽大的棕色尾巴。"],
+      ["We laughed when the curious turkey gobbled at our red shoes.", "当那只好奇的火鸡对着我们的红鞋子咯咯叫时，我们都笑了。"]
+    ]
+  },
+  {
+    "w": "cage",
+    "p": "/keɪdʒ/",
+    "pos": "n.",
+    "zh": "笼子",
+    "e": "🪹",
+    "cat": "animals",
+    "grade": 3,
+    "ex": [
+      ["Please clean the hamster's cage and give it fresh water.", "请把仓鼠的笼子打扫干净，再给它换上新鲜的水。"],
+      ["The clever parrot learned how to open its own cage door.", "那只聪明的鹦鹉学会了自己打开笼子门。"]
+    ]
+  },
+  {
+    "w": "bird",
+    "p": "/bɜːd/",
+    "pos": "n.",
+    "zh": "鸟",
+    "e": "🐦",
+    "cat": "animals",
+    "grade": 1,
+    "ex": [
+      ["A cheerful little bird sang outside my window at dawn.", "黎明时分，一只欢快的小鸟在我的窗外唱歌。"],
+      ["Colorful birds fluttered from branch to branch in the park.", "五颜六色的小鸟在公园的树枝间飞来飞去。"]
+    ]
+  },
+  {
+    "w": "eagle",
+    "p": "/ˈiːɡl/",
+    "pos": "n.",
+    "zh": "鹰；雕",
+    "e": "🦅",
+    "cat": "animals",
+    "grade": 4,
+    "ex": [
+      ["A golden eagle soared high above the snowy mountain peaks.", "一只金雕高高地翱翔在白雪皑皑的山峰上空。"],
+      ["Eagles have sharp eyes that can spot prey from far away.", "老鹰有着敏锐的眼睛，老远就能发现猎物。"]
+    ]
+  },
+  {
+    "w": "owl",
+    "p": "/aʊl/",
+    "pos": "n.",
+    "zh": "猫头鹰",
+    "e": "🦉",
+    "cat": "animals",
+    "grade": 3,
+    "ex": [
+      ["The wise owl opened its big round eyes when night fell.", "夜幕降临时，这只聪明的猫头鹰睁开了又大又圆的眼睛。"],
+      ["We heard an owl hooting softly from the tall pine tree.", "我们听见一只猫头鹰在高高的松树上轻声咕咕叫。"]
+    ]
+  },
+  {
+    "w": "parrot",
+    "p": "/ˈpærət/",
+    "pos": "n.",
+    "zh": "鹦鹉",
+    "e": "🦜",
+    "cat": "animals",
+    "grade": 3,
+    "ex": [
+      ["Our green parrot greets every guest with a loud hello.", "我们的绿鹦鹉会对每位客人大声说“你好”。"],
+      ["Two bright parrots shared a sweet slice of ripe mango.", "两只鲜艳的鹦鹉分吃了一片甜甜的熟芒果。"]
+    ]
+  },
+  {
+    "w": "penguin",
+    "p": "/ˈpeŋɡwɪn/",
+    "pos": "n.",
+    "zh": "企鹅",
+    "e": "🐧",
+    "cat": "animals",
+    "grade": 3,
+    "ex": [
+      ["The silly penguin slid down the icy hill on its belly.", "这只呆萌的企鹅用肚皮从结冰的小山坡上滑了下来。"],
+      ["Penguins cannot fly in the sky, yet they swim like rockets.", "企鹅不能在天上飞，但它们游起泳来像火箭一样快。"]
+    ]
+  },
+  {
+    "w": "swan",
+    "p": "/swɒn/",
+    "pos": "n.",
+    "zh": "天鹅",
+    "e": "🦢",
+    "cat": "animals",
+    "grade": 3,
+    "ex": [
+      ["A graceful white swan glided silently over the glassy lake.", "一只优雅的白天鹅静静地滑过明镜般的湖面。"],
+      ["In the fairy tale, the ugly duckling grew into a lovely swan.", "在童话故事里，丑小鸭长成了一只美丽的天鹅。"]
+    ]
+  },
+  {
+    "w": "pigeon",
+    "p": "/ˈpɪdʒɪn/",
+    "pos": "n.",
+    "zh": "鸽子",
+    "e": "🕊️",
+    "cat": "animals",
+    "grade": 4,
+    "ex": [
+      ["Dozens of friendly pigeons gathered in the sunny town square.", "几十只友好的鸽子聚集在阳光明媚的城市广场上。"],
+      ["Long ago, trained pigeons carried important letters across the sky.", "很久以前，受过训练的鸽子会飞越天空传递重要信件。"]
+    ]
+  },
+  {
+    "w": "crow",
+    "p": "/krəʊ/",
+    "pos": "n.",
+    "zh": "乌鸦",
+    "e": "🐦",
+    "cat": "animals",
+    "grade": 4,
+    "ex": [
+      ["The clever crow dropped pebbles into the pitcher to reach the water.", "聪明的乌鸦把小石子丢进水罐里，才喝到了水。"],
+      ["A shiny black crow sat on the rooftop watching the street.", "一只乌黑发亮的乌鸦停在屋顶上望着街道。"]
+    ]
+  },
+  {
+    "w": "sparrow",
+    "p": "/ˈspærəʊ/",
+    "pos": "n.",
+    "zh": "麻雀",
+    "e": "🐦",
+    "cat": "animals",
+    "grade": 5,
+    "ex": [
+      ["Two tiny brown sparrows hopped around picking up bread crumbs.", "两只小小的棕色麻雀蹦蹦跳跳地啄着面包屑。"],
+      ["Every morning, lively sparrows chirp happily in our courtyard tree.", "每天早上，活泼的麻雀都在我们院子里的树上欢快地叽喳叫。"]
+    ]
+  },
+  {
+    "w": "peacock",
+    "p": "/ˈpiːkɒk/",
+    "pos": "n.",
+    "zh": "孔雀",
+    "e": "🦚",
+    "cat": "animals",
+    "grade": 4,
+    "ex": [
+      ["The peacock opened its shimmering tail like a giant green fan.", "孔雀展开了闪闪发光的尾巴，像一把巨大的绿扇子。"],
+      ["Everyone cheered when the peacock began to dance on the lawn.", "孔雀在草坪上跳起舞来时，大家都欢呼起来。"]
+    ]
+  },
+  {
+    "w": "ostrich",
+    "p": "/ˈɒstrɪtʃ/",
+    "pos": "n.",
+    "zh": "鸵鸟",
+    "e": "🐦",
+    "cat": "animals",
+    "grade": 6,
+    "ex": [
+      ["An ostrich is the biggest bird in the world and runs super fast.", "鸵鸟是世界上最大的鸟，而且跑得超级快。"],
+      ["We were amazed by how huge the ostrich egg looked.", "看到鸵鸟蛋那么大，我们全都惊呆了。"]
+    ]
+  },
+  {
+    "w": "flamingo",
+    "p": "/fləˈmɪŋɡəʊ/",
+    "pos": "n.",
+    "zh": "火烈鸟",
+    "e": "🦩",
+    "cat": "animals",
+    "grade": 6,
+    "ex": [
+      ["The tall pink flamingo balanced neatly on just one skinny leg.", "这只高高的粉红火烈鸟仅凭一条细腿就稳稳地站着。"],
+      ["A flock of flamingos stood together in the shallow blue water.", "一群火烈鸟一起站在浅浅的蓝色水域里。"]
+    ]
+  },
+  {
+    "w": "swallow",
+    "p": "/ˈswɒləʊ/",
+    "pos": "n.",
+    "zh": "燕子",
+    "e": "🐦",
+    "cat": "animals",
+    "grade": 5,
+    "ex": [
+      ["When swallows return in spring, warm sunny days are near.", "当燕子在春天飞回来时，温暖晴朗的日子就快到了。"],
+      ["A swift swallow built a cozy mud home under our roof.", "一只敏捷的燕子在我们家屋檐下筑了一个温馨的泥窝。"]
+    ]
+  },
+  {
+    "w": "lion",
+    "p": "/ˈlaɪən/",
+    "pos": "n.",
+    "zh": "狮子",
+    "e": "🦁",
+    "cat": "animals",
+    "grade": 1,
+    "ex": [
+      ["The mighty lion let out a deep roar across the plains.", "威武的狮子在平原上发出了一声低沉的吼叫。"],
+      ["Two playful lion cubs wrestled in the golden afternoon grass.", "两只爱玩的小狮子在金色的午后草丛里打闹。"]
+    ]
+  },
+  {
+    "w": "tiger",
+    "p": "/ˈtaɪɡə/",
+    "pos": "n.",
+    "zh": "老虎",
+    "e": "🐯",
+    "cat": "animals",
+    "grade": 1,
+    "ex": [
+      ["The orange tiger moved silently through the tall bamboo forest.", "这只橘色的大老虎悄无声息地穿过高高的竹林。"],
+      ["Every single tiger has its own special pattern of dark stripes.", "每一只老虎都有自己独一无二的黑条纹图案。"]
+    ]
+  },
+  {
+    "w": "bear",
+    "p": "/beə/",
+    "pos": "n.",
+    "zh": "熊",
+    "e": "🐻",
+    "cat": "animals",
+    "grade": 1,
+    "ex": [
+      ["A big brown bear caught a splashy snack in the rushing river.", "一只大棕熊在湍急的河水里抓到了溅起水花的美味。"],
+      ["Polar bears have thick white coats to keep warm on snow.", "北极熊穿着厚厚的白毛大衣，在雪地上也能保暖。"]
+    ]
+  },
+  {
+    "w": "panda",
+    "p": "/ˈpændə/",
+    "pos": "n.",
+    "zh": "大熊猫",
+    "e": "🐼",
+    "cat": "animals",
+    "grade": 1,
+    "ex": [
+      ["The chubby giant panda munched happily on fresh green bamboo.", "这只圆滚滚的大熊猫开心地嚼着新鲜的绿竹子。"],
+      ["Baby pandas love tumbling down grassy hills like soft balls.", "熊猫宝宝喜欢像柔软的小球一样从草坡上滚下来。"]
+    ]
+  },
+  {
+    "w": "elephant",
+    "p": "/ˈelɪfənt/",
+    "pos": "n.",
+    "zh": "大象",
+    "e": "🐘",
+    "cat": "animals",
+    "grade": 2,
+    "ex": [
+      ["The gentle elephant sprayed cool water over its dusty back.", "温顺的大象往自己满是灰尘的背上喷洒凉爽的水。"],
+      ["An elephant uses its long trunk to pick leaves from high trees.", "大象用它长长的鼻子从高高的树上摘树叶。"]
+    ]
+  },
+  {
+    "w": "giraffe",
+    "p": "/dʒəˈrɑːf/",
+    "pos": "n.",
+    "zh": "长颈鹿",
+    "e": "🦒",
+    "cat": "animals",
+    "grade": 2,
+    "ex": [
+      ["The tall giraffe stretched up to nibble tender treetop leaves.", "高大的长颈鹿伸长脖子去啃树梢上嫩绿的叶子。"],
+      ["With its long spotted legs, a giraffe can stride very quickly.", "凭着长长的斑点腿，长颈鹿能大步走得很快。"]
+    ]
+  },
+  {
+    "w": "zebra",
+    "p": "/ˈzebrə/",
+    "pos": "n.",
+    "zh": "斑马",
+    "e": "🦓",
+    "cat": "animals",
+    "grade": 2,
+    "ex": [
+      ["A herd of zebras raced together across the dusty savanna.", "一群斑马一起奔跑着穿过尘土飞扬的大草原。"],
+      ["Why do zebras wear neat black-and-white stripes all over?", "为什么斑马全身都穿着整齐的黑白条纹呢？"]
+    ]
+  },
+  {
+    "w": "monkey",
+    "p": "/ˈmʌŋki/",
+    "pos": "n.",
+    "zh": "猴子",
+    "e": "🐒",
+    "cat": "animals",
+    "grade": 1,
+    "ex": [
+      ["A cheeky monkey swung from vine to vine holding a banana.", "一只调皮的猴子拿着一根香蕉在藤蔓间荡来荡去。"],
+      ["The little monkeys made funny faces and made all the kids giggle.", "小猴子们做着鬼脸，把孩子们全逗乐了。"]
+    ]
+  },
+  {
+    "w": "gorilla",
+    "p": "/ɡəˈrɪlə/",
+    "pos": "n.",
+    "zh": "大猩猩",
+    "e": "🦍",
+    "cat": "animals",
+    "grade": 4,
+    "ex": [
+      ["The strong gorilla drummed its wide chest in the misty jungle.", "强壮的大猩猩在薄雾笼罩的丛林里拍打着宽阔的胸膛。"],
+      ["A mother gorilla cradled her tiny baby carefully in her arms.", "大猩猩妈妈小心翼翼地把小宝宝抱在怀里。"]
+    ]
+  },
+  {
+    "w": "fox",
+    "p": "/fɒks/",
+    "pos": "n.",
+    "zh": "狐狸",
+    "e": "🦊",
+    "cat": "animals",
+    "grade": 2,
+    "ex": [
+      ["A red fox with a bushy tail darted into the autumn woods.", "一只长着蓬松大尾巴的红狐狸一溜烟钻进了秋天的树林。"],
+      ["Foxes are famous in old fables for their clever tricks.", "在古老的寓言故事里，狐狸以机灵的点子闻名。"]
+    ]
+  },
+  {
+    "w": "wolf",
+    "p": "/wʊlf/",
+    "pos": "n.",
+    "zh": "狼",
+    "e": "🐺",
+    "cat": "animals",
+    "grade": 2,
+    "ex": [
+      ["A gray wolf howled at the bright full moon from the hilltop.", "一匹灰狼站在山顶上对着明亮的满月嗥叫。"],
+      ["Wolves travel and hunt together in loyal family packs.", "狼群会以团结的家族群体一起迁徙和狩猎。"]
+    ]
+  },
+  {
+    "w": "deer",
+    "p": "/dɪə/",
+    "pos": "n.",
+    "zh": "鹿",
+    "e": "🦌",
+    "cat": "animals",
+    "grade": 2,
+    "ex": [
+      ["A gentle deer drank quietly from the sparkling forest stream.", "一只温顺的小鹿静静地喝着闪亮的森林溪水。"],
+      ["Three spotted deer froze when they heard our footsteps on the leaves.", "听到我们踩在落叶上的脚步声，三只梅花鹿一下子定住了。"]
+    ]
+  },
+  {
+    "w": "kangaroo",
+    "p": "/ˌkæŋɡəˈruː/",
+    "pos": "n.",
+    "zh": "袋鼠",
+    "e": "🦘",
+    "cat": "animals",
+    "grade": 3,
+    "ex": [
+      ["The baby kangaroo peeked curiously out of its mother's warm pouch.", "小袋鼠好奇地从妈妈温暖的育儿袋里探出头来。"],
+      ["Kangaroos in Australia can leap several meters in one giant bounce.", "澳大利亚的袋鼠一大跳就能跃出好几米远。"]
+    ]
+  },
+  {
+    "w": "koala",
+    "p": "/kəʊˈɑːlə/",
+    "pos": "n.",
+    "zh": "考拉；树袋熊",
+    "e": "🐨",
+    "cat": "animals",
+    "grade": 3,
+    "ex": [
+      ["The sleepy koala hugged a cool tree trunk for almost twenty hours.", "这只爱睡觉的考拉抱着凉爽的树干睡了快二十个小时。"],
+      ["Koalas have fuzzy round ears and love munching eucalyptus leaves.", "考拉长着毛茸茸的圆耳朵，最爱嚼桉树叶。"]
+    ]
+  },
+  {
+    "w": "camel",
+    "p": "/ˈkæml/",
+    "pos": "n.",
+    "zh": "骆驼",
+    "e": "🐪",
+    "cat": "animals",
+    "grade": 4,
+    "ex": [
+      ["A sturdy camel walked steadily across the hot golden desert.", "一头结实的骆驼稳稳地走过炎热的金色沙漠。"],
+      ["Camels have long eyelashes that keep blowing sand out of their eyes.", "骆驼长着长长的睫毛，可以挡住吹进眼睛里的沙子。"]
+    ]
+  },
+  {
+    "w": "hippo",
+    "p": "/ˈhɪpəʊ/",
+    "pos": "n.",
+    "zh": "河马",
+    "e": "🦛",
+    "cat": "animals",
+    "grade": 3,
+    "ex": [
+      ["The huge hippo opened its wide mouth for a giant yawn.", "这头大河马张开宽宽的大嘴，打了个大大的哈欠。"],
+      ["Hippos love soaking in muddy rivers all afternoon to stay cool.", "河马喜欢整个下午都泡在泥河里乘凉。"]
+    ]
+  },
+  {
+    "w": "rhino",
+    "p": "/ˈraɪnəʊ/",
+    "pos": "n.",
+    "zh": "犀牛",
+    "e": "🦏",
+    "cat": "animals",
+    "grade": 4,
+    "ex": [
+      ["The heavy rhino has thick gray skin that looks like armor.", "沉重的犀牛长着厚厚的灰皮肤，看起来像铠甲一样。"],
+      ["People around the world are working hard to protect rare rhinos.", "全世界的人们都在努力保护珍稀的犀牛。"]
+    ]
+  },
+  {
+    "w": "leopard",
+    "p": "/ˈlepəd/",
+    "pos": "n.",
+    "zh": "豹子",
+    "e": "🐆",
+    "cat": "animals",
+    "grade": 6,
+    "ex": [
+      ["A spotted leopard rested lazily on a high wooden branch.", "一只花豹懒洋洋地趴在高高的树枝上休息。"],
+      ["Leopards are wonderful climbers and can hide well in the shadows.", "豹子是出色的爬树高手，很擅长藏在阴影里。"]
+    ]
+  },
+  {
+    "w": "cheetah",
+    "p": "/ˈtʃiːtə/",
+    "pos": "n.",
+    "zh": "猎豹",
+    "e": "🐆",
+    "cat": "animals",
+    "grade": 6,
+    "ex": [
+      ["The slim cheetah is the fastest runner on dry land.", "身材修长的猎豹是陆地上跑得最快的奔跑健将。"],
+      ["A cheetah sprinted like lightning across the open green field.", "一只猎豹像闪电一样冲过了开阔的绿草地。"]
+    ]
+  },
+  {
+    "w": "squirrel",
+    "p": "/ˈskwɪrəl/",
+    "pos": "n.",
+    "zh": "松鼠",
+    "e": "🐿️",
+    "cat": "animals",
+    "grade": 3,
+    "ex": [
+      ["A busy squirrel hid sweet acorns under the oak tree for winter.", "一只忙碌的小松鼠在橡树下藏起甜甜的橡果过冬。"],
+      ["The nimble squirrel scampered straight up the rough bark.", "这只敏捷的松鼠顺着粗糙的树皮直往上窜。"]
+    ]
+  },
+  {
+    "w": "hedgehog",
+    "p": "/ˈhedʒhɒɡ/",
+    "pos": "n.",
+    "zh": "刺猬",
+    "e": "🦔",
+    "cat": "animals",
+    "grade": 6,
+    "ex": [
+      ["When scared, the tiny hedgehog curls into a spiky round ball.", "受到惊吓时，小刺猬会蜷成一个带刺的圆球。"],
+      ["A friendly hedgehog waddled across the garden path after dusk.", "黄昏后，一只可爱的小刺猬摇摇摆摆地走过花园小路。"]
+    ]
+  },
+  {
+    "w": "bat",
+    "p": "/bæt/",
+    "pos": "n.",
+    "zh": "蝙蝠",
+    "e": "🦇",
+    "cat": "animals",
+    "grade": 4,
+    "ex": [
+      ["Bats hang upside down inside dark caves during the bright daytime.", "蝙蝠白天会倒挂在漆黑的洞穴里睡觉。"],
+      ["A hungry little bat swooped through the starry evening sky.", "一只饥饿的小蝙蝠在繁星点点的夜空中俯冲而过。"]
+    ]
+  },
+  {
+    "w": "otter",
+    "p": "/ˈɒtə/",
+    "pos": "n.",
+    "zh": "水獭",
+    "e": "🦦",
+    "cat": "animals",
+    "grade": 6,
+    "ex": [
+      ["Two sea otters held paws so they would not drift apart.", "两只海獭牵着小爪子，免得被水流冲散。"],
+      ["The playful otter floated on its back cracking a clam open.", "爱玩的水獭仰面漂在水上敲开了一只蛤蜊。"]
+    ]
+  },
+  {
+    "w": "zoo",
+    "p": "/zuː/",
+    "pos": "n.",
+    "zh": "动物园",
+    "e": "🦓",
+    "cat": "animals",
+    "grade": 1,
+    "ex": [
+      ["Our whole class took a yellow bus to the city zoo.", "我们全班坐着黄色大巴去了市动物园。"],
+      ["Remember not to throw snacks into the zoo enclosures.", "记住不要往动物园的围栏里扔零食哦。"]
+    ]
+  },
+  {
+    "w": "seal",
+    "p": "/siːl/",
+    "pos": "n.",
+    "zh": "海豹",
+    "e": "🦭",
+    "cat": "animals",
+    "grade": 4,
+    "ex": [
+      ["The cheerful seal clapped its flippers and balanced a beach ball.", "这只欢快的海豹拍着鳍状肢，顶稳了一个沙滩球。"],
+      ["Several sleepy seals sunbathed on the smooth seaside rocks.", "几只犯困的海豹在光滑的海边岩石上晒太阳。"]
+    ]
+  },
+  {
+    "w": "whale",
+    "p": "/weɪl/",
+    "pos": "n.",
+    "zh": "鲸鱼",
+    "e": "🐋",
+    "cat": "animals",
+    "grade": 2,
+    "ex": [
+      ["A giant blue whale spouted a tall fountain into the salty air.", "一头巨大的蓝鲸向咸咸的空气中喷出了一道高高的水柱。"],
+      ["Humpback whales sing mysterious songs deep beneath the ocean waves.", "座头鲸在深邃的海浪之下唱着神秘的歌。"]
+    ]
+  },
+  {
+    "w": "dolphin",
+    "p": "/ˈdɒlfɪn/",
+    "pos": "n.",
+    "zh": "海豚",
+    "e": "🐬",
+    "cat": "animals",
+    "grade": 3,
+    "ex": [
+      ["Three silver dolphins leaped gracefully beside our sailing boat.", "三条银色海豚在我们的帆船旁边优雅地跃出水面。"],
+      ["Dolphins are clever sea mammals that talk using clicks and whistles.", "海豚是聪明的海洋哺乳动物，用咔嗒声和口哨声交流。"]
+    ]
+  },
+  {
+    "w": "shark",
+    "p": "/ʃɑːk/",
+    "pos": "n.",
+    "zh": "鲨鱼",
+    "e": "🦈",
+    "cat": "animals",
+    "grade": 2,
+    "ex": [
+      ["A sleek gray shark glided quietly past the coral reef.", "一条光滑的灰鲨鱼静静地游过了珊瑚礁。"],
+      ["Did you know sharks can grow hundreds of new teeth in a lifetime?", "你知道鲨鱼一生中可以长出几百颗新牙齿吗？"]
+    ]
+  },
+  {
+    "w": "clownfish",
+    "p": "/ˈklaʊnfɪʃ/",
+    "pos": "n.",
+    "zh": "小丑鱼",
+    "e": "🐠",
+    "cat": "animals",
+    "grade": 5,
+    "ex": [
+      ["A bright orange clownfish darted safely among the swaying sea anemones.", "一条亮橙色的小丑鱼安全地钻进了摇曳的海葵丛中。"],
+      ["Ben painted a cheerful clownfish with neat white stripes in art class.", "本在美术课上画了一条带整齐白条纹的欢快小丑鱼。"]
+    ]
+  },
+  {
+    "w": "octopus",
+    "p": "/ˈɒktəpəs/",
+    "pos": "n.",
+    "zh": "章鱼",
+    "e": "🐙",
+    "cat": "animals",
+    "grade": 4,
+    "ex": [
+      ["The clever octopus used its eight bendy arms to open a jar.", "这只聪明的章鱼用八条灵活的触手拧开了一个罐子。"],
+      ["An octopus can change its skin color in a blink to hide.", "章鱼一眨眼就能改变肤色来躲藏起来。"]
+    ]
+  },
+  {
+    "w": "crab",
+    "p": "/kræb/",
+    "pos": "n.",
+    "zh": "螃蟹",
+    "e": "🦀",
+    "cat": "animals",
+    "grade": 3,
+    "ex": [
+      ["A tiny red crab scuttled sideways across the wet sandy beach.", "一只小红螃蟹横着爬过了湿润的沙滩。"],
+      ["Watch your toes around that feisty crab with its snappy pincers!", "小心你的脚趾，别碰着那只挥着大钳子的调皮螃蟹！"]
+    ]
+  },
+  {
+    "w": "lobster",
+    "p": "/ˈlɒbstə/",
+    "pos": "n.",
+    "zh": "龙虾",
+    "e": "🦞",
+    "cat": "animals",
+    "grade": 5,
+    "ex": [
+      ["A big lobster crawled slowly along the rocky ocean floor.", "一只大龙虾沿着多岩石的海底慢慢爬行。"],
+      ["At the aquarium, we saw a rare blue lobster with long feelers.", "在水族馆里，我们看到了一只长着长触须的罕见蓝龙虾。"]
+    ]
+  },
+  {
+    "w": "shrimp",
+    "p": "/ʃrɪmp/",
+    "pos": "n.",
+    "zh": "小虾",
+    "e": "🦐",
+    "cat": "animals",
+    "grade": 5,
+    "ex": [
+      ["Tiny clear shrimp swam busily through the green seaweed.", "小小透明的虾在绿色的海草间忙碌地游来游去。"],
+      ["Cleaner shrimp help bigger sea creatures stay spotless and healthy.", "清洁虾会帮更大的海洋生物保持干净和健康。"]
+    ]
+  },
+  {
+    "w": "jellyfish",
+    "p": "/ˈdʒelifɪʃ/",
+    "pos": "n.",
+    "zh": "水母",
+    "e": "🪼",
+    "cat": "animals",
+    "grade": 4,
+    "ex": [
+      ["A glowing pink jellyfish drifted softly like an underwater umbrella.", "一只发着微光的粉红水母像一把水下小伞一样轻柔地飘荡。"],
+      ["Swimmers should stay away from jellyfish because their tentacles sting.", "游泳的人应该离水母远一点，因为它们的触手会蜇人。"]
+    ]
+  },
+  {
+    "w": "starfish",
+    "p": "/ˈstɑːfɪʃ/",
+    "pos": "n.",
+    "zh": "海星",
+    "e": "⭐",
+    "cat": "animals",
+    "grade": 4,
+    "ex": [
+      ["We spotted an orange starfish resting in a clear tide pool.", "我们在清澈的潮池里发现了一只休息的橙色海星。"],
+      ["Most starfish have five arms shaped just like a shining star.", "大多数海星都有五条腕足，形状就像一颗闪亮的星星。"]
+    ]
+  },
+  {
+    "w": "turtle",
+    "p": "/ˈtɜːtl/",
+    "pos": "n.",
+    "zh": "海龟；乌龟",
+    "e": "🐢",
+    "cat": "animals",
+    "grade": 2,
+    "ex": [
+      ["A green sea turtle swam gracefully toward the sunny coral reef.", "一只绿海龟优雅地游向阳光照耀的珊瑚礁。"],
+      ["Newly hatched baby turtles hurried down the moonlit sand to the sea.", "刚孵出来的小海龟沿着月光下的沙滩匆匆爬向大海。"]
+    ]
+  },
+  {
+    "w": "tortoise",
+    "p": "/ˈtɔːtəs/",
+    "pos": "n.",
+    "zh": "陆龟",
+    "e": "🐢",
+    "cat": "animals",
+    "grade": 6,
+    "ex": [
+      ["The steady tortoise kept walking and finally beat the bragging hare.", "稳重的陆龟一直向前走，最后赢了爱吹牛的野兔。"],
+      ["A giant tortoise can live peacefully for more than a hundred years.", "一只巨型陆龟可以平静地活一百多年。"]
+    ]
+  },
+  {
+    "w": "frog",
+    "p": "/frɒɡ/",
+    "pos": "n.",
+    "zh": "青蛙",
+    "e": "🐸",
+    "cat": "animals",
+    "grade": 1,
+    "ex": [
+      ["A bright green frog sat on a round lily pad and croaked.", "一只翠绿的小青蛙蹲在圆圆的荷叶上呱呱叫。"],
+      ["With one big splash, the frog jumped straight into the cool pond.", "扑通一声溅起大水花，青蛙一头跳进了凉爽的池塘。"]
+    ]
+  },
+  {
+    "w": "toad",
+    "p": "/təʊd/",
+    "pos": "n.",
+    "zh": "蟾蜍；癞蛤蟆",
+    "e": "🐸",
+    "cat": "animals",
+    "grade": 5,
+    "ex": [
+      ["A bumpy brown toad hid under a cool stone beside the flowerbed.", "一只疙疙瘩瘩的棕蟾蜍藏在花坛边一块凉爽的石头下。"],
+      ["Toads help gardeners by eating lots of hungry garden bugs.", "蟾蜍会吃掉很多贪吃的花园害虫，是园丁的好帮手。"]
+    ]
+  },
+  {
+    "w": "snake",
+    "p": "/sneɪk/",
+    "pos": "n.",
+    "zh": "蛇",
+    "e": "🐍",
+    "cat": "animals",
+    "grade": 2,
+    "ex": [
+      ["A thin green snake slithered quietly through the tall wet grass.", "一条细细的绿蛇悄无声息地滑过又高又湿的草丛。"],
+      ["Snakes have no legs at all, yet they move surprisingly fast.", "蛇一条腿也没有，但它们移动起来快得惊人。"]
+    ]
+  },
+  {
+    "w": "lizard",
+    "p": "/ˈlɪzəd/",
+    "pos": "n.",
+    "zh": "蜥蜴",
+    "e": "🦎",
+    "cat": "animals",
+    "grade": 5,
+    "ex": [
+      ["A little blue-tailed lizard warmed itself on a sunny brick wall.", "一只蓝尾巴的小蜥蜴在晒满阳光的砖墙上取暖。"],
+      ["Some clever lizards can drop their tails to escape danger.", "有些聪明的蜥蜴遇到危险时会断掉尾巴来逃生。"]
+    ]
+  },
+  {
+    "w": "crocodile",
+    "p": "/ˈkrɒkədaɪl/",
+    "pos": "n.",
+    "zh": "鳄鱼",
+    "e": "🐊",
+    "cat": "animals",
+    "grade": 4,
+    "ex": [
+      ["The sleepy crocodile looked just like a floating log in the river.", "这只打盹的鳄鱼在河里看起来简直像一根漂浮的木头。"],
+      ["A crocodile has strong jaws and rows of sharp white teeth.", "鳄鱼有着强有力的下巴和一排排锋利的白牙齿。"]
+    ]
+  },
+  {
+    "w": "dinosaur",
+    "p": "/ˈdaɪnəsɔː/",
+    "pos": "n.",
+    "zh": "恐龙",
+    "e": "🦕",
+    "cat": "animals",
+    "grade": 4,
+    "ex": [
+      ["We saw a gigantic dinosaur skeleton at the science museum today.", "今天我们在科学博物馆看到了一具巨大的恐龙骨架。"],
+      ["Millions of years ago, dinosaurs roamed across lush ancient forests.", "数百万年前，恐龙在茂密的远古森林中漫步。"]
+    ]
+  },
+  {
+    "w": "dragon",
+    "p": "/ˈdræɡən/",
+    "pos": "n.",
+    "zh": "龙",
+    "e": "🐉",
+    "cat": "animals",
+    "grade": 4,
+    "ex": [
+      ["A long golden dragon danced down the street during Spring Festival.", "春节期间，一条长长的金龙沿着街道欢快地舞动。"],
+      ["In Leo's bedtime story, a kind dragon guarded a mountain of books.", "在利奥的睡前故事里，一条善良的龙守护着一座书山。"]
+    ]
+  },
+  {
+    "w": "butterfly",
+    "p": "/ˈbʌtəflaɪ/",
+    "pos": "n.",
+    "zh": "蝴蝶",
+    "e": "🦋",
+    "cat": "animals",
+    "grade": 2,
+    "ex": [
+      ["A dazzling blue butterfly landed gently on a blooming yellow daisy.", "一只耀眼的蓝蝴蝶轻轻落在一朵盛开的黄雏菊上。"],
+      ["Colorful butterflies fluttered lazily above grandma's fragrant rose garden.", "五彩缤纷的蝴蝶在奶奶芬芳的玫瑰园上空悠闲地飞舞。"]
+    ]
+  },
+  {
+    "w": "bee",
+    "p": "/biː/",
+    "pos": "n.",
+    "zh": "蜜蜂",
+    "e": "🐝",
+    "cat": "animals",
+    "grade": 1,
+    "ex": [
+      ["A busy little bee hummed softly while gathering sweet nectar.", "一只勤劳的小蜜蜂一边采着甜甜的花蜜，一边轻声嗡嗡响。"],
+      ["Bees work together inside their hive to make golden honey.", "蜜蜂在蜂巢里齐心协力，酿造出金黄色的蜂蜜。"]
+    ]
+  },
+  {
+    "w": "ant",
+    "p": "/ænt/",
+    "pos": "n.",
+    "zh": "蚂蚁",
+    "e": "🐜",
+    "cat": "animals",
+    "grade": 1,
+    "ex": [
+      ["A neat line of ants marched home carrying tiny cookie crumbs.", "一队整齐的小蚂蚁扛着小小的饼干屑排着队往家走。"],
+      ["Even though an ant is tiny, it can lift amazing weights.", "虽然蚂蚁很小，但它能举起令人惊叹的重量。"]
+    ]
+  },
+  {
+    "w": "spider",
+    "p": "/ˈspaɪdə/",
+    "pos": "n.",
+    "zh": "蜘蛛",
+    "e": "🕷️",
+    "cat": "animals",
+    "grade": 2,
+    "ex": [
+      ["A patient spider spun a sparkling silver web between two twigs.", "一只耐心的蜘蛛在两根小树枝间织了一张闪亮的银网。"],
+      ["Every spider has eight thin legs for climbing smoothly up walls.", "每只蜘蛛都长着八条细腿，可以平稳地爬上墙壁。"]
+    ]
+  },
+  {
+    "w": "ladybug",
+    "p": "/ˈleɪdibʌɡ/",
+    "pos": "n.",
+    "zh": "瓢虫",
+    "e": "🐞",
+    "cat": "animals",
+    "grade": 4,
+    "ex": [
+      ["A shiny red ladybug with seven black dots crawled onto my sleeve.", "一只背上有七个黑点的红亮亮瓢虫爬到了我的袖子上。"],
+      ["Farmers welcome ladybugs because they protect tender garden plants.", "农民们很欢迎瓢虫，因为它们能保护娇嫩的农作物。"]
+    ]
+  },
+  {
+    "w": "dragonfly",
+    "p": "/ˈdræɡənflaɪ/",
+    "pos": "n.",
+    "zh": "蜻蜓",
+    "e": "🪰",
+    "cat": "animals",
+    "grade": 4,
+    "ex": [
+      ["A shimmering dragonfly hovered like a tiny helicopter over the lotus pond.", "一只闪闪发亮的蜻蜓像小直升机一样停在荷花池上方。"],
+      ["Two darting dragonflies raced each other right before the summer shower.", "夏日阵雨来临前，两只疾飞的蜻蜓互相追逐赛跑。"]
+    ]
+  },
+  {
+    "w": "mosquito",
+    "p": "/məˈskiːtəʊ/",
+    "pos": "n.",
+    "zh": "蚊子",
+    "e": "🦟",
+    "cat": "animals",
+    "grade": 4,
+    "ex": [
+      ["Close the screen window tightly so no mosquito can buzz inside.", "把纱窗关紧，这样就没有蚊子能嗡嗡地飞进来了。"],
+      ["An itchy mosquito bit my ankle while we watched stars outdoors.", "我们在户外看星星时，一只讨厌的蚊子咬了我的脚踝。"]
+    ]
+  },
+  {
+    "w": "fly",
+    "p": "/flaɪ/",
+    "pos": "n.",
+    "zh": "苍蝇",
+    "e": "🪰",
+    "cat": "animals",
+    "grade": 3,
+    "ex": [
+      ["Please cover the sweet watermelon so flies will not land on it.", "请把甜西瓜盖起来，免得苍蝇落上去。"],
+      ["The quick green frog flicked its tongue and caught a buzzing fly.", "敏捷的绿青蛙一吐舌头，就抓住了那只嗡嗡叫的苍蝇。"]
+    ]
+  },
+  {
+    "w": "beetle",
+    "p": "/ˈbiːtl/",
+    "pos": "n.",
+    "zh": "甲虫",
+    "e": "🪲",
+    "cat": "animals",
+    "grade": 5,
+    "ex": [
+      ["A shiny emerald beetle climbed steadily over a mossy tree root.", "一只闪亮的翠绿甲虫稳稳地爬过长满青苔的树根。"],
+      ["Beetles wear hard outer shells that protect their delicate wings inside.", "甲虫穿着坚硬的外壳，用来保护里面娇嫩的翅膀。"]
+    ]
+  },
+  {
+    "w": "worm",
+    "p": "/wɜːm/",
+    "pos": "n.",
+    "zh": "蠕虫；蚯蚓",
+    "e": "🪱",
+    "cat": "animals",
+    "grade": 3,
+    "ex": [
+      ["After the rain, a wiggly pink worm appeared on the wet sidewalk.", "雨停后，一条扭来扭去的粉红蚯蚓出现在湿漉漉的人行道上。"],
+      ["Worms tunnel through garden soil and help flowers grow strong.", "蚯蚓在花园的泥土里钻洞，帮助花朵长得更茁壮。"]
+    ]
+  },
+  {
+    "w": "snail",
+    "p": "/sneɪl/",
+    "pos": "n.",
+    "zh": "蜗牛",
+    "e": "🐌",
+    "cat": "animals",
+    "grade": 3,
+    "ex": [
+      ["A little snail carried its spiral house slowly along the green leaf.", "一只小蜗牛背着螺旋形的小房子，沿着绿叶慢慢爬行。"],
+      ["Two garden snails left shiny silver trails across the cool stone.", "两只花园蜗牛在凉爽的石头上留下了闪亮的银色足迹。"]
+    ]
+  },
+  {
+    "w": "caterpillar",
+    "p": "/ˈkætəpɪlə/",
+    "pos": "n.",
+    "zh": "毛毛虫",
+    "e": "🐛",
+    "cat": "animals",
+    "grade": 6,
+    "ex": [
+      ["A hungry green caterpillar munched neat round holes in a cabbage leaf.", "一只饥饿的绿毛毛虫在卷心菜叶上啃出了整齐的圆洞。"],
+      ["One day, this fuzzy little caterpillar will turn into a pretty butterfly.", "总有一天，这只毛茸茸的小毛毛虫会变成一只漂亮的蝴蝶。"]
+    ]
+  },
+  {
+    "w": "cricket",
+    "p": "/ˈkrɪkɪt/",
+    "pos": "n.",
+    "zh": "蟋蟀",
+    "e": "🦗",
+    "cat": "animals",
+    "grade": 5,
+    "ex": [
+      ["Crickets played a cheerful nighttime concert in the tall autumn grass.", "蟋蟀们在秋天的长草丛里开起了欢快的夜间音乐会。"],
+      ["A brown cricket leaped high into the air when my flashlight shone.", "我的手电筒一照过去，一只棕色蟋蟀就高高地跳了起来。"]
+    ]
+  },
+  {
+    "w": "grasshopper",
+    "p": "/ˈɡrɑːshɒpə/",
+    "pos": "n.",
+    "zh": "蚱蜢；蚂蚱",
+    "e": "🦗",
+    "cat": "animals",
+    "grade": 6,
+    "ex": [
+      ["A green grasshopper sprang off my shoe and vanished into the meadow.", "一只绿蚱蜢从我的鞋面上弹跳起来，消失在了草地里。"],
+      ["Grasshoppers have powerful back legs made for super high jumps.", "蚱蜢有着强健的后腿，天生擅长超级高跳。"]
+    ]
+  },
+  {
+    "w": "firefly",
+    "p": "/ˈfaɪəflaɪ/",
+    "pos": "n.",
+    "zh": "萤火虫",
+    "e": "✨",
+    "cat": "animals",
+    "grade": 6,
+    "ex": [
+      ["Dozens of fireflies blinked like tiny golden lanterns by the creek.", "几十只萤火虫在小溪边闪烁着，像一盏盏小小的金灯笼。"],
+      ["On warm July evenings, we love watching fireflies dance in the yard.", "在温暖的七月夜晚，我们最爱看萤火虫在院子里飞舞。"]
+    ]
+  },
+  {
+    "w": "nest",
+    "p": "/nest/",
+    "pos": "n.",
+    "zh": "鸟巢；窝",
+    "e": "🪹",
+    "cat": "animals",
+    "grade": 3,
+    "ex": [
+      ["Two songbirds wove dry twigs and soft moss into a cozy nest.", "两只鸣禽用干树枝和柔软的苔藓编织了一个舒适的鸟巢。"],
+      ["Three tiny blue eggs rested safely inside the hidden nest.", "三颗小小的蓝蛋安稳地躺在藏好的鸟窝里。"]
+    ]
+  },
+  {
+    "w": "wing",
+    "p": "/wɪŋ/",
+    "pos": "n.",
+    "zh": "翅膀",
+    "e": "🪽",
+    "cat": "animals",
+    "grade": 2,
+    "ex": [
+      ["The swan spread its wide white wings and rose into the breeze.", "天鹅展开宽大的白翅膀，乘着微风飞上了天空。"],
+      ["A butterfly's painted wings shimmered brightly in the morning sunshine.", "蝴蝶斑斓的翅膀在晨光下闪耀着明亮的光彩。"]
+    ]
+  },
+  {
+    "w": "feather",
+    "p": "/ˈfeðə/",
+    "pos": "n.",
+    "zh": "羽毛",
+    "e": "🪶",
+    "cat": "animals",
+    "grade": 4,
+    "ex": [
+      ["I found a soft blue feather resting on the mossy park bench.", "我在长满青苔的公园长椅上捡到了一根柔软的蓝羽毛。"],
+      ["Thick feathers keep birds warm and dry even during chilly rain.", "厚厚的羽毛让鸟儿即使在冰冷的雨中也能保持温暖和干燥。"]
+    ]
+  },
+  {
+    "w": "tail",
+    "p": "/teɪl/",
+    "pos": "n.",
+    "zh": "尾巴",
+    "e": "🐕",
+    "cat": "animals",
+    "grade": 2,
+    "ex": [
+      ["Our puppy wags its fluffy tail whenever we come home from school.", "每次我们放学回家，小狗都会摇动它毛茸茸的尾巴。"],
+      ["A squirrel uses its bushy tail like a parachute when jumping trees.", "松鼠在树间跳跃时，会像降落伞一样用它蓬松的尾巴保持平衡。"]
+    ]
+  },
+  {
+    "w": "paw",
+    "p": "/pɔː/",
+    "pos": "n.",
+    "zh": "爪子；脚掌",
+    "e": "🐾",
+    "cat": "animals",
+    "grade": 3,
+    "ex": [
+      ["The muddy dog left four cute paw prints on the clean porch.", "沾了泥巴的小狗在干净的门廊上留下了四个可爱的脚印。"],
+      ["Our clever cat lifted one soft paw to tap the shiny bell.", "我们聪明的猫抬起一只柔软的小爪子，拍响了亮晶晶的铃铛。"]
+    ]
+  },
+  {
+    "w": "claw",
+    "p": "/klɔː/",
+    "pos": "n.",
+    "zh": "利爪；钳子",
+    "e": "🦅",
+    "cat": "animals",
+    "grade": 4,
+    "ex": [
+      ["A brown bear uses its curved claws to dig for tasty roots.", "棕熊用它弯曲的利爪挖掘美味的植物根茎。"],
+      ["Watch how the red crab waves its big claw when startled.", "看，那只红螃蟹受到惊吓时会挥舞它的大钳子。"]
+    ]
+  },
+  {
+    "w": "horn",
+    "p": "/hɔːn/",
+    "pos": "n.",
+    "zh": "角；兽角",
+    "e": "🦏",
+    "cat": "animals",
+    "grade": 4,
+    "ex": [
+      ["That mountain goat has two strong curved horns on its head.", "那只山羊头上长着两只结实的弯角。"],
+      ["A big rhino uses its thick nose horn to defend its calf.", "大犀牛会用它粗壮的鼻角保护自己的幼崽。"]
+    ]
+  },
+  {
+    "w": "fur",
+    "p": "/fɜː/",
+    "pos": "n.",
+    "zh": "皮毛；软毛",
+    "e": "🐰",
+    "cat": "animals",
+    "grade": 3,
+    "ex": [
+      ["The white rabbit's winter fur feels as soft as a cotton cloud.", "白兔子冬天的毛摸起来像棉花云一样柔软。"],
+      ["Mommy cat groomed her kitten's silky fur until it looked neat.", "猫妈妈把小猫丝滑的毛梳理得整整齐齐。"]
+    ]
+  },
+  {
+    "w": "beak",
+    "p": "/biːk/",
+    "pos": "n.",
+    "zh": "鸟喙；鸟嘴",
+    "e": "🐦",
+    "cat": "animals",
+    "grade": 4,
+    "ex": [
+      ["The woodpecker tapped the tree trunk rapidly with its sturdy beak.", "啄木鸟用结实的鸟喙飞快地敲击着树干。"],
+      ["A parrot can crack open hard nuts easily using its curved beak.", "鹦鹉能用弯曲的鸟嘴轻松地咬开坚硬的坚果。"]
+    ]
+  },
+  {
+    "w": "shell",
+    "p": "/ʃel/",
+    "pos": "n.",
+    "zh": "壳；贝壳",
+    "e": "🐚",
+    "cat": "animals",
+    "grade": 3,
+    "ex": [
+      ["The shy turtle tucked its head safely inside its hard shell.", "害羞的乌龟把头安全地缩进了坚硬的壳里。"],
+      ["A tiny hermit crab moved into a bigger pink shell on the beach.", "一只小寄居蟹搬进了沙滩上一个更大的粉红贝壳里。"]
+    ]
+  },
+  {
+    "w": "fin",
+    "p": "/fɪn/",
+    "pos": "n.",
+    "zh": "鱼鳍",
+    "e": "🦈",
+    "cat": "animals",
+    "grade": 4,
+    "ex": [
+      ["We saw a dolphin's smooth gray fin slice above the blue waves.", "我们看见海豚光滑的灰色背鳍划过了蓝色的海浪。"],
+      ["My goldfish flicks its lacy tail fin to turn around smoothly.", "我的小金鱼轻轻摆动花边似的尾鳍，顺畅地转了个身。"]
+    ]
+  }
+]

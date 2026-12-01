@@ -1,0 +1,1432 @@
+[
+  {
+    "w": "happy",
+    "p": "/ˈhæpi/",
+    "pos": "adj.",
+    "zh": "开心的；快乐的",
+    "e": "😊",
+    "cat": "feelings",
+    "grade": 1,
+    "ex": [
+      ["The puppy wags its tail when it feels happy.", "小狗开心的时候会摇尾巴。"],
+      ["We had a happy afternoon flying kites by the lake.", "我们在湖边放风筝，度过了一个快乐的下午。"]
+    ]
+  },
+  {
+    "w": "glad",
+    "p": "/ɡlæd/",
+    "pos": "adj.",
+    "zh": "高兴的；乐意的",
+    "e": "😄",
+    "cat": "feelings",
+    "grade": 2,
+    "ex": [
+      ["I am so glad to see you back at school today!", "今天在学校再次见到你，我太高兴了！"],
+      ["Grandma was glad that everyone loved her homemade dumplings.", "奶奶很高兴大家都喜欢她亲手包的饺子。"]
+    ]
+  },
+  {
+    "w": "joyful",
+    "p": "/ˈdʒɔɪfl/",
+    "pos": "adj.",
+    "zh": "喜悦的；充满欢乐的",
+    "e": "🥳",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["Joyful laughter filled the backyard during the water balloon game.", "玩水气球游戏时，后院里充满了欢快的笑声。"],
+      ["The choir sang a joyful song to welcome the New Year.", "合唱团唱了一首欢快的歌来迎接新年。"]
+    ]
+  },
+  {
+    "w": "cheerful",
+    "p": "/ˈtʃɪəfl/",
+    "pos": "adj.",
+    "zh": "开朗的；愉快的",
+    "e": "🌻",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["Our bus driver always greets us with a cheerful smile.", "我们的校车司机总是带着开朗的笑容向我们打招呼。"],
+      ["Bright yellow curtains make the small bedroom look cheerful.", "明黄色的窗帘让这间小卧室看起来很明快。"]
+    ]
+  },
+  {
+    "w": "merry",
+    "p": "/ˈmeri/",
+    "pos": "adj.",
+    "zh": "愉快的；欢快的",
+    "e": "🎄",
+    "cat": "feelings",
+    "grade": 3,
+    "ex": [
+      ["We wished our neighbors a Merry Christmas with handmade cards.", "我们用手工贺卡祝邻居们圣诞快乐。"],
+      ["A merry tune played from the ice cream truck down the street.", "街那头的冰淇淋车里传出一阵欢快的旋律。"]
+    ]
+  },
+  {
+    "w": "excited",
+    "p": "/ɪkˈsaɪtɪd/",
+    "pos": "adj.",
+    "zh": "兴奋的；激动的",
+    "e": "🤩",
+    "cat": "feelings",
+    "grade": 3,
+    "ex": [
+      ["Leo was too excited to fall asleep before the zoo trip.", "去动物园郊游前，利奥兴奋得睡不着觉。"],
+      ["The whole class got excited when snow started falling outside.", "窗外开始下雪时，全班同学都激动起来了。"]
+    ]
+  },
+  {
+    "w": "proud",
+    "p": "/praʊd/",
+    "pos": "adj.",
+    "zh": "自豪的；骄傲的",
+    "e": "🏆",
+    "cat": "feelings",
+    "grade": 3,
+    "ex": [
+      ["Maya felt proud when her painting won first prize.", "当玛雅的画获得一等奖时，她感到很自豪。"],
+      ["My parents are proud of how hard I practice the piano.", "爸爸妈妈为我刻苦练钢琴而感到骄傲。"]
+    ]
+  },
+  {
+    "w": "pleased",
+    "p": "/pliːzd/",
+    "pos": "adj.",
+    "zh": "满意的；欣喜的",
+    "e": "😌",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["Miss Lin was pleased with our tidy reading corner.", "林老师对我们整洁的阅读角很满意。"],
+      ["Are you pleased with the haircut you got this morning?", "你对今天早上理的新发型满意吗？"]
+    ]
+  },
+  {
+    "w": "satisfied",
+    "p": "/ˈsætɪsfaɪd/",
+    "pos": "adj.",
+    "zh": "满足的；满意的",
+    "e": "😋",
+    "cat": "feelings",
+    "grade": 5,
+    "ex": [
+      ["After finishing the tricky puzzle, Ben leaned back with a satisfied grin.", "拼完那道难缠的拼图后，本满足地笑着靠在椅背上。"],
+      ["The hungry cat purred loudly, feeling satisfied after its warm milk.", "饥饿的小猫喝完热牛奶后心满意足地大声呼噜起来。"]
+    ]
+  },
+  {
+    "w": "hopeful",
+    "p": "/ˈhəʊpfl/",
+    "pos": "adj.",
+    "zh": "满怀希望的",
+    "e": "🌈",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["Even after losing one match, our soccer team stayed hopeful.", "即使输掉了一场比赛，我们的足球队依然充满希望。"],
+      ["She looked up at the clearing sky with hopeful eyes.", "她满怀希望地抬头望向渐渐放晴的天空。"]
+    ]
+  },
+  {
+    "w": "grateful",
+    "p": "/ˈɡreɪtfl/",
+    "pos": "adj.",
+    "zh": "感激的；感谢的",
+    "e": "🙏",
+    "cat": "feelings",
+    "grade": 5,
+    "ex": [
+      ["I am truly grateful to my friend for sharing her umbrella with me.", "我真心感激朋友和我共撑一把伞。"],
+      ["Write down three things you feel grateful for every night.", "每天晚上写下三件让你心怀感激的事情吧。"]
+    ]
+  },
+  {
+    "w": "lucky",
+    "p": "/ˈlʌki/",
+    "pos": "adj.",
+    "zh": "幸运的",
+    "e": "🍀",
+    "cat": "feelings",
+    "grade": 3,
+    "ex": [
+      ["Look! I found a lucky four-leaf clover in the grass!", "快看！我在草丛里找到了一片幸运的四叶草！"],
+      ["We were lucky to catch the last train home before the storm.", "暴风雨来临前我们赶上了回家的末班车，真幸运。"]
+    ]
+  },
+  {
+    "w": "peaceful",
+    "p": "/ˈpiːsfl/",
+    "pos": "adj.",
+    "zh": "平静的；安宁的",
+    "e": "🕊️",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["The mountain village is quiet and peaceful in the early morning.", "清晨的山村安静又祥和。"],
+      ["Listening to gentle rain on the window makes me feel peaceful.", "听着细雨轻敲窗户的声音，我觉得心里很平静。"]
+    ]
+  },
+  {
+    "w": "calm",
+    "p": "/kɑːm/",
+    "pos": "adj.",
+    "zh": "冷静的；镇定的",
+    "e": "🧘",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["Take three deep breaths and stay calm before your speech.", "演讲前做三次深呼吸，保持冷静。"],
+      ["The lake looked as calm as a giant mirror at sunrise.", "日出时，湖面平静得像一面巨大的镜子。"]
+    ]
+  },
+  {
+    "w": "relaxed",
+    "p": "/rɪˈlækst/",
+    "pos": "adj.",
+    "zh": "放松的；轻松的",
+    "e": "🛋️",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["A warm bath after sports day made me feel completely relaxed.", "运动会后洗个热水澡让我感觉彻底放松了。"],
+      ["Everyone looked relaxed while chatting under the shady oak tree.", "大家在阴凉的橡树下聊天，看起来都很惬意。"]
+    ]
+  },
+  {
+    "w": "comfortable",
+    "p": "/ˈkʌmftəbl/",
+    "pos": "adj.",
+    "zh": "舒适的；舒服的",
+    "e": "🛏️",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["These soft sneakers are very comfortable for hiking.", "这双柔软的运动鞋穿着去徒步非常舒服。"],
+      ["Make yourself comfortable on the sofa while I fetch some tea.", "你在沙发上随便坐，我去泡点茶来。"]
+    ]
+  },
+  {
+    "w": "cozy",
+    "p": "/ˈkəʊzi/",
+    "pos": "adj.",
+    "zh": "温暖舒适的；惬意的",
+    "e": "🧣",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["We built a cozy blanket fort and read comic books inside.", "我们用毯子搭了个暖烘烘的小窝，在里面看漫画书。"],
+      ["Nothing feels better than a cozy sweater on a chilly autumn day.", "凉爽的秋日里，没有什么比穿上一件暖暖的毛衣更舒服了。"]
+    ]
+  },
+  {
+    "w": "safe",
+    "p": "/seɪf/",
+    "pos": "adj.",
+    "zh": "安全的；平安的",
+    "e": "🛡️",
+    "cat": "feelings",
+    "grade": 2,
+    "ex": [
+      ["Always wear a helmet to stay safe when riding your bike.", "骑自行车时一定要戴头盔来保证安全。"],
+      ["The baby bird felt safe tucked under its mother's wing.", "雏鸟躲在妈妈的翅膀下觉得很安全。"]
+    ]
+  },
+  {
+    "w": "sad",
+    "p": "/sæd/",
+    "pos": "adj.",
+    "zh": "伤心的；难过的",
+    "e": "😢",
+    "cat": "feelings",
+    "grade": 1,
+    "ex": [
+      ["Emma felt sad when her favorite balloon floated away.", "心爱的气球飞走了，艾玛感到很难过。"],
+      ["Don't be sad—we can bake another batch of cookies together.", "别伤心啦，我们可以一起再烤一盘饼干。"]
+    ]
+  },
+  {
+    "w": "unhappy",
+    "p": "/ʌnˈhæpi/",
+    "pos": "adj.",
+    "zh": "不开心的；不快乐的",
+    "e": "🙁",
+    "cat": "feelings",
+    "grade": 3,
+    "ex": [
+      ["Tom looked unhappy because rain canceled the picnic.", "因为下雨取消了野餐，汤姆看起来很不开心。"],
+      ["Why does the little bear look so unhappy in this picture?", "这幅画里的小熊为什么看起来这么不开心呢？"]
+    ]
+  },
+  {
+    "w": "lonely",
+    "p": "/ˈləʊnli/",
+    "pos": "adj.",
+    "zh": "孤独的；寂寞的",
+    "e": "🥺",
+    "cat": "feelings",
+    "grade": 3,
+    "ex": [
+      ["The new student felt lonely until Mia invited him to play tag.", "在米娅邀请他一起玩捉人游戏之前，那位新同学觉得很孤单。"],
+      ["Our dog gets lonely if nobody is home all afternoon.", "如果整个下午家里都没人，我们的小狗就会感到寂寞。"]
+    ]
+  },
+  {
+    "w": "sorry",
+    "p": "/ˈsɒri/",
+    "pos": "adj.",
+    "zh": "抱歉的；难过的",
+    "e": "🙇",
+    "cat": "feelings",
+    "grade": 1,
+    "ex": [
+      ["I am sorry I spilled orange juice on your notebook.", "对不起，我把橙汁洒在你的笔记本上了。"],
+      ["She felt sorry for the stray kitten shivering in the rain.", "看到在雨中发抖的流浪小猫，她感到很心疼。"]
+    ]
+  },
+  {
+    "w": "upset",
+    "p": "/ʌpˈset/",
+    "pos": "adj.",
+    "zh": "沮丧的；心烦的",
+    "e": "😞",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["Sam was upset because his paper airplane tore in half.", "萨姆很沮丧，因为他的纸飞机撕成两半了。"],
+      ["Talking to a good friend always helps when you feel upset.", "心烦的时候找好朋友聊一聊总能好受些。"]
+    ]
+  },
+  {
+    "w": "disappointed",
+    "p": "/ˌdɪsəˈpɔɪntɪd/",
+    "pos": "adj.",
+    "zh": "失望的",
+    "e": "😔",
+    "cat": "feelings",
+    "grade": 6,
+    "ex": [
+      ["We were disappointed to find the ice cream shop closed.", "发现冰淇淋店关门了，我们都很失望。"],
+      ["He tried not to look disappointed when his team finished second.", "当他的队伍获得第二名时，他尽量不表现出失望。"]
+    ]
+  },
+  {
+    "w": "angry",
+    "p": "/ˈæŋɡri/",
+    "pos": "adj.",
+    "zh": "生气的；愤怒的",
+    "e": "😠",
+    "cat": "feelings",
+    "grade": 2,
+    "ex": [
+      ["Counting to ten helps me cool down when I get angry.", "生气的时候数到十能帮我冷静下来。"],
+      ["Dad wasn't angry about the broken mug once I told the truth.", "我如实承认后，爸爸就没有为打碎杯子而生气。"]
+    ]
+  },
+  {
+    "w": "mad",
+    "p": "/mæd/",
+    "pos": "adj.",
+    "zh": "气愤的；发怒的",
+    "e": "😡",
+    "cat": "feelings",
+    "grade": 3,
+    "ex": [
+      ["Please don't be mad at me for forgetting your pencil case.", "请别生我的气，我忘了给你带铅笔盒。"],
+      ["My sister got mad when the squirrel stole her shiny peach.", "松鼠偷走了姐姐亮晶晶的桃子，她气坏了。"]
+    ]
+  },
+  {
+    "w": "grumpy",
+    "p": "/ˈɡrʌmpi/",
+    "pos": "adj.",
+    "zh": "暴躁的；爱发牢骚的",
+    "e": "😤",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["My little brother is always grumpy before he eats breakfast.", "我弟弟吃早饭前总是爱发小脾气。"],
+      ["Even the grumpy old frog smiled when the sun came out.", "太阳一出来，连那只脾气古怪的老青蛙也露出了微笑。"]
+    ]
+  },
+  {
+    "w": "nervous",
+    "p": "/ˈnɜːvəs/",
+    "pos": "adj.",
+    "zh": "紧张的；不安的",
+    "e": "😬",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["My hands felt shaky because I was nervous before the piano recital.", "钢琴演奏会开始前我很紧张，手都在发抖。"],
+      ["It is normal to feel a bit nervous on the first day of a new school.", "在新学校的第一天觉得有点紧张是很正常的。"]
+    ]
+  },
+  {
+    "w": "worried",
+    "p": "/ˈwʌrid/",
+    "pos": "adj.",
+    "zh": "担心的；发愁的",
+    "e": "😟",
+    "cat": "feelings",
+    "grade": 3,
+    "ex": [
+      ["Mom looked worried when my fever didn't go down.", "我的烧一直没退，妈妈看起来很担心。"],
+      ["Don't be worried about the math quiz—you studied really hard!", "别担心数学小测验，你复习得那么认真！"]
+    ]
+  },
+  {
+    "w": "scared",
+    "p": "/skeəd/",
+    "pos": "adj.",
+    "zh": "害怕的；恐惧的",
+    "e": "😨",
+    "cat": "feelings",
+    "grade": 3,
+    "ex": [
+      ["The kitten hid under the bed because it was scared of thunder.", "小猫害怕打雷，躲到了床底下。"],
+      ["Were you scared when we walked across the tall glass bridge?", "我们走过高高的玻璃桥时，你害怕吗？"]
+    ]
+  },
+  {
+    "w": "afraid",
+    "p": "/əˈfreɪd/",
+    "pos": "adj.",
+    "zh": "害怕的；担心的",
+    "e": "😱",
+    "cat": "feelings",
+    "grade": 3,
+    "ex": [
+      ["Many young kids are afraid of the dark until they get a nightlight.", "很多小朋友在有小夜灯之前都怕黑。"],
+      ["Never be afraid to ask questions in science class.", "在科学课上千万不要害怕提问题。"]
+    ]
+  },
+  {
+    "w": "shy",
+    "p": "/ʃaɪ/",
+    "pos": "adj.",
+    "zh": "害羞的；腼腆的",
+    "e": "😳",
+    "cat": "feelings",
+    "grade": 2,
+    "ex": [
+      ["The shy deer peeked out from behind the bushes.", "那只害羞的小鹿从灌木丛后面偷偷探出头来。"],
+      ["Lily used to be shy, but now she loves singing on stage.", "莉莉以前很腼腆，但现在她喜欢在舞台上唱歌。"]
+    ]
+  },
+  {
+    "w": "embarrassed",
+    "p": "/ɪmˈbærəst/",
+    "pos": "adj.",
+    "zh": "尴尬的；不好意思的",
+    "e": "🫣",
+    "cat": "feelings",
+    "grade": 6,
+    "ex": [
+      ["Jack felt embarrassed when he accidentally wore two different socks.", "杰克不小心穿了两只不一样的袜子，觉得很不好意思。"],
+      ["Her cheeks turned bright red because she was embarrassed after tripping.", "绊了一跤后她觉得很尴尬，脸颊涨得通红。"]
+    ]
+  },
+  {
+    "w": "ashamed",
+    "p": "/əˈʃeɪmd/",
+    "pos": "adj.",
+    "zh": "羞愧的；惭愧的",
+    "e": "😣",
+    "cat": "feelings",
+    "grade": 5,
+    "ex": [
+      ["He felt ashamed after shouting at his younger sister.", "对妹妹大吼之后，他感到十分羞愧。"],
+      ["You should never feel ashamed of making an honest mistake.", "犯了无心的错误，你绝不该为此感到羞愧。"]
+    ]
+  },
+  {
+    "w": "jealous",
+    "p": "/ˈdʒeləs/",
+    "pos": "adj.",
+    "zh": "嫉妒的；羡慕的",
+    "e": "😒",
+    "cat": "feelings",
+    "grade": 5,
+    "ex": [
+      ["Our older dog got jealous whenever we hugged the new puppy.", "每次我们抱新来的小狗，家里的大狗就会吃醋。"],
+      ["Instead of feeling jealous, she cheered loudly for her classmate's win.", "她没有嫉妒，而是大声为同学的胜利欢呼。"]
+    ]
+  },
+  {
+    "w": "greedy",
+    "p": "/ˈɡriːdi/",
+    "pos": "adj.",
+    "zh": "贪心的；贪吃的",
+    "e": "🦝",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["The greedy raccoon tried to carry six acorns at once.", "那只贪心的小浣熊想一口气抱走六颗橡果。"],
+      ["Don't be greedy—leave some strawberries for everyone else!", "别贪心，留一些草莓给大家吃吧！"]
+    ]
+  },
+  {
+    "w": "selfish",
+    "p": "/ˈselfɪʃ/",
+    "pos": "adj.",
+    "zh": "自私的",
+    "e": "🙅",
+    "cat": "feelings",
+    "grade": 5,
+    "ex": [
+      ["In the fairy tale, the selfish giant wouldn't let kids into his garden.", "在童话故事里，自私的巨人不让孩子们进他的花园。"],
+      ["It is selfish to hog the swing when five friends are waiting.", "有五个朋友在排队时独占秋千是很自私的。"]
+    ]
+  },
+  {
+    "w": "cruel",
+    "p": "/ˈkruːəl/",
+    "pos": "adj.",
+    "zh": "残忍的；冷酷的",
+    "e": "🥀",
+    "cat": "feelings",
+    "grade": 5,
+    "ex": [
+      ["The cruel queen in the story locked the magic bird in a cage.", "故事里残忍的王后把魔法小鸟关进了笼子。"],
+      ["Teasing smaller animals is cruel and unkind.", "欺负弱小的动物既残忍又不友善。"]
+    ]
+  },
+  {
+    "w": "rude",
+    "p": "/ruːd/",
+    "pos": "adj.",
+    "zh": "粗鲁的；没礼貌的",
+    "e": "🗯️",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["It is rude to interrupt someone while they are speaking.", "别人说话时插嘴是很没礼貌的。"],
+      ["Talking with your mouth full of noodles looks rather rude.", "嘴里塞满面条还说话看起来挺粗鲁的。"]
+    ]
+  },
+  {
+    "w": "naughty",
+    "p": "/ˈnɔːti/",
+    "pos": "adj.",
+    "zh": "淘气的；调皮的",
+    "e": "🐒",
+    "cat": "feelings",
+    "grade": 3,
+    "ex": [
+      ["That naughty monkey snatched the zookeeper's straw hat!", "那只淘气的猴子抢走了饲养员的草帽！"],
+      ["Our naughty cat knocked a stack of pencils off the desk.", "我们家调皮的猫咪把一摞铅笔从桌上扫了下来。"]
+    ]
+  },
+  {
+    "w": "lazy",
+    "p": "/ˈleɪzi/",
+    "pos": "adj.",
+    "zh": "懒惰的；慵懒的",
+    "e": "🦥",
+    "cat": "feelings",
+    "grade": 3,
+    "ex": [
+      ["The lazy sloth napped on a sunny branch all morning.", "那只懒洋洋的树懒在晒太阳的树枝上睡了一整个上午。"],
+      ["Don't be lazy—tidy up your Lego bricks before dinner.", "别偷懒，晚饭前把你的乐高积木收拾好。"]
+    ]
+  },
+  {
+    "w": "careless",
+    "p": "/ˈkeələs/",
+    "pos": "adj.",
+    "zh": "粗心的；马虎的",
+    "e": "🤦",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["One careless mistake cost me two points on the spelling test.", "一个粗心的错误让我在拼写测验中丢了两分。"],
+      ["A careless camper forgot to pack a flashlight for the night.", "一位马虎的露营者忘了带晚上用的手电筒。"]
+    ]
+  },
+  {
+    "w": "clumsy",
+    "p": "/ˈklʌmzi/",
+    "pos": "adj.",
+    "zh": "笨拙的；毛手毛脚的",
+    "e": "🐧",
+    "cat": "feelings",
+    "grade": 5,
+    "ex": [
+      ["Baby penguins look cute and clumsy when they waddle on ice.", "小企鹅在冰上摇摇摆摆走路时，显得又可爱又笨拙。"],
+      ["I felt clumsy on roller skates at first, but practice made it easy.", "刚开始穿旱冰鞋时我觉得自己笨手笨脚的，但多练几次就轻松了。"]
+    ]
+  },
+  {
+    "w": "silly",
+    "p": "/ˈsɪli/",
+    "pos": "adj.",
+    "zh": "傻气的；滑稽的",
+    "e": "🤪",
+    "cat": "feelings",
+    "grade": 3,
+    "ex": [
+      ["We pulled silly faces in front of the funhouse mirror.", "我们在哈哈镜前面做各种搞怪的鬼脸。"],
+      ["That silly duck tried to chase its own shadow across the pond.", "那只傻乎乎的小鸭子满池塘追着自己的影子跑。"]
+    ]
+  },
+  {
+    "w": "crazy",
+    "p": "/ˈkreɪzi/",
+    "pos": "adj.",
+    "zh": "疯狂的；着迷的",
+    "e": "🤯",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["My cousin is crazy about dinosaurs and knows fifty names.", "我表弟对恐龙着了迷，能叫出五十种恐龙的名字。"],
+      ["What a crazy storm—wind blew umbrellas inside out!", "多疯狂的暴风雨啊，大风把雨伞都吹翻了！"]
+    ]
+  },
+  {
+    "w": "strange",
+    "p": "/streɪndʒ/",
+    "pos": "adj.",
+    "zh": "奇怪的；陌生的",
+    "e": "🛸",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["Did you hear that strange tapping sound near the attic?", "你听到阁楼附近传来那阵奇怪的敲击声了吗？"],
+      ["The glowing purple mushroom looked like a strange alien plant.", "那朵发着紫光的蘑菇看起来像某种奇怪的外星植物。"]
+    ]
+  },
+  {
+    "w": "bored",
+    "p": "/bɔːd/",
+    "pos": "adj.",
+    "zh": "无聊的；厌烦的",
+    "e": "🥱",
+    "cat": "feelings",
+    "grade": 3,
+    "ex": [
+      ["Whenever I get bored on rainy days, I fold origami cranes.", "下雨天觉得无聊的时候，我就折千纸鹤。"],
+      ["The kids were never bored at the hands-on science museum.", "孩子们在互动科学博物馆里一点儿也不觉得无聊。"]
+    ]
+  },
+  {
+    "w": "tired",
+    "p": "/ˈtaɪəd/",
+    "pos": "adj.",
+    "zh": "累的；疲倦的",
+    "e": "😫",
+    "cat": "feelings",
+    "grade": 2,
+    "ex": [
+      ["After climbing three hundred steps, my legs felt really tired.", "爬完三百级台阶后，我的双腿觉得好累。"],
+      ["Go rest on the bench if you are tired from jumping rope.", "跳绳跳累了就去长椅上歇一会儿吧。"]
+    ]
+  },
+  {
+    "w": "sleepy",
+    "p": "/ˈsliːpi/",
+    "pos": "adj.",
+    "zh": "困倦的；想睡的",
+    "e": "😴",
+    "cat": "feelings",
+    "grade": 2,
+    "ex": [
+      ["The sleepy bear yawned wide and crawled into its warm cave.", "困倦的小熊大大地打了个哈欠，爬进了暖和的洞穴。"],
+      ["Reading a bedtime story always makes me feel sleepy.", "听睡前故事总会让我产生困意。"]
+    ]
+  },
+  {
+    "w": "dizzy",
+    "p": "/ˈdɪzi/",
+    "pos": "adj.",
+    "zh": "头晕的；眩晕的",
+    "e": "😵",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["Spinning around on the merry-go-round made me slightly dizzy.", "在旋转木马上转来转去让我有点头晕。"],
+      ["Sit down and drink some water if you ever feel dizzy in the sun.", "在太阳底下要是觉得头晕，就快坐下喝点水。"]
+    ]
+  },
+  {
+    "w": "hungry",
+    "p": "/ˈhʌŋɡri/",
+    "pos": "adj.",
+    "zh": "饥饿的",
+    "e": "🍽️",
+    "cat": "feelings",
+    "grade": 1,
+    "ex": [
+      ["My tummy rumbled loudly because I was hungry after swimming.", "游完泳我饿极了，肚子咕噜咕噜直叫。"],
+      ["The hungry caterpillar munched through a crisp green leaf.", "饥饿的毛毛虫咔嚓咔嚓啃穿了一片嫩绿的叶子。"]
+    ]
+  },
+  {
+    "w": "thirsty",
+    "p": "/ˈθɜːsti/",
+    "pos": "adj.",
+    "zh": "口渴的",
+    "e": "🥤",
+    "cat": "feelings",
+    "grade": 2,
+    "ex": [
+      ["I am so thirsty after running laps around the playground!", "在操场上跑了好几圈，我渴坏了！"],
+      ["Remember to water the thirsty sunflowers in the garden.", "别忘了给花园里渴了的向日葵浇水。"]
+    ]
+  },
+  {
+    "w": "full",
+    "p": "/fʊl/",
+    "pos": "adj.",
+    "zh": "饱的；满的",
+    "e": "🍲",
+    "cat": "feelings",
+    "grade": 1,
+    "ex": [
+      ["No more cake for me, thank you—I am completely full!", "谢谢，我不吃蛋糕了，我已经吃得饱饱的了！"],
+      ["Her backpack is full of colored pencils and sketchbooks.", "她的书包里装满了彩色铅笔和素描本。"]
+    ]
+  },
+  {
+    "w": "sick",
+    "p": "/sɪk/",
+    "pos": "adj.",
+    "zh": "生病的；不舒服的",
+    "e": "🤒",
+    "cat": "feelings",
+    "grade": 2,
+    "ex": [
+      ["Noah stayed home in bed because he was sick with a cold.", "诺亚感冒生病了，呆在家里卧床休息。"],
+      ["We made a cheerful card for our sick classmate.", "我们为生病的同学做了一张暖心的贺卡。"]
+    ]
+  },
+  {
+    "w": "ill",
+    "p": "/ɪl/",
+    "pos": "adj.",
+    "zh": "生病的；患病的",
+    "e": "🩺",
+    "cat": "feelings",
+    "grade": 3,
+    "ex": [
+      ["The vet took gentle care of the ill golden retriever.", "兽医细心地照顾着那只生病的金毛犬。"],
+      ["Washing your hands often keeps you from getting ill.", "勤洗手可以防止你生病。"]
+    ]
+  },
+  {
+    "w": "weak",
+    "p": "/wiːk/",
+    "pos": "adj.",
+    "zh": "虚弱的；无力的",
+    "e": "🍃",
+    "cat": "feelings",
+    "grade": 3,
+    "ex": [
+      ["After a bad flu, Grandpa felt weak for a few days.", "重感冒之后，爷爷有好几天都觉得浑身无力。"],
+      ["We tied a stick beside the weak sapling to help it stand tall.", "我们在脆弱的小树苗旁绑了根木棍帮它挺直身子。"]
+    ]
+  },
+  {
+    "w": "healthy",
+    "p": "/ˈhelθi/",
+    "pos": "adj.",
+    "zh": "健康的；有益健康的",
+    "e": "🥦",
+    "cat": "feelings",
+    "grade": 3,
+    "ex": [
+      ["Eating fresh fruit and playing outside keeps children healthy.", "吃新鲜水果和户外运动能让孩子们保持健康。"],
+      ["A bowl of warm oatmeal is a healthy start to the day.", "一碗热腾腾的燕麦粥是健康一天的开始。"]
+    ]
+  },
+  {
+    "w": "strong",
+    "p": "/strɒŋ/",
+    "pos": "adj.",
+    "zh": "强壮的；坚强的",
+    "e": "💪",
+    "cat": "feelings",
+    "grade": 2,
+    "ex": [
+      ["Ants are tiny, yet they are strong enough to lift heavy crumbs.", "蚂蚁虽小，但力气大得足以搬起沉重的面包屑。"],
+      ["Drinking milk and exercising will help you grow tall and strong.", "喝牛奶和锻炼身体能帮你长得又高又壮。"]
+    ]
+  },
+  {
+    "w": "fit",
+    "p": "/fɪt/",
+    "pos": "adj.",
+    "zh": "健壮的；健康的",
+    "e": "🏃",
+    "cat": "feelings",
+    "grade": 3,
+    "ex": [
+      ["My grandma jogs in the park every morning to stay fit.", "我奶奶每天早上都在公园慢跑以保持健康体魄。"],
+      ["Cycling to school is a fun way to keep fit.", "骑自行车上学是保持体格健壮的有趣方式。"]
+    ]
+  },
+  {
+    "w": "energetic",
+    "p": "/ˌenəˈdʒetɪk/",
+    "pos": "adj.",
+    "zh": "精力充沛的；有活力的",
+    "e": "⚡",
+    "cat": "feelings",
+    "grade": 6,
+    "ex": [
+      ["Our energetic puppy can chase a tennis ball for an entire hour.", "我们精力充沛的小狗能追着网球跑整整一个小时。"],
+      ["A good night's sleep makes me feel energetic in the morning.", "睡个好觉让我早上感觉活力满满。"]
+    ]
+  },
+  {
+    "w": "active",
+    "p": "/ˈæktɪv/",
+    "pos": "adj.",
+    "zh": "活跃的；积极的",
+    "e": "🤸",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["Owls are most active at night while most birds are sleeping.", "当大多数鸟儿在睡觉时，猫头鹰在夜里最活跃。"],
+      ["Lucas is an active member of the school robotics club.", "卢卡斯是学校机器人社团的积极成员。"]
+    ]
+  },
+  {
+    "w": "lively",
+    "p": "/ˈlaɪvli/",
+    "pos": "adj.",
+    "zh": "活泼的；生动的",
+    "e": "🎶",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["The lively parade marched down Main Street with drums and flags.", "热闹的游行队伍敲着鼓、举着旗沿着主街前进。"],
+      ["Chloe is a lively girl who brings energy to every group game.", "克洛伊是个活泼的女孩，给每个团队游戏都带来欢乐。"]
+    ]
+  },
+  {
+    "w": "brave",
+    "p": "/breɪv/",
+    "pos": "adj.",
+    "zh": "勇敢的",
+    "e": "🦁",
+    "cat": "feelings",
+    "grade": 3,
+    "ex": [
+      ["The brave firefighter rescued a trapped kitten from the tall tree.", "勇敢的消防员从高树上救下了一只被困的小猫。"],
+      ["You were very brave when the nurse gave you your flu shot!", "护士给你打流感疫苗时，你表现得非常勇敢！"]
+    ]
+  },
+  {
+    "w": "confident",
+    "p": "/ˈkɒnfɪdənt/",
+    "pos": "adj.",
+    "zh": "自信的；有信心的",
+    "e": "🌟",
+    "cat": "feelings",
+    "grade": 5,
+    "ex": [
+      ["Practicing in front of the mirror helped her feel confident on stage.", "对着镜子练习帮她在舞台上变得很自信。"],
+      ["Speak in a clear, confident voice so the back row can hear you.", "用清晰自信的声音说话，这样后排的同学也能听见。"]
+    ]
+  },
+  {
+    "w": "clever",
+    "p": "/ˈklevə/",
+    "pos": "adj.",
+    "zh": "聪明的；机灵的",
+    "e": "🦊",
+    "cat": "feelings",
+    "grade": 2,
+    "ex": [
+      ["The clever crow dropped pebbles into the jar to reach the water.", "聪明的乌鸦把石子丢进瓶子里，喝到了水。"],
+      ["What a clever idea to use bottle caps for our art project!", "用瓶盖来做美术手工真是个聪明的点子！"]
+    ]
+  },
+  {
+    "w": "smart",
+    "p": "/smɑːt/",
+    "pos": "adj.",
+    "zh": "聪明的；机智的",
+    "e": "💡",
+    "cat": "feelings",
+    "grade": 2,
+    "ex": [
+      ["Dolphins are smart animals that can learn lots of tricks.", "海豚是很聪明的动物，能学会许多本领。"],
+      ["It was smart of you to bring a raincoat just in case.", "你以防万一带了件雨衣，真机智。"]
+    ]
+  },
+  {
+    "w": "wise",
+    "p": "/waɪz/",
+    "pos": "adj.",
+    "zh": "明智的；有智慧的",
+    "e": "🦉",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["The wise old owl gave good advice to all the forest animals.", "智慧的老猫头鹰给了森林里所有动物很好的建议。"],
+      ["Saving part of your pocket money is a wise habit.", "把一部分零花钱存起来是个明智的好习惯。"]
+    ]
+  },
+  {
+    "w": "talented",
+    "p": "/ˈtæləntɪd/",
+    "pos": "adj.",
+    "zh": "有天赋的；多才多艺的",
+    "e": "🎨",
+    "cat": "feelings",
+    "grade": 5,
+    "ex": [
+      ["Our class has a talented violinist who plays like a pro.", "我们班有位很有天赋的小提琴手，拉得像专业演奏家一样。"],
+      ["Everyone in the art club is talented in their own special way.", "美术社里的每个人都有自己独特的才华。"]
+    ]
+  },
+  {
+    "w": "creative",
+    "p": "/kriˈeɪtɪv/",
+    "pos": "adj.",
+    "zh": "有创造力的；有创意的",
+    "e": "✨",
+    "cat": "feelings",
+    "grade": 5,
+    "ex": [
+      ["Owen built a creative cardboard castle with a working drawbridge.", "欧文用纸板做了座超有创意的城堡，吊桥还能拉起来呢。"],
+      ["Writing your own bedtime stories is a fun way to stay creative.", "自己编睡前故事是保持创造力的有趣方式。"]
+    ]
+  },
+  {
+    "w": "curious",
+    "p": "/ˈkjʊəriəs/",
+    "pos": "adj.",
+    "zh": "好奇的",
+    "e": "🔍",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["The curious kitten sniffed every corner of the cardboard box.", "好奇的小猫把纸箱的每个角落都闻了一遍。"],
+      ["Stay curious—great scientists always ask why things happen.", "保持好奇心吧，伟大的科学家总是爱问为什么。"]
+    ]
+  },
+  {
+    "w": "careful",
+    "p": "/ˈkeəfl/",
+    "pos": "adj.",
+    "zh": "小心的；仔细的",
+    "e": "🧐",
+    "cat": "feelings",
+    "grade": 3,
+    "ex": [
+      ["Be careful when carrying that bowl of hot tomato soup!", "端那碗热番茄汤的时候要小心！"],
+      ["A careful check of your homework can catch tiny errors.", "仔细检查一遍作业能找出小错误。"]
+    ]
+  },
+  {
+    "w": "patient",
+    "p": "/ˈpeɪʃnt/",
+    "pos": "adj.",
+    "zh": "有耐心的",
+    "e": "⏳",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["Growing a sunflower from a tiny seed takes a patient gardener.", "把一粒小种子培育成向日葵需要一位有耐心的园丁。"],
+      ["Thank you for being so patient while I learned to tie my shoes.", "谢谢你这么有耐心地教我系鞋带。"]
+    ]
+  },
+  {
+    "w": "gentle",
+    "p": "/ˈdʒentl/",
+    "pos": "adj.",
+    "zh": "温柔的；轻柔的",
+    "e": "🐰",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["Use gentle hands when you pet the baby rabbit.", "摸小兔子的时候手要轻柔哦。"],
+      ["A gentle breeze rocked the paper lanterns on the porch.", "一阵微风轻轻吹动了门廊上的纸灯笼。"]
+    ]
+  },
+  {
+    "w": "kind",
+    "p": "/kaɪnd/",
+    "pos": "adj.",
+    "zh": "善良的；友好的",
+    "e": "💛",
+    "cat": "feelings",
+    "grade": 2,
+    "ex": [
+      ["A kind neighbor helped Grandma carry her heavy grocery bags.", "一位热心的邻居帮奶奶拎沉重的购物袋。"],
+      ["One kind word can brighten someone's whole day.", "一句友善的话能点亮别人一整天的心情。"]
+    ]
+  },
+  {
+    "w": "friendly",
+    "p": "/ˈfrendli/",
+    "pos": "adj.",
+    "zh": "友好的；亲切的",
+    "e": "🤝",
+    "cat": "feelings",
+    "grade": 3,
+    "ex": [
+      ["Everyone in our new neighborhood is warm and friendly.", "我们新社区里的每个人都热情又友好。"],
+      ["The friendly dog greeted every visitor with a happy bark.", "那只友好的小狗每次见到客人都会欢快地叫两声打招呼。"]
+    ]
+  },
+  {
+    "w": "generous",
+    "p": "/ˈdʒenərəs/",
+    "pos": "adj.",
+    "zh": "慷慨的；大方的",
+    "e": "🎁",
+    "cat": "feelings",
+    "grade": 6,
+    "ex": [
+      ["It was generous of Hannah to share her whole box of crayons.", "汉娜把整盒蜡笔分享给大家，真是太慷慨了。"],
+      ["Our class made a generous donation of storybooks to the village library.", "我们班慷慨地向乡村图书馆捐赠了一批故事书。"]
+    ]
+  },
+  {
+    "w": "helpful",
+    "p": "/ˈhelpfl/",
+    "pos": "adj.",
+    "zh": "乐于助人的；有帮助的",
+    "e": "🙋",
+    "cat": "feelings",
+    "grade": 3,
+    "ex": [
+      ["The helpful librarian guided me straight to the space books.", "乐于助人的图书管理员直接带我找到了太空书籍。"],
+      ["Drawing a quick map was really helpful for our treasure hunt.", "画一张简易地图对我们的寻宝游戏很有帮助。"]
+    ]
+  },
+  {
+    "w": "polite",
+    "p": "/pəˈlaɪt/",
+    "pos": "adj.",
+    "zh": "有礼貌的",
+    "e": "🎩",
+    "cat": "feelings",
+    "grade": 3,
+    "ex": [
+      ["Saying please and thank you is a simple way to be polite.", "说“请”和“谢谢”是有礼貌的简单方式。"],
+      ["The polite boy held the door open for an elderly lady.", "那个有礼貌的男孩为一位老奶奶扶住了门。"]
+    ]
+  },
+  {
+    "w": "honest",
+    "p": "/ˈɒnɪst/",
+    "pos": "adj.",
+    "zh": "诚实的；正直的",
+    "e": "💎",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["An honest girl returned the lost wallet to the school office.", "一位诚实的女孩把捡到的钱包交给了学校办公室。"],
+      ["Always give an honest answer even when it feels hard.", "即使很难说出口，也要一直给出诚实的回答。"]
+    ]
+  },
+  {
+    "w": "responsible",
+    "p": "/rɪˈspɒnsəbl/",
+    "pos": "adj.",
+    "zh": "负责任的；靠谱的",
+    "e": "📋",
+    "cat": "feelings",
+    "grade": 6,
+    "ex": [
+      ["Feeding the goldfish every morning shows you are responsible.", "每天早上给金鱼喂食说明你很有责任感。"],
+      ["A responsible team leader makes sure everyone gets a turn.", "负责任的组长会确保每个组员都有机会参与。"]
+    ]
+  },
+  {
+    "w": "hardworking",
+    "p": "/ˌhɑːdˈwɜːkɪŋ/",
+    "pos": "adj.",
+    "zh": "勤奋的；努力工作的",
+    "e": "🐝",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["Hardworking bees fly from flower to flower collecting sweet nectar.", "勤劳的小蜜蜂在花丛间飞来飞去采集甜美的花蜜。"],
+      ["With a hardworking spirit, you can master any new skill.", "只要有勤奋的精神，你就能掌握任何新本领。"]
+    ]
+  },
+  {
+    "w": "modest",
+    "p": "/ˈmɒdɪst/",
+    "pos": "adj.",
+    "zh": "谦虚的；朴实的",
+    "e": "🌿",
+    "cat": "feelings",
+    "grade": 5,
+    "ex": [
+      ["Even though she won three gold medals, Mei stayed modest.", "尽管赢了三枚金牌，梅依然保持谦虚。"],
+      ["A modest student is always ready to learn from others.", "谦虚的学生总是乐于向他人学习。"]
+    ]
+  },
+  {
+    "w": "strict",
+    "p": "/strɪkt/",
+    "pos": "adj.",
+    "zh": "严格的；严厉的",
+    "e": "📏",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["Coach Wang is strict during practice, but he tells great jokes afterward.", "王教练训练时很严格，但训练后会讲很棒的笑话。"],
+      ["Our school has a strict rule against running in the hallways.", "我们学校有严格规定，不许在走廊里奔跑。"]
+    ]
+  },
+  {
+    "w": "serious",
+    "p": "/ˈsɪəriəs/",
+    "pos": "adj.",
+    "zh": "严肃的；认真的",
+    "e": "🧐",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["Grandpa put on a serious face before making us laugh with a magic trick.", "爷爷先板起严肃的脸，接着变了个魔术把我们逗笑了。"],
+      ["Fire safety is a serious topic that every child should know.", "消防安全是个严肃的话题，每个孩子都应该了解。"]
+    ]
+  },
+  {
+    "w": "funny",
+    "p": "/ˈfʌni/",
+    "pos": "adj.",
+    "zh": "有趣的；好笑的",
+    "e": "😂",
+    "cat": "feelings",
+    "grade": 2,
+    "ex": [
+      ["The clown wore giant polka-dot shoes and did a funny dance.", "小丑穿着大号波点鞋，跳了一段滑稽的舞。"],
+      ["Tell me a funny riddle to cheer up our car ride!", "讲个好笑的谜语吧，让我们的乘车旅途更开心！"]
+    ]
+  },
+  {
+    "w": "humorous",
+    "p": "/ˈhjuːmərəs/",
+    "pos": "adj.",
+    "zh": "幽默的；诙谐的",
+    "e": "🎭",
+    "cat": "feelings",
+    "grade": 6,
+    "ex": [
+      ["Mr. Brown is a humorous teacher whose history lessons fly by.", "布朗老师很幽默，他的历史课总是过得飞快。"],
+      ["She wrote a humorous poem about a cat trying to bake bread.", "她写了一首幽默的小诗，讲一只猫学着烤面包的故事。"]
+    ]
+  },
+  {
+    "w": "playful",
+    "p": "/ˈpleɪfl/",
+    "pos": "adj.",
+    "zh": "爱玩的；顽皮的",
+    "e": "🐾",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["Two playful otters slid down the muddy riverbank into the stream.", "两只爱玩的水獭顺着泥泞的河岸滑进了小溪里。"],
+      ["The playful kitten batted at the dangling yarn ball.", "顽皮的小猫伸出爪子拍打着悬垂的毛线球。"]
+    ]
+  },
+  {
+    "w": "cute",
+    "p": "/kjuːt/",
+    "pos": "adj.",
+    "zh": "可爱的",
+    "e": "🐼",
+    "cat": "feelings",
+    "grade": 1,
+    "ex": [
+      ["Look at that cute baby panda munching on bamboo shoots!", "快看那只正在啃竹笋的可爱熊猫宝宝！"],
+      ["My cousin has a cute bunny backpack with floppy ears.", "我表妹有一个带垂耳朵的可爱兔子书包。"]
+    ]
+  },
+  {
+    "w": "lovely",
+    "p": "/ˈlʌvli/",
+    "pos": "adj.",
+    "zh": "可爱的；迷人的",
+    "e": "🌸",
+    "cat": "feelings",
+    "grade": 2,
+    "ex": [
+      ["What a lovely spring morning for a bike ride in the park!", "多么迷人的春日清晨，真适合去公园骑车！"],
+      ["Auntie gave me a lovely music box with a dancing swan.", "阿姨送了我一个精巧可爱的八音盒，上面有只跳舞的天鹅。"]
+    ]
+  },
+  {
+    "w": "pretty",
+    "p": "/ˈprɪti/",
+    "pos": "adj.",
+    "zh": "漂亮的；好看的",
+    "e": "🦋",
+    "cat": "feelings",
+    "grade": 2,
+    "ex": [
+      ["A pretty blue butterfly landed gently on my backpack.", "一只漂亮的蓝色蝴蝶轻轻落在了我的书包上。"],
+      ["We picked up pretty striped seashells along the sandy beach.", "我们在沙滩上捡了许多漂亮的条纹贝壳。"]
+    ]
+  },
+  {
+    "w": "beautiful",
+    "p": "/ˈbjuːtɪfl/",
+    "pos": "adj.",
+    "zh": "美丽的；优美的",
+    "e": "🌺",
+    "cat": "feelings",
+    "grade": 2,
+    "ex": [
+      ["A beautiful double rainbow stretched across the sky after the shower.", "阵雨过后，一道美丽的双彩虹横跨天际。"],
+      ["She played a beautiful melody on her wooden flute.", "她用木笛吹奏了一段优美的旋律。"]
+    ]
+  },
+  {
+    "w": "handsome",
+    "p": "/ˈhænsəm/",
+    "pos": "adj.",
+    "zh": "英俊的；帅气的",
+    "e": "🤴",
+    "cat": "feelings",
+    "grade": 3,
+    "ex": [
+      ["My brother looked very handsome in his tiny bow tie for the concert.", "弟弟戴着小领结去参加音乐会，看起来帅气极了。"],
+      ["A handsome peacock fanned out its emerald tail feathers.", "一只漂亮的雄孔雀展开了它翠绿色的尾羽。"]
+    ]
+  },
+  {
+    "w": "neat",
+    "p": "/niːt/",
+    "pos": "adj.",
+    "zh": "整洁的；工整的",
+    "e": "📓",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["Her handwriting is so neat that it looks like printed letters.", "她的字写得非常工整，简直像印刷体一样。"],
+      ["Keep your desk neat so you can find your eraser right away.", "保持书桌整洁，这样你就能马上找到橡皮。"]
+    ]
+  },
+  {
+    "w": "popular",
+    "p": "/ˈpɒpjələ/",
+    "pos": "adj.",
+    "zh": "受欢迎的；流行的",
+    "e": "⭐",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["Jump rope is the most popular recess game in our school.", "跳绳是我们学校课间最受欢迎的游戏。"],
+      ["That comic book series is popular with kids all over the city.", "那套漫画书在全市小朋友中都很受欢迎。"]
+    ]
+  },
+  {
+    "w": "famous",
+    "p": "/ˈfeɪməs/",
+    "pos": "adj.",
+    "zh": "著名的；出名的",
+    "e": "🏛️",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["China is famous for the Great Wall and giant pandas.", "中国以长城和大熊猫而闻名世界。"],
+      ["The famous children's author visited our school library today.", "那位著名的儿童文学作家今天来参观了我们学校图书馆。"]
+    ]
+  },
+  {
+    "w": "rich",
+    "p": "/rɪtʃ/",
+    "pos": "adj.",
+    "zh": "富有的；丰富的",
+    "e": "👑",
+    "cat": "feelings",
+    "grade": 3,
+    "ex": [
+      ["The rich merchant in the folktale shared gold coins with the village.", "民间故事里那位富有的商人把金币分给了村民们。"],
+      ["Oranges are rich in vitamin C, which helps keep colds away.", "橙子富含维生素C，有助于预防感冒。"]
+    ]
+  },
+  {
+    "w": "poor",
+    "p": "/pɔː/",
+    "pos": "adj.",
+    "zh": "贫穷的；可怜的",
+    "e": "🩹",
+    "cat": "feelings",
+    "grade": 3,
+    "ex": [
+      ["Poor little puppy—it stepped on a tiny thorn in the yard!", "可怜的小狗，它在院子里踩到了一根小刺！"],
+      ["The kind baker gave warm bread to poor travelers every winter.", "善良的面包师每年冬天都会把热面包送给贫穷的旅人。"]
+    ]
+  },
+  {
+    "w": "young",
+    "p": "/jʌŋ/",
+    "pos": "adj.",
+    "zh": "年轻的；年幼的",
+    "e": "🐣",
+    "cat": "feelings",
+    "grade": 2,
+    "ex": [
+      ["Young kangaroos ride safely inside their mothers' pouches.", "幼小的袋鼠安全地待在妈妈的育儿袋里。"],
+      ["You are never too young to learn how to protect nature.", "年纪再小，也可以开始学习如何保护大自然。"]
+    ]
+  },
+  {
+    "w": "old",
+    "p": "/əʊld/",
+    "pos": "adj.",
+    "zh": "年老的；古老的",
+    "e": "👴",
+    "cat": "feelings",
+    "grade": 1,
+    "ex": [
+      ["An old stone bridge crosses the clear river near my grandpa's town.", "我爷爷住的小镇旁有一座古老的石桥横跨清澈的小河。"],
+      ["How old is your tortoise? Ours just turned twelve!", "你的乌龟几岁啦？我们家的刚满十二岁！"]
+    ]
+  },
+  {
+    "w": "tall",
+    "p": "/tɔːl/",
+    "pos": "adj.",
+    "zh": "高的；高大的",
+    "e": "🦒",
+    "cat": "feelings",
+    "grade": 1,
+    "ex": [
+      ["A tall giraffe can nibble leaves from the very top of the tree.", "高大的长颈鹿能吃到树梢最顶端的叶子。"],
+      ["Dad marked how tall I grew on the kitchen doorframe.", "爸爸在厨房门框上记下了我长高了多少。"]
+    ]
+  },
+  {
+    "w": "short",
+    "p": "/ʃɔːt/",
+    "pos": "adj.",
+    "zh": "矮的；短的",
+    "e": "📏",
+    "cat": "feelings",
+    "grade": 1,
+    "ex": [
+      ["The corgi has short legs, yet it runs surprisingly fast!", "这只柯基腿虽然短短的，跑起来却快得惊人！"],
+      ["Winter days are short, so streetlights turn on early.", "冬天的白天很短，所以路灯很早就亮起来了。"]
+    ]
+  },
+  {
+    "w": "slim",
+    "p": "/slɪm/",
+    "pos": "adj.",
+    "zh": "苗条的；纤细的",
+    "e": "🩰",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["The slim ballet dancer leaped gracefully across the stage.", "身材苗条的芭蕾舞者在舞台上优雅地跃起。"],
+      ["A slim silver bookmark slipped neatly between the pages.", "一枚纤薄的银色书签利落地夹进了书页之间。"]
+    ]
+  },
+  {
+    "w": "thin",
+    "p": "/θɪn/",
+    "pos": "adj.",
+    "zh": "瘦的；薄的",
+    "e": "📄",
+    "cat": "feelings",
+    "grade": 2,
+    "ex": [
+      ["Never walk on thin ice over a frozen pond.", "千万不要在结冰池塘的薄冰上行走。"],
+      ["My uncle is tall and thin, and he loves riding mountain bikes.", "我叔叔又高又瘦，特别喜欢骑山地自行车。"]
+    ]
+  },
+  {
+    "w": "fat",
+    "p": "/fæt/",
+    "pos": "adj.",
+    "zh": "胖的；肥的",
+    "e": "🐷",
+    "cat": "feelings",
+    "grade": 1,
+    "ex": [
+      ["A fat orange cat snoozed happily on the sunny windowsill.", "一只胖乎乎的橘猫在晒满太阳的窗台上美美地打盹。"],
+      ["Big fat raindrops began to splash against the bus window.", "大颗大颗的雨点开始噼里啪啦地打在公交车窗上。"]
+    ]
+  },
+  {
+    "w": "blind",
+    "p": "/blaɪnd/",
+    "pos": "adj.",
+    "zh": "失明的；盲的",
+    "e": "🦮",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["A trained guide dog helps its blind owner cross busy streets safely.", "训练有素的导盲犬能帮助盲人主人安全穿过繁忙的街道。"],
+      ["Bats are not really blind, though they use sound echoes at night.", "蝙蝠其实并不是瞎子，尽管它们夜间靠回声来导航。"]
+    ]
+  },
+  {
+    "w": "deaf",
+    "p": "/def/",
+    "pos": "adj.",
+    "zh": "失聪的；聋的",
+    "e": "🤟",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["We learned basic sign language to chat with our deaf friend.", "我们学了基础手语来和失聪的好朋友聊天。"],
+      ["The deaf composer Beethoven still created breathtaking music.", "失聪的作曲家贝多芬依然创作出了令人惊叹的乐曲。"]
+    ]
+  },
+  {
+    "w": "awake",
+    "p": "/əˈweɪk/",
+    "pos": "adj.",
+    "zh": "醒着的；清醒的",
+    "e": "👀",
+    "cat": "feelings",
+    "grade": 3,
+    "ex": [
+      ["Are you still awake? It is way past bedtime!", "你还醒着吗？早就过了睡觉时间啦！"],
+      ["The smell of toasted pancakes woke me wide awake on Sunday.", "周日煎饼的香味一下子把我香醒了。"]
+    ]
+  },
+  {
+    "w": "asleep",
+    "p": "/əˈsliːp/",
+    "pos": "adj.",
+    "zh": "睡着的",
+    "e": "💤",
+    "cat": "feelings",
+    "grade": 3,
+    "ex": [
+      ["Please tiptoe past the nursery because the baby is fast asleep.", "经过婴儿房时请踮起脚尖，宝宝正熟睡呢。"],
+      ["Our puppy fell asleep with its chin resting on my slipper.", "小狗把下巴枕在我的拖鞋上睡着了。"]
+    ]
+  },
+  {
+    "w": "alive",
+    "p": "/əˈlaɪv/",
+    "pos": "adj.",
+    "zh": "活着的；有生气的",
+    "e": "🌱",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["Every living plant needs sunlight and water to stay alive.", "每一株植物都需要阳光和水分才能存活。"],
+      ["The meadow came alive with buzzing bees and blooming wildflowers.", "蜜蜂嗡嗡飞舞、野花竞相绽放，整片草地充满生机。"]
+    ]
+  },
+  {
+    "w": "dead",
+    "p": "/ded/",
+    "pos": "adj.",
+    "zh": "枯萎的；失去生命的",
+    "e": "🍂",
+    "cat": "feelings",
+    "grade": 4,
+    "ex": [
+      ["We raked the dead autumn leaves into a giant crunchy pile.", "我们把枯落的秋叶耙成了一大堆踩上去沙沙响的叶子堆。"],
+      ["Oh no, my flashlight battery is dead right in the middle of the tent game!", "哎呀，帐篷游戏玩到一半，我的手电筒电池没电了！"]
+    ]
+  }
+]

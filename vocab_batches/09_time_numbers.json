@@ -1,0 +1,1432 @@
+[
+  {
+    "w": "zero",
+    "p": "/ˈzɪərəʊ/",
+    "pos": "num.",
+    "zh": "零；零度",
+    "e": "⭕",
+    "cat": "time",
+    "grade": 2,
+    "ex": [
+      ["Water freezes into ice when the temperature drops to zero.", "当温度降到零度时，水就会结成冰。"],
+      ["My little brother wrote a big round zero on the blackboard.", "我弟弟在黑板上画了一个又大又圆的数字零。"]
+    ]
+  },
+  {
+    "w": "one",
+    "p": "/wʌn/",
+    "pos": "num.",
+    "zh": "一；一个",
+    "e": "☝️",
+    "cat": "time",
+    "grade": 1,
+    "ex": [
+      ["Only one bright star twinkled above our tent at twilight.", "黄昏时，只有一颗明亮的星星在我们帐篷上方闪烁。"],
+      ["Please take one paintbrush and share the colors with your deskmate.", "请拿一支画笔，和你的同桌一起分享颜料。"]
+    ]
+  },
+  {
+    "w": "two",
+    "p": "/tuː/",
+    "pos": "num.",
+    "zh": "二；两个",
+    "e": "✌️",
+    "cat": "time",
+    "grade": 1,
+    "ex": [
+      ["Two fluffy ducklings paddled across the quiet garden pond.", "两只毛茸茸的小鸭子游过了安静的花园池塘。"],
+      ["Dad packed two warm cheese sandwiches for our hill hike.", "爸爸为我们的爬山郊游装了两份热腾腾的奶酪三明治。"]
+    ]
+  },
+  {
+    "w": "three",
+    "p": "/θriː/",
+    "pos": "num.",
+    "zh": "三；三个",
+    "e": "☘️",
+    "cat": "time",
+    "grade": 1,
+    "ex": [
+      ["A lucky green clover usually grows with three neat leaves.", "一株幸运的绿三叶草通常长着三片整齐的叶子。"],
+      ["We built three tall snowmen in front of the school gate.", "我们在校门口堆了三个高高的雪人。"]
+    ]
+  },
+  {
+    "w": "four",
+    "p": "/fɔː(r)/",
+    "pos": "num.",
+    "zh": "四；四个",
+    "e": "🍀",
+    "cat": "time",
+    "grade": 1,
+    "ex": [
+      ["Our wooden wagon rolls smoothly on four sturdy red wheels.", "我们的木头小推车靠四个结实的红轮子平稳地滚动。"],
+      ["Grandma baked four golden peach pies for the family picnic.", "奶奶为家庭野餐烤了四个金黄色的蜜桃派。"]
+    ]
+  },
+  {
+    "w": "five",
+    "p": "/faɪv/",
+    "pos": "num.",
+    "zh": "五；五个",
+    "e": "🖐️",
+    "cat": "time",
+    "grade": 1,
+    "ex": [
+      ["Hold up five fingers and count aloud with the music.", "伸出五根手指，跟着音乐大声数出来。"],
+      ["Five colorful kites danced high in the breezy blue sky.", "五只五颜六色的风筝在微风吹拂的蓝天上高高起舞。"]
+    ]
+  },
+  {
+    "w": "six",
+    "p": "/sɪks/",
+    "pos": "num.",
+    "zh": "六；六个",
+    "e": "🎲",
+    "cat": "time",
+    "grade": 1,
+    "ex": [
+      ["Leo cheered loudly when he rolled a six in the board game.", "利奥在棋盘游戏里掷出六点时大声欢呼起来。"],
+      ["Every little ant in our science jar has six tiny legs.", "我们科学观察罐里的每只小蚂蚁都有六条细小的腿。"]
+    ]
+  },
+  {
+    "w": "seven",
+    "p": "/ˈsevn/",
+    "pos": "num.",
+    "zh": "七；七个",
+    "e": "🌈",
+    "cat": "time",
+    "grade": 1,
+    "ex": [
+      ["After the rain, a rainbow showed seven glowing bands of color.", "雨后，一道彩虹呈现出七条绚丽的色带。"],
+      ["Our puppy learned seven funny tricks before turning one.", "我们的小狗在一岁前就学会了七个有趣的把戏。"]
+    ]
+  },
+  {
+    "w": "eight",
+    "p": "/eɪt/",
+    "pos": "num.",
+    "zh": "八；八个",
+    "e": "🐙",
+    "cat": "time",
+    "grade": 1,
+    "ex": [
+      ["The playful octopus waved all eight arms behind the aquarium glass.", "那只顽皮的章鱼在水族馆玻璃后面挥舞着八条腕足。"],
+      ["Mom sliced the round watermelon into eight juicy triangles.", "妈妈把圆圆的西瓜切成了八块多汁的三角形。"]
+    ]
+  },
+  {
+    "w": "nine",
+    "p": "/naɪn/",
+    "pos": "num.",
+    "zh": "九；九个",
+    "e": "🎈",
+    "cat": "time",
+    "grade": 1,
+    "ex": [
+      ["We tied nine shiny balloons to the back of Mina's chair.", "我们在米娜的椅背上系了九个亮闪闪的气球。"],
+      ["The small wooden shelf holds nine thick fairy tale books.", "那个小木架上放着九本厚厚的童话书。"]
+    ]
+  },
+  {
+    "w": "ten",
+    "p": "/ten/",
+    "pos": "num.",
+    "zh": "十；十个",
+    "e": "🙌",
+    "cat": "time",
+    "grade": 1,
+    "ex": [
+      ["Close your eyes and count to ten before you search for us.", "闭上眼睛数到十，然后再来找我们。"],
+      ["Ten yellow ducklings waddled in a straight line behind their mother.", "十只小黄鸭排成一条直线摇摇摆摆地跟在妈妈后面。"]
+    ]
+  },
+  {
+    "w": "eleven",
+    "p": "/ɪˈlevn/",
+    "pos": "num.",
+    "zh": "十一",
+    "e": "⚽",
+    "cat": "time",
+    "grade": 2,
+    "ex": [
+      ["A soccer team puts eleven eager players onto the grassy field.", "一支足球队会派十一名跃跃欲试的球员上草坪比赛。"],
+      ["Maya collected eleven smooth seashells along the sandy shore.", "玛雅在沙滩上捡了十一枚光滑的贝壳。"]
+    ]
+  },
+  {
+    "w": "twelve",
+    "p": "/twelv/",
+    "pos": "num.",
+    "zh": "十二",
+    "e": "🕛",
+    "cat": "time",
+    "grade": 2,
+    "ex": [
+      ["Look at the wall clock—there are twelve numbers around its face.", "看看墙上的挂钟——表盘周围一共有十二个数字。"],
+      ["Aunt Lily brought twelve chocolate cupcakes in a pink box.", "莉莉阿姨用一个粉红盒子带来了十二个巧克力纸杯蛋糕。"]
+    ]
+  },
+  {
+    "w": "thirteen",
+    "p": "/ˌθɜːˈtiːn/",
+    "pos": "num.",
+    "zh": "十三",
+    "e": "🧁",
+    "cat": "time",
+    "grade": 2,
+    "ex": [
+      ["My cousin turns thirteen next week and wants a skateboard.", "我表哥下周就满十三岁了，他想要一块滑板。"],
+      ["We counted thirteen paper cranes hanging near the classroom window.", "我们数了数教室窗边挂着十三只纸鹤。"]
+    ]
+  },
+  {
+    "w": "fourteen",
+    "p": "/ˌfɔːˈtiːn/",
+    "pos": "num.",
+    "zh": "十四",
+    "e": "🖍️",
+    "cat": "time",
+    "grade": 2,
+    "ex": [
+      ["There are fourteen bright crayons left inside my tin case.", "我的铁盒里还剩下十四支颜色鲜艳的蜡笔。"],
+      ["Fourteen wooden steps lead up to our cozy attic playroom.", "有十四级木台阶通向我们温馨的阁楼游戏室。"]
+    ]
+  },
+  {
+    "w": "fifteen",
+    "p": "/ˌfɪfˈtiːn/",
+    "pos": "num.",
+    "zh": "十五",
+    "e": "🍪",
+    "cat": "time",
+    "grade": 2,
+    "ex": [
+      ["Our school bus stops here at fifteen minutes past seven.", "我们的校车在七点过十五分的时候停在这里。"],
+      ["We baked fifteen star-shaped cookies coated with sweet sugar.", "我们烤了十五块裹着甜甜糖霜的星星曲奇。"]
+    ]
+  },
+  {
+    "w": "sixteen",
+    "p": "/ˌsɪksˈtiːn/",
+    "pos": "num.",
+    "zh": "十六",
+    "e": "🧩",
+    "cat": "time",
+    "grade": 2,
+    "ex": [
+      ["This wooden animal puzzle has sixteen chunky pieces to match.", "这个木头动物拼图有十六块厚实的拼片需要配对。"],
+      ["Sixteen students signed up for the afternoon robotics club.", "十六名同学报名参加了下午的机器人社团。"]
+    ]
+  },
+  {
+    "w": "seventeen",
+    "p": "/ˌsevnˈtiːn/",
+    "pos": "num.",
+    "zh": "十七",
+    "e": "🦋",
+    "cat": "time",
+    "grade": 2,
+    "ex": [
+      ["In the greenhouse, we spotted seventeen blue butterflies resting on flowers.", "在温室里，我们发现了十七只停在花朵上的蓝蝴蝶。"],
+      ["Jack skipped the jump rope seventeen times without tripping once.", "杰克一口气跳了十七下跳绳，一次也没有绊倒。"]
+    ]
+  },
+  {
+    "w": "eighteen",
+    "p": "/ˌeɪˈtiːn/",
+    "pos": "num.",
+    "zh": "十八",
+    "e": "🎸",
+    "cat": "time",
+    "grade": 2,
+    "ex": [
+      ["My older sister plays in a youth band with eighteen members.", "我姐姐在一个有十八名成员的青年乐队里演奏。"],
+      ["There are eighteen little holes on the mini golf course.", "这个迷你高尔夫球场一共有十八个小洞。"]
+    ]
+  },
+  {
+    "w": "nineteen",
+    "p": "/ˌnaɪnˈtiːn/",
+    "pos": "num.",
+    "zh": "十九",
+    "e": "🍓",
+    "cat": "time",
+    "grade": 2,
+    "ex": [
+      ["We picked nineteen plump strawberries from the sunny farm patch.", "我们在阳光充足的农场瓜果地里摘了十九颗饱满的草莓。"],
+      ["Nineteen cheerful children waved from the bright yellow tour bus.", "十九个开心的孩子从亮黄色的观光大巴里挥手致意。"]
+    ]
+  },
+  {
+    "w": "twenty",
+    "p": "/ˈtwenti/",
+    "pos": "num.",
+    "zh": "二十",
+    "e": "🪙",
+    "cat": "time",
+    "grade": 2,
+    "ex": [
+      ["Sam saved twenty shiny coins inside his ceramic piggy bank.", "山姆在他的陶瓷小猪存钱罐里存了二十枚亮晶晶的硬币。"],
+      ["Twenty little saplings were planted along the park trail today.", "今天公园小路两旁种下了二十棵小树苗。"]
+    ]
+  },
+  {
+    "w": "thirty",
+    "p": "/ˈθɜːti/",
+    "pos": "num.",
+    "zh": "三十",
+    "e": "📚",
+    "cat": "time",
+    "grade": 3,
+    "ex": [
+      ["April and June each have exactly thirty days on the calendar.", "日历上四月和六月每个月都正好有三十天。"],
+      ["Our class read thirty picture books together during reading month.", "在阅读月期间，我们班一起读了三十本绘本。"]
+    ]
+  },
+  {
+    "w": "forty",
+    "p": "/ˈfɔːti/",
+    "pos": "num.",
+    "zh": "四十",
+    "e": "🪑",
+    "cat": "time",
+    "grade": 3,
+    "ex": [
+      ["Forty neat wooden desks fill our sunlit third-grade classroom.", "四十张整齐的木课桌摆满了我们洒满阳光的三年级教室。"],
+      ["Each music lesson lasts forty lively minutes with lots of singing.", "每节音乐课持续四十分钟，充满了欢快的歌声。"]
+    ]
+  },
+  {
+    "w": "fifty",
+    "p": "/ˈfɪfti/",
+    "pos": "num.",
+    "zh": "五十",
+    "e": "🐟",
+    "cat": "time",
+    "grade": 3,
+    "ex": [
+      ["Over fifty golden carp swam toward the breadcrumbs we tossed.", "超过五十条金色鲤鱼游向了我们撒下的面包屑。"],
+      ["Grandpa cycled fifty kilometers along the riverside bike path.", "爷爷沿着河边自行车道骑了五十公里。"]
+    ]
+  },
+  {
+    "w": "sixty",
+    "p": "/ˈsɪksti/",
+    "pos": "num.",
+    "zh": "六十",
+    "e": "⏱️",
+    "cat": "time",
+    "grade": 3,
+    "ex": [
+      ["Sixty ticking seconds make one full minute on a stopwatch.", "秒表上滴答走过六十秒就是整整一分钟。"],
+      ["My grandmother celebrated her sixty years of life with a garden party.", "我奶奶办了一场花园派对来庆祝她的六十岁生日。"]
+    ]
+  },
+  {
+    "w": "seventy",
+    "p": "/ˈsevnti/",
+    "pos": "num.",
+    "zh": "七十",
+    "e": "🌳",
+    "cat": "time",
+    "grade": 3,
+    "ex": [
+      ["The giant oak tree in our village is more than seventy years old.", "我们村里那棵巨大的橡树已经有七十多岁了。"],
+      ["We folded seventy paper stars to decorate the school hallway.", "我们折了七十颗纸星星来装饰学校走廊。"]
+    ]
+  },
+  {
+    "w": "eighty",
+    "p": "/ˈeɪti/",
+    "pos": "num.",
+    "zh": "八十",
+    "e": "🚂",
+    "cat": "time",
+    "grade": 3,
+    "ex": [
+      ["I loved the adventure story about traveling around the world in eighty days.", "我特别喜欢那个八十天环游世界的冒险故事。"],
+      ["This long comic book has eighty colorful pages full of laughs.", "这本厚漫画书有八十页色彩缤纷、充满欢笑的内容。"]
+    ]
+  },
+  {
+    "w": "ninety",
+    "p": "/ˈnaɪnti/",
+    "pos": "num.",
+    "zh": "九十",
+    "e": "📐",
+    "cat": "time",
+    "grade": 3,
+    "ex": [
+      ["A neat square corner always measures ninety degrees in math.", "在数学里，一个工整的直角总是九十度。"],
+      ["The friendly whale swam ninety meters beneath the sparkling waves.", "那头友善的鲸鱼在波光粼粼的海浪下九十米处游动。"]
+    ]
+  },
+  {
+    "w": "hundred",
+    "p": "/ˈhʌndrəd/",
+    "pos": "num.",
+    "zh": "一百；百",
+    "e": "💯",
+    "cat": "time",
+    "grade": 3,
+    "ex": [
+      ["Emma smiled proudly when she scored one hundred on her spelling quiz.", "艾玛在拼写测验中得了一百分，自豪地笑了起来。"],
+      ["More than a hundred lanterns glowed softly above the night market.", "一百多盏灯笼在夜市上方发出柔和的光芒。"]
+    ]
+  },
+  {
+    "w": "thousand",
+    "p": "/ˈθaʊznd/",
+    "pos": "num.",
+    "zh": "一千；千",
+    "e": "✨",
+    "cat": "time",
+    "grade": 4,
+    "ex": [
+      ["A thousand tiny fireflies lit up the meadow like fallen stars.", "一千只小小的萤火虫点亮了草地，就像散落的星星。"],
+      ["Our town library holds several thousand adventure books for kids.", "我们镇上的图书馆收藏了好几千本儿童冒险读物。"]
+    ]
+  },
+  {
+    "w": "million",
+    "p": "/ˈmɪljən/",
+    "pos": "num.",
+    "zh": "一百万",
+    "e": "🌌",
+    "cat": "time",
+    "grade": 6,
+    "ex": [
+      ["Dinosaurs roamed our green planet many million years ago.", "许许多多百万年前，恐龙曾在我们这颗绿色星球上漫步。"],
+      ["Over a million visitors admire the ancient palace museum every year.", "每年有一百多万名游客前来参观这座古老的宫殿博物馆。"]
+    ]
+  },
+  {
+    "w": "first",
+    "p": "/fɜːst/",
+    "pos": "num.",
+    "zh": "第一；首先",
+    "e": "🥇",
+    "cat": "time",
+    "grade": 3,
+    "ex": [
+      ["Ben dashed across the finish line and won first prize in the relay.", "本冲过终点线，在接力赛中赢得了第一名。"],
+      ["January is the very first month that welcomes a brand-new year.", "一月是迎接全新一年的第一个月份。"]
+    ]
+  },
+  {
+    "w": "second",
+    "p": "/ˈsekənd/",
+    "pos": "num.",
+    "zh": "第二；秒",
+    "e": "🥈",
+    "cat": "time",
+    "grade": 3,
+    "ex": [
+      ["Our art studio is on the second floor next to the music room.", "我们的美术教室在二楼，紧挨着音乐室。"],
+      ["Hold still for just one second while I snap your photo.", "请保持不动一秒钟，我来给你拍张照。"]
+    ]
+  },
+  {
+    "w": "third",
+    "p": "/θɜːd/",
+    "pos": "num.",
+    "zh": "第三",
+    "e": "🥉",
+    "cat": "time",
+    "grade": 3,
+    "ex": [
+      ["After two rainy mornings, the third day brought bright sunshine.", "连着下了两个早上的雨后，第三天迎来了明媚的阳光。"],
+      ["Lily sits in the third row beside the potted fern.", "莉莉坐在第三排，旁边放着一盆蕨类植物。"]
+    ]
+  },
+  {
+    "w": "fourth",
+    "p": "/fɔːθ/",
+    "pos": "num.",
+    "zh": "第四",
+    "e": "🏅",
+    "cat": "time",
+    "grade": 3,
+    "ex": [
+      ["Thursday is the fourth workday of a busy school week.", "星期四是忙碌上学周里的第四个学习日。"],
+      ["My cousin just moved into fourth grade and loves science experiments.", "我表弟刚升入四年级，特别喜欢做科学实验。"]
+    ]
+  },
+  {
+    "w": "fifth",
+    "p": "/fɪfθ/",
+    "pos": "num.",
+    "zh": "第五",
+    "e": "⭐",
+    "cat": "time",
+    "grade": 3,
+    "ex": [
+      ["We cheered when our kite flew higher than ever on the fifth try.", "第五次试飞时，我们的风筝飞得比以往任何时候都高，大家欢呼起来。"],
+      ["The bakery is the fifth little shop on the left side of the street.", "那家面包店是街道左边数起的第五家小店。"]
+    ]
+  },
+  {
+    "w": "sixth",
+    "p": "/sɪksθ/",
+    "pos": "num.",
+    "zh": "第六",
+    "e": "📖",
+    "cat": "time",
+    "grade": 4,
+    "ex": [
+      ["In the sixth chapter, the brave fox discovers a hidden map.", "在第六章里，勇敢的小狐狸发现了一张藏起来的地图。"],
+      ["My sister will graduate from sixth grade next summer.", "我姐姐明年夏天就要从六年级毕业了。"]
+    ]
+  },
+  {
+    "w": "seventh",
+    "p": "/ˈsevnθ/",
+    "pos": "num.",
+    "zh": "第七",
+    "e": "🎻",
+    "cat": "time",
+    "grade": 4,
+    "ex": [
+      ["Our family lives on the seventh floor with a view of the harbor.", "我们家住在七楼，可以望见海港的风景。"],
+      ["Tom walked onto the stage as the seventh violin player tonight.", "汤姆今晚作为第七位小提琴手走上了舞台。"]
+    ]
+  },
+  {
+    "w": "eighth",
+    "p": "/eɪtθ/",
+    "pos": "num.",
+    "zh": "第八",
+    "e": "🎂",
+    "cat": "time",
+    "grade": 4,
+    "ex": [
+      ["Noah invited all his teammates to his eighth birthday picnic.", "诺亚邀请了所有队友来参加他的八岁生日野餐。"],
+      ["August is the eighth month and often the warmest time of summer.", "八月是一年中的第八个月，也常常是夏天最暖和的时候。"]
+    ]
+  },
+  {
+    "w": "ninth",
+    "p": "/naɪnθ/",
+    "pos": "num.",
+    "zh": "第九",
+    "e": "🍂",
+    "cat": "time",
+    "grade": 4,
+    "ex": [
+      ["September is the ninth month, right when new school terms begin.", "九月是第九个月，正好是新学期开始的时候。"],
+      ["The ninth card in the deck has a smiling golden lion on it.", "这副牌里的第九张上面画着一只微笑的金狮子。"]
+    ]
+  },
+  {
+    "w": "tenth",
+    "p": "/tenθ/",
+    "pos": "num.",
+    "zh": "第十",
+    "e": "🚩",
+    "cat": "time",
+    "grade": 4,
+    "ex": [
+      ["Our school celebrated its tenth annual sports day with colorful flags.", "我们学校挂起彩旗，庆祝第十届年度运动会。"],
+      ["Turn right at the tenth lamppost and you will see the ice rink.", "在第十根路灯杆处右转，你就会看到滑冰场。"]
+    ]
+  },
+  {
+    "w": "eleventh",
+    "p": "/ɪˈlevnθ/",
+    "pos": "num.",
+    "zh": "第十一",
+    "e": "🍁",
+    "cat": "time",
+    "grade": 5,
+    "ex": [
+      ["November is the eleventh month, when crisp winds blow across the hills.", "十一月是第十一个月，那时清冽的风会吹过山坡。"],
+      ["We planted our eleventh sunflower seed at the end of the garden row.", "我们在菜园那一排的末尾种下了第十一颗向日葵种子。"]
+    ]
+  },
+  {
+    "w": "twelfth",
+    "p": "/twelfθ/",
+    "pos": "num.",
+    "zh": "第十二",
+    "e": "❄️",
+    "cat": "time",
+    "grade": 5,
+    "ex": [
+      ["December is the twelfth and final month of every calendar year.", "十二月是每个公历年的第十二个月，也是最后一个月。"],
+      ["Mia reached the twelfth puzzle level after practicing all afternoon.", "米娅练了一整个下午，终于闯到了第十二关拼图。"]
+    ]
+  },
+  {
+    "w": "twentieth",
+    "p": "/ˈtwentiəθ/",
+    "pos": "num.",
+    "zh": "第二十",
+    "e": "🗓️",
+    "cat": "time",
+    "grade": 5,
+    "ex": [
+      ["Our class art exhibition opens on the twentieth of May.", "我们班的美术展览将于五月二十日开幕。"],
+      ["Airplanes and computers changed daily life during the twentieth century.", "飞机和电脑在二十世纪改变了人们的日常生活。"]
+    ]
+  },
+  {
+    "w": "once",
+    "p": "/wʌns/",
+    "pos": "adv.",
+    "zh": "一次；曾经",
+    "e": "☝️",
+    "cat": "time",
+    "grade": 3,
+    "ex": [
+      ["We visit the science museum once a month with our teacher.", "我们每个月都会和老师一起去一次科学博物馆。"],
+      ["Once upon a time, a tiny dragon lived inside a teapot.", "从前，有一条小小龙住在一把茶壶里。"]
+    ]
+  },
+  {
+    "w": "twice",
+    "p": "/twaɪs/",
+    "pos": "adv.",
+    "zh": "两次；两倍",
+    "e": "🪥",
+    "cat": "time",
+    "grade": 3,
+    "ex": [
+      ["Dentists remind children to brush their teeth twice every day.", "牙医提醒小朋友们每天要刷两次牙。"],
+      ["Knock twice on the wooden cabin door before stepping inside.", "走进小木屋前，先敲两下木门。"]
+    ]
+  },
+  {
+    "w": "half",
+    "p": "/hɑːf/",
+    "pos": "n.",
+    "zh": "一半；半个",
+    "e": "🌗",
+    "cat": "time",
+    "grade": 3,
+    "ex": [
+      ["I broke the warm muffin in half and gave the bigger piece to Toby.", "我把热松饼掰成两半，把大一点的那块给了托比。"],
+      ["The movie starts at half past six, so let's grab our popcorn now.", "电影六点半开场，咱们现在去买爆米花吧。"]
+    ]
+  },
+  {
+    "w": "quarter",
+    "p": "/ˈkwɔːtə(r)/",
+    "pos": "n.",
+    "zh": "一刻钟；四分之一",
+    "e": "🍕",
+    "cat": "time",
+    "grade": 5,
+    "ex": [
+      ["School ends at a quarter to four every sunny afternoon.", "每个晴朗的下午，学校都在三点四十五分放学。"],
+      ["Each friend got one quarter of the cheesy mushroom pizza.", "每位朋友都分到了四分之一块芝士蘑菇披萨。"]
+    ]
+  },
+  {
+    "w": "pair",
+    "p": "/peə(r)/",
+    "pos": "n.",
+    "zh": "一双；一对",
+    "e": "🧤",
+    "cat": "time",
+    "grade": 3,
+    "ex": [
+      ["Don't forget a warm pair of mittens before playing in the snow.", "去雪地里玩之前，别忘了带上一双暖和的手套。"],
+      ["A pair of white swans glided peacefully across the mirror-like lake.", "一对白天鹅静静地滑过如镜子般的湖面。"]
+    ]
+  },
+  {
+    "w": "double",
+    "p": "/ˈdʌbl/",
+    "pos": "adj.",
+    "zh": "双倍的；两层的",
+    "e": "🍦",
+    "cat": "time",
+    "grade": 5,
+    "ex": [
+      ["On hot days, Leo loves ordering a double scoop of mango ice cream.", "大热天里，利奥最喜欢点一个双球芒果冰淇淋。"],
+      ["We rode upstairs on a bright red double-decker bus through the city.", "我们坐在一辆亮红色双层巴士的上层穿梭在城市中。"]
+    ]
+  },
+  {
+    "w": "time",
+    "p": "/taɪm/",
+    "pos": "n.",
+    "zh": "时间；次数",
+    "e": "⏰",
+    "cat": "time",
+    "grade": 1,
+    "ex": [
+      ["What time does the magic puppet show start at the park?", "公园里的魔术木偶戏几点开始呀？"],
+      ["We had such a joyful time building sandcastles by the ocean.", "我们在海边堆沙堡，度过了一段多么快乐的时光。"]
+    ]
+  },
+  {
+    "w": "moment",
+    "p": "/ˈməʊmənt/",
+    "pos": "n.",
+    "zh": "片刻；瞬间",
+    "e": "⏳",
+    "cat": "time",
+    "grade": 4,
+    "ex": [
+      ["Wait just a moment while I tie my bright orange shoelaces.", "请稍等片刻，我把亮橙色的鞋带系好。"],
+      ["Seeing the baby panda sneeze was the funniest moment of our trip.", "看到熊猫宝宝打喷嚏是我们旅途中最搞笑的一瞬间。"]
+    ]
+  },
+  {
+    "w": "minute",
+    "p": "/ˈmɪnɪt/",
+    "pos": "n.",
+    "zh": "分钟；一会儿",
+    "e": "⏲️",
+    "cat": "time",
+    "grade": 3,
+    "ex": [
+      ["Our kitchen timer rings after ten minutes so the cookies never burn.", "厨房定时器十分钟后会响铃，这样曲奇就绝不会烤糊。"],
+      ["It only takes five minutes to walk from my house to the library.", "从我家走到图书馆只需要五分钟。"]
+    ]
+  },
+  {
+    "w": "hour",
+    "p": "/ˈaʊə(r)/",
+    "pos": "n.",
+    "zh": "小时；钟头",
+    "e": "⌛",
+    "cat": "time",
+    "grade": 3,
+    "ex": [
+      ["We spent a whole hour watching colorful fish glide through the reef.", "我们整整看了一个小时五彩斑斓的鱼儿在珊瑚礁间穿梭。"],
+      ["The high-speed train reached the coastal city in just one hour.", "高铁只用了一个小时就抵达了那座海滨城市。"]
+    ]
+  },
+  {
+    "w": "day",
+    "p": "/deɪ/",
+    "pos": "n.",
+    "zh": "一天；白天",
+    "e": "☀️",
+    "cat": "time",
+    "grade": 1,
+    "ex": [
+      ["What a breezy, bright day for flying our paper airplanes!", "多么微风习习、阳光灿烂的一天，真适合放纸飞机！"],
+      ["Owls love sleeping during the day and waking up under the moon.", "猫头鹰喜欢在白天睡觉，在月光下醒来。"]
+    ]
+  },
+  {
+    "w": "week",
+    "p": "/wiːk/",
+    "pos": "n.",
+    "zh": "星期；一周",
+    "e": "📆",
+    "cat": "time",
+    "grade": 2,
+    "ex": [
+      ["There are seven wonderful days in every week of the year.", "一年里的每一周都有七个美好的日子。"],
+      ["Our class takes turns watering the classroom plants each week.", "我们班每周轮流给教室里的植物浇水。"]
+    ]
+  },
+  {
+    "w": "weekend",
+    "p": "/ˌwiːkˈend/",
+    "pos": "n.",
+    "zh": "周末",
+    "e": "🏕️",
+    "cat": "time",
+    "grade": 3,
+    "ex": [
+      ["This weekend, my family plans to camp beside the crystal lake.", "这个周末，我们全家打算去清澈的湖边露营。"],
+      ["I love sleeping in a little longer on a cozy rainy weekend.", "我喜欢在惬意的雨天周末多睡一会儿懒觉。"]
+    ]
+  },
+  {
+    "w": "weekday",
+    "p": "/ˈwiːkdeɪ/",
+    "pos": "n.",
+    "zh": "工作日；平日",
+    "e": "🎒",
+    "cat": "time",
+    "grade": 4,
+    "ex": [
+      ["Every weekday, I pack my backpack and catch the morning shuttle.", "每个上学日，我都会背好书包去赶早班车。"],
+      ["The neighborhood bakery opens extra early on every weekday.", "社区面包店每个工作日都开得特别早。"]
+    ]
+  },
+  {
+    "w": "month",
+    "p": "/mʌnθ/",
+    "pos": "n.",
+    "zh": "月份；一个月",
+    "e": "📅",
+    "cat": "time",
+    "grade": 3,
+    "ex": [
+      ["February is the shortest month, yet it brings lots of winter fun.", "二月是最短的一个月，但它带来了许多冬日乐趣。"],
+      ["Next month, our school choir will sing at the city theater.", "下个月，我们学校的合唱团要去市剧院演出。"]
+    ]
+  },
+  {
+    "w": "year",
+    "p": "/jɪə(r)/",
+    "pos": "n.",
+    "zh": "年；年度",
+    "e": "🎊",
+    "cat": "time",
+    "grade": 2,
+    "ex": [
+      ["Earth travels all the way around the sun once every year.", "地球每年绕太阳公转整整一圈。"],
+      ["Last year I learned to swim, and this year I am learning to skate.", "去年我学会了游泳，今年我在学滑冰。"]
+    ]
+  },
+  {
+    "w": "century",
+    "p": "/ˈsentʃəri/",
+    "pos": "n.",
+    "zh": "世纪；一百年",
+    "e": "🏛️",
+    "cat": "time",
+    "grade": 6,
+    "ex": [
+      ["That stone bridge has stood safely above the river for over a century.", "那座石桥已经在河面上安稳矗立了一个多世纪。"],
+      ["Children today are growing up in the exciting twenty-first century.", "今天的孩子们正成长在令人振奋的二十一世纪。"]
+    ]
+  },
+  {
+    "w": "age",
+    "p": "/eɪdʒ/",
+    "pos": "n.",
+    "zh": "年龄；时代",
+    "e": "🎈",
+    "cat": "time",
+    "grade": 3,
+    "ex": [
+      ["At the age of six, Chloe rode a two-wheel bicycle all by herself.", "六岁那年，克洛伊就自己骑上了两轮自行车。"],
+      ["You can tell an old pine tree's age by counting the rings in its trunk.", "数一数老松树树干上的年轮，就能知道它的树龄。"]
+    ]
+  },
+  {
+    "w": "past",
+    "p": "/pɑːst/",
+    "pos": "n.",
+    "zh": "过去；往昔",
+    "e": "🦕",
+    "cat": "time",
+    "grade": 5,
+    "ex": [
+      ["Old black-and-white photos show how people lived in the past.", "黑白老照片展示了人们在过去是如何生活的。"],
+      ["Grandpa loves telling funny tales from his childhood in the past.", "爷爷喜欢讲他过去童年时的趣事。"]
+    ]
+  },
+  {
+    "w": "present",
+    "p": "/ˈpreznt/",
+    "pos": "n.",
+    "zh": "现在；目前",
+    "e": "🌟",
+    "cat": "time",
+    "grade": 6,
+    "ex": [
+      ["Try to enjoy the present instead of worrying too much about tomorrow.", "试着享受现在，不要为明天过度担忧。"],
+      ["At present, our robotics team is building a little solar-powered car.", "目前，我们的机器人小组正在制作一辆太阳能小车。"]
+    ]
+  },
+  {
+    "w": "future",
+    "p": "/ˈfjuːtʃə(r)/",
+    "pos": "n.",
+    "zh": "未来；将来",
+    "e": "🚀",
+    "cat": "time",
+    "grade": 5,
+    "ex": [
+      ["In the future, maybe flying bicycles will zoom above green parks.", "在未来，也许会飞的自行车会在绿色的公园上空穿梭。"],
+      ["Nora dreams of becoming an ocean explorer in the future.", "诺拉梦想将来成为一名海洋探险家。"]
+    ]
+  },
+  {
+    "w": "morning",
+    "p": "/ˈmɔːnɪŋ/",
+    "pos": "n.",
+    "zh": "早晨；上午",
+    "e": "🌅",
+    "cat": "time",
+    "grade": 1,
+    "ex": [
+      ["Little sparrows sing outside my window every sunny morning.", "每个晴朗的早晨，小麻雀都在我窗外欢快地歌唱。"],
+      ["Good morning, everyone! Who is ready for a fun science class?", "大家早上好！谁准备好上有趣的科学课啦？"]
+    ]
+  },
+  {
+    "w": "noon",
+    "p": "/nuːn/",
+    "pos": "n.",
+    "zh": "中午；正午",
+    "e": "🌞",
+    "cat": "time",
+    "grade": 3,
+    "ex": [
+      ["At noon, the sun sits high overhead and our shadows shrink tiny.", "正午时分，太阳高悬头顶，我们的影子缩得小小的。"],
+      ["The cafeteria fills with delicious soup smells right at noon.", "一到中午，食堂里就飘满了美味的汤香。"]
+    ]
+  },
+  {
+    "w": "afternoon",
+    "p": "/ˌɑːftəˈnuːn/",
+    "pos": "n.",
+    "zh": "下午",
+    "e": "🌤️",
+    "cat": "time",
+    "grade": 1,
+    "ex": [
+      ["We played badminton on the grassy lawn all Saturday afternoon.", "整个星期六下午，我们都在草坪上打羽毛球。"],
+      ["After a short nap, Grandma serves warm scones in the afternoon.", "午睡片刻后，奶奶会在下午端出热乎乎的司康饼。"]
+    ]
+  },
+  {
+    "w": "evening",
+    "p": "/ˈiːvnɪŋ/",
+    "pos": "n.",
+    "zh": "傍晚；晚上",
+    "e": "🌆",
+    "cat": "time",
+    "grade": 2,
+    "ex": [
+      ["Pink and orange clouds painted the sky on a calm summer evening.", "平静的夏夜傍晚，粉色和橙色的云霞染红了天空。"],
+      ["Our whole family plays word games together every Friday evening.", "每个星期五晚上，我们全家人都会一起玩猜词游戏。"]
+    ]
+  },
+  {
+    "w": "night",
+    "p": "/naɪt/",
+    "pos": "n.",
+    "zh": "夜晚；黑夜",
+    "e": "🌙",
+    "cat": "time",
+    "grade": 1,
+    "ex": [
+      ["Crickets played a gentle lullaby in the garden all night long.", "蟋蟀整晚都在花园里演奏着轻柔的摇篮曲。"],
+      ["Dad always reads two funny story pages before saying good night.", "爸爸在说晚安前，总会给我读两页有趣的故事。"]
+    ]
+  },
+  {
+    "w": "midnight",
+    "p": "/ˈmɪdnaɪt/",
+    "pos": "n.",
+    "zh": "午夜；半夜",
+    "e": "🌌",
+    "cat": "time",
+    "grade": 4,
+    "ex": [
+      ["In the fairy tale, Cinderella's magic coach turned back at midnight.", "在童话故事里，灰姑娘的魔法马车在午夜变回了原样。"],
+      ["Fireworks bloomed across the harbor sky when the clock struck midnight.", "钟声敲响午夜十二点时，烟花在海港夜空中绚丽绽放。"]
+    ]
+  },
+  {
+    "w": "today",
+    "p": "/təˈdeɪ/",
+    "pos": "adv.",
+    "zh": "今天；当今",
+    "e": "📌",
+    "cat": "time",
+    "grade": 1,
+    "ex": [
+      ["Our art teacher is teaching us watercolor painting today.", "我们美术老师今天要教我们画水彩画。"],
+      ["I wore my yellow rain boots because puddles are everywhere today.", "今天到处都是水洼，所以我穿上了我的黄色雨靴。"]
+    ]
+  },
+  {
+    "w": "tomorrow",
+    "p": "/təˈmɒrəʊ/",
+    "pos": "adv.",
+    "zh": "明天；明日",
+    "e": "➡️",
+    "cat": "time",
+    "grade": 2,
+    "ex": [
+      ["Let's pack our picnic basket tonight so we can leave early tomorrow.", "咱们今晚就把野餐篮收拾好，明天一早就能出发。"],
+      ["The weather report says fluffy snowflakes might fall tomorrow.", "天气预报说明天可能会飘起蓬松的雪花。"]
+    ]
+  },
+  {
+    "w": "yesterday",
+    "p": "/ˈjestədeɪ/",
+    "pos": "adv.",
+    "zh": "昨天；昨日",
+    "e": "⬅️",
+    "cat": "time",
+    "grade": 2,
+    "ex": [
+      ["Yesterday I baked banana muffins with Mom and shared them next door.", "昨天我和妈妈一起烤了香蕉松饼，还分给了邻居。"],
+      ["Did you see the double rainbow shining above the playground yesterday?", "你昨天看到操场上空挂着的双彩虹了吗？"]
+    ]
+  },
+  {
+    "w": "tonight",
+    "p": "/təˈnaɪt/",
+    "pos": "adv.",
+    "zh": "今晚；今夜",
+    "e": "🌠",
+    "cat": "time",
+    "grade": 3,
+    "ex": [
+      ["We are setting up a telescope on the balcony to watch Mars tonight.", "今晚我们要在阳台上架起望远镜观测火星。"],
+      ["What tasty noodles is Dad cooking for dinner tonight?", "爸爸今晚晚饭要做什么好吃的面条呀？"]
+    ]
+  },
+  {
+    "w": "now",
+    "p": "/naʊ/",
+    "pos": "adv.",
+    "zh": "现在；此刻",
+    "e": "👇",
+    "cat": "time",
+    "grade": 2,
+    "ex": [
+      ["Put on your helmet now, and let's pedal around the park loop.", "现在戴上头盔吧，我们去绕着公园骑一圈。"],
+      ["Right now, a cheeky squirrel is nibbling acorns outside our window.", "就在此时此刻，一只调皮的松鼠正在我们窗外啃橡果。"]
+    ]
+  },
+  {
+    "w": "soon",
+    "p": "/suːn/",
+    "pos": "adv.",
+    "zh": "很快；不久",
+    "e": "💨",
+    "cat": "time",
+    "grade": 3,
+    "ex": [
+      ["Dark clouds are drifting away, so the warm sun will peek out soon.", "乌云正在飘散，温暖的太阳很快就会探出头来。"],
+      ["Water these bean sprouts gently, and tiny green shoots will pop up soon.", "轻轻给这些豆芽浇浇水，嫩绿的小芽很快就会冒出来。"]
+    ]
+  },
+  {
+    "w": "early",
+    "p": "/ˈɜːli/",
+    "pos": "adv.",
+    "zh": "早地；提早",
+    "e": "🐦",
+    "cat": "time",
+    "grade": 2,
+    "ex": [
+      ["We woke up early to watch the fishing boats sail into the pink sunrise.", "我们起得很早，去看渔船驶向粉红色的日出。"],
+      ["Arriving early gave us plenty of time to choose front-row seats.", "早点到达让我们有充足的时间挑到前排座位。"]
+    ]
+  },
+  {
+    "w": "late",
+    "p": "/leɪt/",
+    "pos": "adj.",
+    "zh": "晚的；迟到的",
+    "e": "🏃",
+    "cat": "time",
+    "grade": 2,
+    "ex": [
+      ["Hurry up, or we will be late for the opening song of the concert!", "快点呀，不然我们就要错过音乐会的开场曲啦！"],
+      ["The train was ten minutes late because of heavy mountain snow.", "因为山里下大雪，火车晚点了十分钟。"]
+    ]
+  },
+  {
+    "w": "Monday",
+    "p": "/ˈmʌndeɪ/",
+    "pos": "n.",
+    "zh": "星期一",
+    "e": "🎒",
+    "cat": "time",
+    "grade": 2,
+    "ex": [
+      ["Every Monday morning, our whole school gathers to raise the flag.", "每个星期一早上，我们全校师生都会集合升国旗。"],
+      ["I packed fresh crayons on Sunday night to feel ready for Monday.", "我周日晚上就把新蜡笔装进书包，准备好迎接星期一。"]
+    ]
+  },
+  {
+    "w": "Tuesday",
+    "p": "/ˈtjuːzdeɪ/",
+    "pos": "n.",
+    "zh": "星期二",
+    "e": "🎨",
+    "cat": "time",
+    "grade": 2,
+    "ex": [
+      ["Tuesday is my favorite day because we have both clay art and PE.", "星期二是我最喜欢的一天，因为我们既有陶艺课又有体育课。"],
+      ["The bookmobile parks outside our community center every Tuesday.", "流动图书车每个星期二都会停在我们社区中心外面。"]
+    ]
+  },
+  {
+    "w": "Wednesday",
+    "p": "/ˈwenzdeɪ/",
+    "pos": "n.",
+    "zh": "星期三",
+    "e": "🎹",
+    "cat": "time",
+    "grade": 2,
+    "ex": [
+      ["On Wednesday afternoons, Lily practices cheerful piano melodies.", "每个星期三下午，莉莉都会练习欢快的钢琴曲。"],
+      ["Wednesday sits right in the middle of our busy school week.", "星期三正好处在忙碌上学周的正中间。"]
+    ]
+  },
+  {
+    "w": "Thursday",
+    "p": "/ˈθɜːzdeɪ/",
+    "pos": "n.",
+    "zh": "星期四",
+    "e": "🔬",
+    "cat": "time",
+    "grade": 2,
+    "ex": [
+      ["Our science club builds paper rockets together every Thursday.", "我们科学社每个星期四都会一起做纸火箭。"],
+      ["Grandma makes handmade dumplings for dinner every Thursday night.", "奶奶每个星期四晚上都会做手工饺子当晚餐。"]
+    ]
+  },
+  {
+    "w": "Friday",
+    "p": "/ˈfraɪdeɪ/",
+    "pos": "n.",
+    "zh": "星期五",
+    "e": "🎉",
+    "cat": "time",
+    "grade": 2,
+    "ex": [
+      ["Everyone smiles wide on Friday when the final afternoon bell rings.", "星期五下午放学铃一响，每个人都笑得特别灿烂。"],
+      ["We have movie-and-popcorn night in the living room every Friday.", "我们每周五都会在客厅举办电影配爆米花之夜。"]
+    ]
+  },
+  {
+    "w": "Saturday",
+    "p": "/ˈsætədeɪ/",
+    "pos": "n.",
+    "zh": "星期六",
+    "e": "🚲",
+    "cat": "time",
+    "grade": 2,
+    "ex": [
+      ["On Saturday morning, Dad and I rode our bikes to the farmers' market.", "星期六早上，我和爸爸骑自行车去了农夫市集。"],
+      ["The local zoo hosts a penguin feeding show every Saturday.", "当地动物园每个星期六都会举办企鹅喂食表演。"]
+    ]
+  },
+  {
+    "w": "Sunday",
+    "p": "/ˈsʌndeɪ/",
+    "pos": "n.",
+    "zh": "星期日",
+    "e": "🥞",
+    "cat": "time",
+    "grade": 2,
+    "ex": [
+      ["A lazy Sunday begins with blueberry pancakes and warm milk.", "惬意的星期日从蓝莓松饼和热牛奶开始。"],
+      ["We visited our grandparents' orchard and picked pears on Sunday.", "星期日我们去了爷爷奶奶的果园摘梨。"]
+    ]
+  },
+  {
+    "w": "January",
+    "p": "/ˈdʒænjuəri/",
+    "pos": "n.",
+    "zh": "一月",
+    "e": "⛄",
+    "cat": "time",
+    "grade": 4,
+    "ex": [
+      ["In January, crisp snow covers the rooftops like thick white frosting.", "一月里，洁白的积雪覆盖在屋顶上，就像厚厚的白糖霜。"],
+      ["We hang up a fresh wall calendar on the first day of January.", "在一月的第一天，我们挂上了一本崭新的挂历。"]
+    ]
+  },
+  {
+    "w": "February",
+    "p": "/ˈfebruəri/",
+    "pos": "n.",
+    "zh": "二月",
+    "e": "🏮",
+    "cat": "time",
+    "grade": 4,
+    "ex": [
+      ["Red lanterns often brighten the chilly streets during February.", "二月里，红灯笼常常点亮清冷的街道。"],
+      ["Every four years, February gets an extra surprise day called leap day.", "每过四年，二月就会多出一个名叫闰日的惊喜日子。"]
+    ]
+  },
+  {
+    "w": "March",
+    "p": "/mɑːtʃ/",
+    "pos": "n.",
+    "zh": "三月",
+    "e": "🌱",
+    "cat": "time",
+    "grade": 4,
+    "ex": [
+      ["Gentle breezes in March are perfect for flying diamond-shaped kites.", "三月的微风最适合放菱形风筝了。"],
+      ["On Tree Planting Day in March, our class planted five young willows.", "在三月的植树节，我们班种下了五棵小柳树。"]
+    ]
+  },
+  {
+    "w": "April",
+    "p": "/ˈeɪprəl/",
+    "pos": "n.",
+    "zh": "四月",
+    "e": "🌷",
+    "cat": "time",
+    "grade": 4,
+    "ex": [
+      ["Soft April showers wake up colorful tulips all across the park.", "四月的细雨唤醒了公园里五颜六色的郁金香。"],
+      ["Our class took a cheerful field trip to the botanical garden in April.", "四月里，我们班开心地去植物园春游了。"]
+    ]
+  },
+  {
+    "w": "May",
+    "p": "/meɪ/",
+    "pos": "n.",
+    "zh": "五月",
+    "e": "💐",
+    "cat": "time",
+    "grade": 4,
+    "ex": [
+      ["In May, I painted a handmade card to thank my mom on Mother's Day.", "五月里，我亲手画了一张卡片在母亲节感谢妈妈。"],
+      ["Roses bloom in bright pink and yellow clusters throughout May.", "整个五月，玫瑰花一簇簇绽放出明艳的粉红色和黄色。"]
+    ]
+  },
+  {
+    "w": "June",
+    "p": "/dʒuːn/",
+    "pos": "n.",
+    "zh": "六月",
+    "e": "🎠",
+    "cat": "time",
+    "grade": 4,
+    "ex": [
+      ["Children's Day on June first is packed with songs, games, and laughter.", "六月一日的儿童节充满了歌声、游戏和欢笑。"],
+      ["Fireflies start dancing near the quiet stream in warm June evenings.", "温暖的六月傍晚，萤火虫开始在安静的小溪边翩翩起舞。"]
+    ]
+  },
+  {
+    "w": "July",
+    "p": "/dʒuˈlaɪ/",
+    "pos": "n.",
+    "zh": "七月",
+    "e": "🏖️",
+    "cat": "time",
+    "grade": 4,
+    "ex": [
+      ["Our sunny summer vacation begins in July, and we head to the beach!", "阳光明媚的暑假七月就开始了，我们要去海边玩啦！"],
+      ["Juicy watermelons taste extra refreshing on a hot July afternoon.", "在炎热的七月下午，多汁的西瓜吃起来格外清爽。"]
+    ]
+  },
+  {
+    "w": "August",
+    "p": "/ˈɔːɡəst/",
+    "pos": "n.",
+    "zh": "八月",
+    "e": "🌻",
+    "cat": "time",
+    "grade": 4,
+    "ex": [
+      ["Tall golden sunflowers turn their faces toward the bright August sun.", "高高的金黄色向日葵在八月迎着明亮的太阳绽放。"],
+      ["In late August, we buy crisp new notebooks for the upcoming school year.", "八月下旬，我们为即将到来的新学年买来崭新的笔记本。"]
+    ]
+  },
+  {
+    "w": "September",
+    "p": "/sepˈtembə(r)/",
+    "pos": "n.",
+    "zh": "九月",
+    "e": "🍎",
+    "cat": "time",
+    "grade": 4,
+    "ex": [
+      ["We greet our teachers with big smiles on Teachers' Day in September.", "在九月的教师节，我们带着灿烂的笑容向老师问好。"],
+      ["Crisp red apples are ready to pick in the hillside orchards in September.", "九月里，山坡果园中脆甜的红苹果已经可以采摘了。"]
+    ]
+  },
+  {
+    "w": "October",
+    "p": "/ɒkˈtəʊbə(r)/",
+    "pos": "n.",
+    "zh": "十月",
+    "e": "🍁",
+    "cat": "time",
+    "grade": 4,
+    "ex": [
+      ["In October, maple leaves turn fiery red and crunch beneath our sneakers.", "十月里，枫叶变得火红，在我们运动鞋下发出沙沙的脆响。"],
+      ["Our family traveled to the mountains during the National Day holiday in October.", "十月国庆假期里，我们一家人去山里旅行了。"]
+    ]
+  },
+  {
+    "w": "November",
+    "p": "/nəʊˈvembə(r)/",
+    "pos": "n.",
+    "zh": "十一月",
+    "e": "🧣",
+    "cat": "time",
+    "grade": 4,
+    "ex": [
+      ["Chilly November winds make us pull out our cozy wool scarves.", "十一月微寒的风让我们翻出了暖呼呼的羊毛围巾。"],
+      ["Roasted sweet potatoes smell wonderful on street corners in November.", "十一月的街头巷尾飘着烤红薯诱人的香气。"]
+    ]
+  },
+  {
+    "w": "December",
+    "p": "/dɪˈsembə(r)/",
+    "pos": "n.",
+    "zh": "十二月",
+    "e": "🎄",
+    "cat": "time",
+    "grade": 4,
+    "ex": [
+      ["Twinkling fairy lights decorate shop windows all through December.", "整个十二月，闪闪发光的小彩灯装点着商店的橱窗。"],
+      ["We count down the final seconds of December to welcome the New Year.", "我们倒数十二月的最后几秒，迎接新年的到来。"]
+    ]
+  },
+  {
+    "w": "season",
+    "p": "/ˈsiːzn/",
+    "pos": "n.",
+    "zh": "季节；时节",
+    "e": "🔄",
+    "cat": "time",
+    "grade": 3,
+    "ex": [
+      ["Each season dresses the park trees in a brand-new outfit of colors.", "每个季节都会给公园里的树木换上一套崭新的彩色衣裳。"],
+      ["Which season do you enjoy most—snowy winter or sunny summer?", "你最喜欢哪个季节——白雪皑皑的冬天还是阳光灿烂的夏天？"]
+    ]
+  },
+  {
+    "w": "springtime",
+    "p": "/ˈsprɪŋtaɪm/",
+    "pos": "n.",
+    "zh": "春季；春天",
+    "e": "🌸",
+    "cat": "time",
+    "grade": 2,
+    "ex": [
+      ["In springtime, cherry blossoms float down like soft pink confetti.", "春天里，樱花花瓣像柔软的粉色纸屑一样飘落下来。"],
+      ["Swallows fly back north in springtime to build cozy mud nests.", "燕子在春天飞回北方，筑起舒适的小泥窝。"]
+    ]
+  },
+  {
+    "w": "summer",
+    "p": "/ˈsʌmə(r)/",
+    "pos": "n.",
+    "zh": "夏天；夏季",
+    "e": "🍉",
+    "cat": "time",
+    "grade": 2,
+    "ex": [
+      ["During summer, we splash in the cool swimming pool almost every afternoon.", "夏天里，我们几乎每天下午都会在凉爽的泳池里嬉水。"],
+      ["Cicadas buzz happily in the shady green trees all summer long.", "整个夏天，蝉儿都在阴凉的绿树间欢快地鸣叫。"]
+    ]
+  },
+  {
+    "w": "autumn",
+    "p": "/ˈɔːtəm/",
+    "pos": "n.",
+    "zh": "秋天；秋季",
+    "e": "🍂",
+    "cat": "time",
+    "grade": 2,
+    "ex": [
+      ["Golden ginkgo leaves carpet the school path in crisp autumn weather.", "秋高气爽的时节，金黄色的银杏叶铺满了校园小路。"],
+      ["Farmers harvest plump golden rice and sweet pears every autumn.", "每年秋天，农民们都会收获饱满的金黄稻谷和甜美的梨子。"]
+    ]
+  },
+  {
+    "w": "winter",
+    "p": "/ˈwɪntə(r)/",
+    "pos": "n.",
+    "zh": "冬天；冬季",
+    "e": "❄️",
+    "cat": "time",
+    "grade": 2,
+    "ex": [
+      ["Bears curl up inside quiet caves for a long winter sleep.", "熊会蜷缩在安静的洞穴里，睡一个长长的冬觉。"],
+      ["Hot cocoa with tiny marshmallows tastes magical on a snowy winter night.", "在下雪的冬夜里，配着小棉花糖的热可可喝起来美妙极了。"]
+    ]
+  },
+  {
+    "w": "birthday",
+    "p": "/ˈbɜːθdeɪ/",
+    "pos": "n.",
+    "zh": "生日",
+    "e": "🎂",
+    "cat": "time",
+    "grade": 1,
+    "ex": [
+      ["Make a secret wish before you blow out all your birthday candles!", "吹灭所有生日蜡烛之前，先许一个秘密愿望吧！"],
+      ["My friends sang a joyful birthday song and gave me a storybook.", "朋友们唱了欢快的生日歌，还送给我一本故事书。"]
+    ]
+  },
+  {
+    "w": "Christmas",
+    "p": "/ˈkrɪsməs/",
+    "pos": "n.",
+    "zh": "圣诞节",
+    "e": "🎅",
+    "cat": "time",
+    "grade": 3,
+    "ex": [
+      ["We hung shiny silver stars and red ribbons on our Christmas tree.", "我们在圣诞树上挂了亮晶晶的银星星和红丝带。"],
+      ["Children hang colorful stockings by the fireplace before Christmas morning.", "圣诞节早晨来临前，孩子们会在壁炉旁挂上彩色的长筒袜。"]
+    ]
+  },
+  {
+    "w": "Easter",
+    "p": "/ˈiːstə(r)/",
+    "pos": "n.",
+    "zh": "复活节",
+    "e": "🥚",
+    "cat": "time",
+    "grade": 4,
+    "ex": [
+      ["We painted bright polka dots and stripes on our Easter eggs.", "我们在复活节彩蛋上画了鲜艳的波点和条纹。"],
+      ["During the Easter egg hunt, Max found a chocolate bunny under a bush.", "在复活节寻蛋游戏里，麦克斯在灌木丛下找到了一只巧克力兔子。"]
+    ]
+  },
+  {
+    "w": "Halloween",
+    "p": "/ˌhæləʊˈiːn/",
+    "pos": "n.",
+    "zh": "万圣节",
+    "e": "🎃",
+    "cat": "time",
+    "grade": 4,
+    "ex": [
+      ["Dad helped me carve a silly smiling pumpkin for Halloween.", "爸爸帮我雕了一个咧嘴傻笑的万圣节南瓜灯。"],
+      ["For the Halloween parade, Amy dressed up as a friendly little wizard.", "为了万圣节游行，艾米打扮成了一位友善的小魔法师。"]
+    ]
+  },
+  {
+    "w": "Thanksgiving",
+    "p": "/ˌθæŋksˈɡɪvɪŋ/",
+    "pos": "n.",
+    "zh": "感恩节",
+    "e": "🦃",
+    "cat": "time",
+    "grade": 5,
+    "ex": [
+      ["At our Thanksgiving table, everyone shares one thing they feel thankful for.", "在感恩节餐桌上，每个人都会分享一件自己心怀感激的事。"],
+      ["Aunt Grace baked a fragrant pumpkin pie for our Thanksgiving feast.", "格蕾丝阿姨为我们的感恩节大餐烤了一个香喷喷的南瓜派。"]
+    ]
+  },
+  {
+    "w": "festival",
+    "p": "/ˈfestɪvl/",
+    "pos": "n.",
+    "zh": "节日；庆典",
+    "e": "🏮",
+    "cat": "time",
+    "grade": 4,
+    "ex": [
+      ["Families gather to eat sweet mooncakes during the Mid-Autumn Festival.", "中秋节期间，家家户户团聚在一起吃甜甜的月饼。"],
+      ["The town lantern festival filled the riverside with music and glowing dragons.", "镇上的灯会节让河岸充满了音乐和发光的彩龙。"]
+    ]
+  },
+  {
+    "w": "eve",
+    "p": "/iːv/",
+    "pos": "n.",
+    "zh": "前夕；前夜",
+    "e": "🎇",
+    "cat": "time",
+    "grade": 5,
+    "ex": [
+      ["On New Year's Eve, our whole family stays up to watch the fireworks.", "在除夕夜，我们全家人都会守岁看烟花。"],
+      ["Children left cookies and warm milk out on Christmas Eve.", "孩子们在平安夜把曲奇和热牛奶摆在了外面。"]
+    ]
+  }
+]

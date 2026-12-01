@@ -1,0 +1,11 @@
+{
+  "name": "wordpop-island",
+  "version": "1.0.0",
+  "description": "单词泡泡岛 — 1,500 Primary School English Words Interactive Web App",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 8123",
+    "build:vocab": "python3 scripts/build_vocab.py",
+    "test": "node --test tests/*.test.mjs"
+  }
+}

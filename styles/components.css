@@ -1,0 +1,696 @@
+/* Tactile toy-box buttons & cards */
+.toy-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 20px;
+  font-size: 15px;
+  font-weight: 800;
+  background: #FFFFFF;
+  color: var(--ink);
+  border: var(--border-w) solid var(--ink);
+  border-radius: var(--radius-pill);
+  box-shadow: 0 4px 0 var(--ink);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.15s ease;
+}
+
+.toy-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 var(--ink);
+}
+
+.toy-btn:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 var(--ink);
+}
+
+.toy-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.toy-btn-coral { background: var(--coral); color: #FFFFFF; }
+.toy-btn-mint { background: var(--mint); color: #FFFFFF; }
+.toy-btn-honey { background: var(--honey); color: var(--ink); }
+.toy-btn-berry { background: var(--berry); color: #FFFFFF; }
+.toy-btn-apple { background: var(--apple); color: #FFFFFF; }
+.toy-btn-sm { padding: 7px 13px; font-size: 13px; border-width: 2.5px; box-shadow: 0 3px 0 var(--ink); }
+
+.story-panel {
+  background: var(--card-bg);
+  border: var(--border-w) solid var(--ink);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-toy);
+  padding: 24px;
+}
+
+/* Hero Banner on Islands Home */
+.hero-banner {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 20px;
+  align-items: center;
+  background: linear-gradient(135deg, #FFF7DC 0%, #FFEAF2 55%, #E8FAF7 100%);
+  margin-bottom: 26px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #FFFFFF;
+  border: 2.5px solid var(--ink);
+  border-radius: var(--radius-pill);
+  padding: 5px 14px;
+  font-size: 13px;
+  font-weight: 800;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 0 var(--ink);
+}
+
+.hero-title {
+  font-size: clamp(26px, 3.8vw, 38px);
+  line-height: 1.2;
+  margin-bottom: 10px;
+}
+
+.hero-subtitle {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink-soft);
+  margin-bottom: 18px;
+  line-height: 1.6;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.hero-mascot-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.85);
+  border: var(--border-w) solid var(--ink);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  box-shadow: 0 4px 0 var(--ink);
+  text-align: center;
+}
+
+.speech-bubble {
+  position: relative;
+  background: var(--butter);
+  border: 2.5px solid var(--ink);
+  border-radius: 16px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.daily-bar-wrap {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.daily-bar-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 800;
+  margin-bottom: 5px;
+}
+
+.progress-track {
+  width: 100%;
+  height: 14px;
+  background: #EFEAF7;
+  border: 2.5px solid var(--ink);
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--coral), var(--honey));
+  border-radius: var(--radius-pill);
+  transition: width 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* Section Headers */
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.section-head h2 {
+  font-size: 24px;
+}
+
+.section-head p {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+/* 15 Islands Grid */
+.islands-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 18px;
+}
+
+.island-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 18px;
+  border: var(--border-w) solid var(--ink);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-toy);
+  text-align: left;
+  transition: transform 0.16s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.16s ease;
+}
+
+.island-card:hover {
+  transform: translateY(-5px) rotate(-0.5deg);
+  box-shadow: 0 9px 0 var(--ink);
+}
+
+.island-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.island-icon {
+  width: 54px;
+  height: 54px;
+  border-radius: 18px;
+  display: grid;
+  place-items: center;
+  font-size: 30px;
+  background: #FFFFFF;
+  border: 2.5px solid var(--ink);
+  box-shadow: 0 3px 0 var(--ink);
+}
+
+.island-badge {
+  font-size: 12px;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  border: 2px solid var(--ink);
+  color: #FFFFFF;
+}
+
+.island-card h3 {
+  font-size: 19px;
+}
+
+.island-subtitle {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink-soft);
+  min-height: 36px;
+}
+
+.island-footer {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.island-stats {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+/* Flashcard Studio */
+.flashcard-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.toolbar-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.toy-select, .toy-input {
+  padding: 9px 14px;
+  font-size: 14px;
+  font-weight: 800;
+  background: #FFFFFF;
+  border: 2.5px solid var(--ink);
+  border-radius: var(--radius-pill);
+  box-shadow: 0 3px 0 var(--ink);
+  outline: none;
+}
+
+.toy-input:focus, .toy-select:focus {
+  background: #FFFDF2;
+}
+
+.flashcard-stage {
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.flashcard-counter-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.flip-scene {
+  perspective: 1200px;
+  margin-bottom: 18px;
+}
+
+.flip-card {
+  position: relative;
+  min-height: 430px;
+  transform-style: preserve-3d;
+  transition: transform 0.55s cubic-bezier(0.34, 1.4, 0.64, 1);
+}
+
+.flip-card.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.flip-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  background: #FFFFFF;
+  border: var(--border-w) solid var(--ink);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-toy);
+  padding: 26px 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.flip-face-back {
+  transform: rotateY(180deg);
+  background: linear-gradient(180deg, #FFFDF7 0%, #FFF7E4 100%);
+}
+
+.card-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.tag-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  border: 2px solid var(--ink);
+  font-size: 12px;
+  font-weight: 800;
+  background: var(--butter);
+}
+
+.card-center-word {
+  text-align: center;
+  margin: 10px 0;
+}
+
+.word-big-emoji {
+  font-size: 62px;
+  line-height: 1.1;
+  margin-bottom: 6px;
+  display: inline-block;
+  animation: gentleBob 2.6s ease-in-out infinite;
+}
+
+.word-big-text {
+  font-family: var(--font-display);
+  font-size: clamp(38px, 6vw, 56px);
+  letter-spacing: 1px;
+  color: var(--ink);
+}
+
+.word-phonetic-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 6px;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+.pos-badge {
+  background: var(--berry-soft);
+  color: var(--berry);
+  border: 2px solid var(--ink);
+  border-radius: 10px;
+  padding: 2px 9px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.word-zh-big {
+  font-family: var(--font-display);
+  font-size: 26px;
+  color: var(--coral-deep);
+  margin-top: 10px;
+}
+
+.audio-controls-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+/* Example Sentences Box */
+.examples-box {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 12px 0;
+}
+
+.example-item {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  background: #FFFFFF;
+  border: 2.5px solid var(--ink);
+  border-radius: 18px;
+  padding: 13px 16px;
+  box-shadow: 0 3px 0 rgba(45, 38, 64, 0.14);
+}
+
+.example-num {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--honey);
+  border: 2px solid var(--ink);
+  display: grid;
+  place-items: center;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.example-body {
+  flex: 1;
+}
+
+.example-en-text {
+  display: block;
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.5;
+  color: var(--ink);
+}
+
+.example-zh-text {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink-soft);
+  margin-top: 4px;
+}
+
+.word-pill-mark {
+  background: #FFE58F;
+  color: var(--ink);
+  padding: 1px 7px;
+  border-radius: 8px;
+  border: 1.5px solid var(--ink);
+  font-weight: 900;
+}
+
+.flashcard-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.shortcut-hint {
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink-soft);
+  margin-top: 12px;
+}
+
+/* Dictionary & Search */
+.dict-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.dict-filters .toy-input {
+  flex: 1;
+  min-width: 220px;
+}
+
+.dict-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 14px;
+}
+
+.dict-word-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: #FFFFFF;
+  border: 2.5px solid var(--ink);
+  border-radius: 20px;
+  padding: 14px 16px;
+  box-shadow: 0 4px 0 var(--ink);
+  cursor: pointer;
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+}
+
+.dict-word-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 0 var(--ink);
+}
+
+.dict-word-card.is-mastered {
+  background: #F1FDF5;
+}
+
+.dict-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.dict-word-main {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dict-word-emoji {
+  font-size: 28px;
+}
+
+.dict-word-title {
+  font-family: var(--font-display);
+  font-size: 20px;
+}
+
+.dict-word-sub {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+.dict-example-preview {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ink-soft);
+  background: var(--cream);
+  border-radius: 12px;
+  padding: 7px 10px;
+  line-height: 1.4;
+}
+
+.pagination-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+/* Modal */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  background: rgba(45, 38, 64, 0.52);
+  backdrop-filter: blur(4px);
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+
+.modal-card {
+  width: min(620px, 100%);
+  max-height: 90vh;
+  overflow-y: auto;
+  background: var(--cream);
+  border: var(--border-w) solid var(--ink);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 10px 0 var(--ink);
+  padding: 24px;
+  animation: popIn 0.22s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* Pet House & Stickers */
+.pet-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: 22px;
+  margin-bottom: 26px;
+}
+
+.pet-stage-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(180deg, #FFF7DF 0%, #FFEFF4 100%);
+}
+
+.snacks-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.snack-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 14px 12px;
+  background: #FFFFFF;
+  border: 2.5px solid var(--ink);
+  border-radius: 20px;
+  box-shadow: 0 4px 0 var(--ink);
+  text-align: center;
+}
+
+.snack-emoji {
+  font-size: 36px;
+}
+
+.stickers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 12px;
+}
+
+.sticker-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 14px 10px;
+  border: 2.5px solid var(--ink);
+  border-radius: 20px;
+  text-align: center;
+  background: #FFFDF7;
+  box-shadow: 0 3px 0 var(--ink);
+}
+
+.sticker-tile.is-locked {
+  opacity: 0.52;
+  filter: grayscale(0.85);
+  background: #F1EEF5;
+}
+
+.sticker-icon {
+  font-size: 34px;
+}
+
+/* Toast & Confetti */
+.toast-tray {
+  position: fixed;
+  bottom: 22px;
+  right: 22px;
+  z-index: 120;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.toast-bubble {
+  padding: 11px 18px;
+  border: 2.5px solid var(--ink);
+  border-radius: var(--radius-pill);
+  box-shadow: 0 4px 0 var(--ink);
+  font-size: 14px;
+  font-weight: 800;
+  background: #FFFFFF;
+  animation: popIn 0.2s ease;
+}
+
+.toast-success { background: #D8FBE4; }
+.toast-warn { background: #FFE6D5; }
+.toast-bubble.is-leaving { opacity: 0; transform: translateY(10px); transition: all 0.3s ease; }
+
+.confetti-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: 150;
+  pointer-events: none;
+}
+
+@media (max-width: 820px) {
+  .hero-banner, .pet-layout {
+    grid-template-columns: 1fr;
+  }
+  .flip-card {
+    min-height: 490px;
+  }
+}

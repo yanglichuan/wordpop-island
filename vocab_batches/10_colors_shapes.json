@@ -1,0 +1,1432 @@
+[
+  {
+    "w": "color",
+    "p": "/ˈkʌlər/",
+    "pos": "n.",
+    "zh": "颜色",
+    "e": "🎨",
+    "cat": "colors",
+    "grade": 1,
+    "ex": [
+      ["Autumn leaves change color from bright green to warm orange.", "秋天的树叶从翠绿色变成了温暖的橙色。"],
+      ["Which color do you want to paint your toy wooden boat?", "你想把你的木头玩具小船涂成什么颜色？"]
+    ]
+  },
+  {
+    "w": "red",
+    "p": "/red/",
+    "pos": "adj.",
+    "zh": "红色的",
+    "e": "🔴",
+    "cat": "colors",
+    "grade": 1,
+    "ex": [
+      ["A tiny red ladybug rested gently on the sunflower petal.", "一只小小的红瓢虫轻轻停在向日葵花瓣上。"],
+      ["Mia wore her shiny red boots to splash through the puddles.", "米娅穿着她亮晶晶的红雨靴踩水坑玩。"]
+    ]
+  },
+  {
+    "w": "blue",
+    "p": "/bluː/",
+    "pos": "adj.",
+    "zh": "蓝色的",
+    "e": "🔵",
+    "cat": "colors",
+    "grade": 1,
+    "ex": [
+      ["White fluffy clouds drifted lazily across the clear blue sky.", "蓬松的白云在清澈的蓝天上悠闲地飘过。"],
+      ["Leo found a smooth blue marble hiding under the sofa.", "利奥在沙发底下找到了一颗光滑的蓝玻璃珠。"]
+    ]
+  },
+  {
+    "w": "yellow",
+    "p": "/ˈjeloʊ/",
+    "pos": "adj.",
+    "zh": "黄色的",
+    "e": "🟡",
+    "cat": "colors",
+    "grade": 1,
+    "ex": [
+      ["Three fuzzy yellow ducklings waddled happily behind their mother.", "三只毛茸茸的小黄鸭开心地跟在妈妈身后摇摇摆摆地走。"],
+      ["Our school bus is bright yellow so every driver can see it clearly.", "我们的校车是亮黄色的，这样每位司机都能看得清清楚楚。"]
+    ]
+  },
+  {
+    "w": "green",
+    "p": "/ɡriːn/",
+    "pos": "adj.",
+    "zh": "绿色的",
+    "e": "🟢",
+    "cat": "colors",
+    "grade": 1,
+    "ex": [
+      ["A cheerful green frog hopped onto the floating lily pad.", "一只快活的绿青蛙跳上了漂浮的荷叶。"],
+      ["Fresh green sprouts popped up in our garden after the spring rain.", "春雨过后，我们花园里冒出了嫩绿的新芽。"]
+    ]
+  },
+  {
+    "w": "pink",
+    "p": "/pɪŋk/",
+    "pos": "adj.",
+    "zh": "粉红色的",
+    "e": "🩷",
+    "cat": "colors",
+    "grade": 1,
+    "ex": [
+      ["Soft pink cherry blossoms fluttered down like tiny snowflakes.", "粉嫩的樱花像小雪花一样纷纷飘落下来。"],
+      ["My little sister hugged her favorite pink plush bunny at bedtime.", "睡觉前，我妹妹紧紧抱着她最喜欢的粉色毛绒小兔。"]
+    ]
+  },
+  {
+    "w": "purple",
+    "p": "/ˈpɜːrpl/",
+    "pos": "adj.",
+    "zh": "紫色的",
+    "e": "🟣",
+    "cat": "colors",
+    "grade": 1,
+    "ex": [
+      ["Grandma picked a bunch of sweet purple grapes from the vine.", "奶奶从葡萄藤上摘下一串甜甜的紫葡萄。"],
+      ["Sam drew a silly purple dragon wearing sunglasses in art class.", "山姆在美术课上画了一只戴着墨镜的滑稽紫龙。"]
+    ]
+  },
+  {
+    "w": "white",
+    "p": "/waɪt/",
+    "pos": "adj.",
+    "zh": "白色的",
+    "e": "⚪",
+    "cat": "colors",
+    "grade": 1,
+    "ex": [
+      ["A blanket of fresh white snow covered the rooftops overnight.", "一夜之间，厚厚的一层新白雪盖住了屋顶。"],
+      ["Two graceful white swans glided silently across the calm lake.", "两只优雅的白天鹅静静地滑过平静的湖面。"]
+    ]
+  },
+  {
+    "w": "black",
+    "p": "/blæk/",
+    "pos": "adj.",
+    "zh": "黑色的",
+    "e": "⚫",
+    "cat": "colors",
+    "grade": 1,
+    "ex": [
+      ["Our neighbor's playful black kitten loves chasing yarn balls.", "邻居家的那只顽皮小黑猫最喜欢追着毛线球跑。"],
+      ["Millions of bright stars twinkled in the deep black night sky.", "漆黑的夜空中有无数颗明亮的星星在闪烁。"]
+    ]
+  },
+  {
+    "w": "brown",
+    "p": "/braʊn/",
+    "pos": "adj.",
+    "zh": "棕色的",
+    "e": "🟤",
+    "cat": "colors",
+    "grade": 1,
+    "ex": [
+      ["A curious brown squirrel buried three acorns beneath the oak tree.", "一只好奇的棕松鼠在橡树下埋了三颗橡果。"],
+      ["Dad baked a warm batch of chocolate brown cookies for us.", "爸爸为我们烤了一盘热腾腾的巧克力棕色曲奇饼。"]
+    ]
+  },
+  {
+    "w": "gray",
+    "p": "/ɡreɪ/",
+    "pos": "adj.",
+    "zh": "灰色的",
+    "e": "🩶",
+    "cat": "colors",
+    "grade": 2,
+    "ex": [
+      ["Thick gray clouds gathered overhead just before the summer storm.", "夏季暴风雨来临前，厚厚的灰云在头顶聚集起来。"],
+      ["A baby gray elephant sprayed cool water with its long trunk.", "一只灰色的小象用长鼻子喷出凉爽的水花。"]
+    ]
+  },
+  {
+    "w": "gold",
+    "p": "/ɡoʊld/",
+    "pos": "n.",
+    "zh": "金色；黄金",
+    "e": "🥇",
+    "cat": "colors",
+    "grade": 2,
+    "ex": [
+      ["The winning swimmer proudly held up her medal made of gleaming gold.", "夺冠的游泳选手自豪地举起闪闪发光的金牌。"],
+      ["In the fairy tale, the clever elf spun dry straw into pure gold.", "在童话故事里，聪明的小精灵把干稻草纺成了纯金。"]
+    ]
+  },
+  {
+    "w": "silver",
+    "p": "/ˈsɪlvər/",
+    "pos": "n.",
+    "zh": "银色；白银",
+    "e": "🥈",
+    "cat": "colors",
+    "grade": 2,
+    "ex": [
+      ["The full moon painted the quiet river in shimmering silver.", "满月把宁静的河面染上了一层波光粼粼的银色。"],
+      ["Aunt Lucy keeps a tiny spoon made of polished silver in her cupboard.", "露西阿姨在橱柜里收藏着一把擦得锃亮的银小勺。"]
+    ]
+  },
+  {
+    "w": "violet",
+    "p": "/ˈvaɪələt/",
+    "pos": "adj.",
+    "zh": "紫罗兰色的",
+    "e": "🪻",
+    "cat": "colors",
+    "grade": 4,
+    "ex": [
+      ["Delicate violet flowers bloomed beside the mossy garden path.", "娇嫩的紫罗兰色花朵在长满青苔的花园小径旁盛开。"],
+      ["At dusk, the sunset faded from coral pink into deep violet.", "黄昏时分，晚霞从珊瑚粉渐渐融入了深紫罗兰色。"]
+    ]
+  },
+  {
+    "w": "indigo",
+    "p": "/ˈɪndɪɡoʊ/",
+    "pos": "n.",
+    "zh": "靛蓝色",
+    "e": "🌌",
+    "cat": "colors",
+    "grade": 5,
+    "ex": [
+      ["In a bright rainbow, indigo sits right between blue and violet.", "在绚丽的彩虹中，靛蓝色正好位于蓝色和紫罗兰色之间。"],
+      ["The art teacher showed us how traditional weavers dye cloth with natural indigo.", "美术老师向我们展示了传统织布匠如何用天然靛蓝给布料染色。"]
+    ]
+  },
+  {
+    "w": "shape",
+    "p": "/ʃeɪp/",
+    "pos": "n.",
+    "zh": "形状",
+    "e": "🔷",
+    "cat": "colors",
+    "grade": 2,
+    "ex": [
+      ["That puffy white cloud has the exact shape of a leaping whale.", "那朵蓬松的白云形状活像一条跃出水面的鲸鱼。"],
+      ["We used cookie cutters to press the dough into every fun shape.", "我们用饼干模具把面团压出各种有趣的形状。"]
+    ]
+  },
+  {
+    "w": "circle",
+    "p": "/ˈsɜːrkl/",
+    "pos": "n.",
+    "zh": "圆形；圆圈",
+    "e": "⭕",
+    "cat": "colors",
+    "grade": 1,
+    "ex": [
+      ["All the classmates sat in a big circle to listen to the storybook.", "全班同学围成一个大圆圈，听老师讲故事书。"],
+      ["Ella traced around a teacup to draw a neat circle on her card.", "埃拉沿着茶杯边缘描了一圈，在卡片上画出一个工整的圆形。"]
+    ]
+  },
+  {
+    "w": "rectangle",
+    "p": "/ˈrektæŋɡl/",
+    "pos": "n.",
+    "zh": "长方形",
+    "e": "🖼️",
+    "cat": "colors",
+    "grade": 2,
+    "ex": [
+      ["A classroom door and a birthday postcard are both shaped like a rectangle.", "教室的门和生日明信片都是长方形的。"],
+      ["Fold the paper rectangle in half to begin making your origami airplane.", "把这张长方形纸对折，开始折你的纸飞机吧。"]
+    ]
+  },
+  {
+    "w": "triangle",
+    "p": "/ˈtraɪæŋɡl/",
+    "pos": "n.",
+    "zh": "三角形",
+    "e": "🔺",
+    "cat": "colors",
+    "grade": 2,
+    "ex": [
+      ["Mom cut my cheese sandwich diagonally into two neat triangles.", "妈妈把我的奶酪三明治斜着切成了两个工整的三角形。"],
+      ["Every triangle has three straight sides and three sharp points.", "每个三角形都有三条直边和三个尖角。"]
+    ]
+  },
+  {
+    "w": "oval",
+    "p": "/ˈoʊvl/",
+    "pos": "n.",
+    "zh": "椭圆形",
+    "e": "🥚",
+    "cat": "colors",
+    "grade": 3,
+    "ex": [
+      ["Our school running track forms a huge oval around the soccer field.", "我们学校的跑道绕着足球场形成一个大大的椭圆形。"],
+      ["Draw a gentle oval first when you sketch a cute penguin's body.", "画可爱企鹅的身体时，先画一个柔和的椭圆形。"]
+    ]
+  },
+  {
+    "w": "diamond",
+    "p": "/ˈdaɪmənd/",
+    "pos": "n.",
+    "zh": "菱形；钻石",
+    "e": "💎",
+    "cat": "colors",
+    "grade": 3,
+    "ex": [
+      ["Ben's colorful paper kite looks like a giant diamond dancing in the wind.", "本的彩色纸风筝像一颗巨大的菱形在风中起舞。"],
+      ["Sunlight made each morning dewdrop sparkle like a tiny diamond.", "阳光让每一颗晨露都像小钻石一样闪闪发光。"]
+    ]
+  },
+  {
+    "w": "pentagon",
+    "p": "/ˈpentəɡɑːn/",
+    "pos": "n.",
+    "zh": "五边形",
+    "e": "⚽",
+    "cat": "colors",
+    "grade": 5,
+    "ex": [
+      ["Look closely at a classic soccer ball and you will spot each black pentagon.", "仔细看经典足球，你会发现上面一个个黑色的五边形。"],
+      ["A regular pentagon has five equal sides that meet neatly around the outside.", "正五边形有五条相等的边，整齐地首尾相连。"]
+    ]
+  },
+  {
+    "w": "cube",
+    "p": "/kjuːb/",
+    "pos": "n.",
+    "zh": "立方体；方块",
+    "e": "🧊",
+    "cat": "colors",
+    "grade": 4,
+    "ex": [
+      ["Drop one chilly ice cube into your lemonade to keep it refreshing.", "往你的柠檬水里放一块冰凉的冰块，喝起来更清爽。"],
+      ["Noah can solve his colorful puzzle cube in less than two minutes.", "诺亚不到两分钟就能把他的彩色魔方复原。"]
+    ]
+  },
+  {
+    "w": "cone",
+    "p": "/koʊn/",
+    "pos": "n.",
+    "zh": "圆锥体；蛋筒",
+    "e": "🍦",
+    "cat": "colors",
+    "grade": 4,
+    "ex": [
+      ["The strawberry ice cream sat happily on top of a crisp waffle cone.", "草莓冰淇淋稳稳地待在酥脆的华夫蛋筒上面。"],
+      ["We rolled bright cardboard into a pointed cone to make a party hat.", "我们把鲜艳的卡纸卷成一个尖尖的圆锥体，做成了派对帽。"]
+    ]
+  },
+  {
+    "w": "sphere",
+    "p": "/sfɪr/",
+    "pos": "n.",
+    "zh": "球体",
+    "e": "🔮",
+    "cat": "colors",
+    "grade": 5,
+    "ex": [
+      ["In science class, we learned that planet Earth is nearly a giant sphere.", "在科学课上，我们学到地球几乎是一个巨大的球体。"],
+      ["Every soap bubble floats into the air as a shimmering rainbow sphere.", "每一个肥皂泡飘到空中时都是一个闪着彩虹光的球体。"]
+    ]
+  },
+  {
+    "w": "cylinder",
+    "p": "/ˈsɪlɪndər/",
+    "pos": "n.",
+    "zh": "圆柱体",
+    "e": "🥫",
+    "cat": "colors",
+    "grade": 6,
+    "ex": [
+      ["A soup can and a roll of kitchen towels are everyday examples of a cylinder.", "汤罐头和一卷厨房纸巾都是生活中常见的圆柱体。"],
+      ["Roll a flat sheet of paper tightly and tape it to build a hollow cylinder.", "把一张平整的纸卷紧并用胶带粘好，就能做出一个空心圆柱体。"]
+    ]
+  },
+  {
+    "w": "pyramid",
+    "p": "/ˈpɪrəmɪd/",
+    "pos": "n.",
+    "zh": "金字塔；棱锥",
+    "e": "🔺",
+    "cat": "colors",
+    "grade": 5,
+    "ex": [
+      ["At the beach, we stacked wet sand into a tall pyramid with four sloped faces.", "在海滩上，我们把湿沙堆成了一座有四个斜面的高高金字塔。"],
+      ["We read an exciting book about how ancient builders raised each stone pyramid.", "我们读了一本精彩的书，讲古人是如何建造起每一座石造金字塔的。"]
+    ]
+  },
+  {
+    "w": "spiral",
+    "p": "/ˈspaɪrəl/",
+    "pos": "n.",
+    "zh": "螺旋形",
+    "e": "🌀",
+    "cat": "colors",
+    "grade": 5,
+    "ex": [
+      ["A garden snail carries a tiny spiral shell right on its back.", "花园里的蜗牛背上背着一个小小的螺旋形壳。"],
+      ["The cream swirled in a pretty spiral when I stirred my hot cocoa.", "我搅拌热可可时，奶油旋转出了一圈漂亮的螺旋形。"]
+    ]
+  },
+  {
+    "w": "dot",
+    "p": "/dɑːt/",
+    "pos": "n.",
+    "zh": "圆点；小点",
+    "e": "⚫",
+    "cat": "colors",
+    "grade": 2,
+    "ex": [
+      ["Remember to put a neat dot above the lowercase letter i.", "别忘了在小写字母 i 上面点一个工整的小圆点。"],
+      ["Lily's umbrella is covered with cheerful white dots on bright red cloth.", "莉莉的雨伞在鲜红的布面上印满了欢快的白色圆点。"]
+    ]
+  },
+  {
+    "w": "line",
+    "p": "/laɪn/",
+    "pos": "n.",
+    "zh": "线；排",
+    "e": "➖",
+    "cat": "colors",
+    "grade": 1,
+    "ex": [
+      ["Busy ants marched in a straight line toward a fallen breadcrumb.", "忙碌的蚂蚁排成一条直线，朝掉落的面包屑前进。"],
+      ["Please draw a tidy line beneath the title of your English poem.", "请在你英文诗的标题下面画一条整齐的横线。"]
+    ]
+  },
+  {
+    "w": "curve",
+    "p": "/kɜːrv/",
+    "pos": "n.",
+    "zh": "曲线；弯道",
+    "e": "➰",
+    "cat": "colors",
+    "grade": 4,
+    "ex": [
+      ["The mountain road made a gentle curve around the sparkling waterfall.", "山路绕着波光粼粼的瀑布拐出了一道平缓的弯道。"],
+      ["A smiling mouth is simply a happy upward curve drawn with a pencil.", "微笑的嘴巴其实就是用铅笔画出一道开心的上扬曲线。"]
+    ]
+  },
+  {
+    "w": "angle",
+    "p": "/ˈæŋɡl/",
+    "pos": "n.",
+    "zh": "角；角度",
+    "e": "📐",
+    "cat": "colors",
+    "grade": 5,
+    "ex": [
+      ["At three o'clock, the clock hands form a crisp right angle.", "三点整的时候，时钟的指针正好形成一个利落的直角。"],
+      ["Tilt your flashlight at a lower angle so it shines under the bed.", "把手电筒的角度放低一点，这样光就能照到床底下了。"]
+    ]
+  },
+  {
+    "w": "edge",
+    "p": "/edʒ/",
+    "pos": "n.",
+    "zh": "边缘；棱",
+    "e": "📏",
+    "cat": "colors",
+    "grade": 4,
+    "ex": [
+      ["Be careful not to set your juice cup too close to the edge of the desk.", "小心别把你的果汁杯放得太靠近桌边。"],
+      ["Tiny wildflowers grew all along the sunny edge of the forest trail.", "林间小路向阳的边缘长满了小小的野花。"]
+    ]
+  },
+  {
+    "w": "side",
+    "p": "/saɪd/",
+    "pos": "n.",
+    "zh": "边；侧面",
+    "e": "↔️",
+    "cat": "colors",
+    "grade": 2,
+    "ex": [
+      ["Write your name on the front side of the flashcard and the answer on the back.", "把你的名字写在闪卡正面，答案写在背面。"],
+      ["We walked hand in hand along the shady side of the street.", "我们手拉手走在街道阴凉的那一侧。"]
+    ]
+  },
+  {
+    "w": "surface",
+    "p": "/ˈsɜːrfɪs/",
+    "pos": "n.",
+    "zh": "表面",
+    "e": "🌊",
+    "cat": "colors",
+    "grade": 5,
+    "ex": [
+      ["Golden ripples danced across the smooth surface of the pond.", "金色的涟漪在平静的池塘表面轻轻跳跃。"],
+      ["Wipe the table surface clean before we roll out the pizza dough.", "在我们擀披萨面团之前，先把桌面擦干净。"]
+    ]
+  },
+  {
+    "w": "pattern",
+    "p": "/ˈpætərn/",
+    "pos": "n.",
+    "zh": "图案；规律",
+    "e": "🧩",
+    "cat": "colors",
+    "grade": 4,
+    "ex": [
+      ["Every butterfly wing carries a symmetrical pattern of tiny scales.", "每只蝴蝶的翅膀上都布满由微小鳞片组成的对称图案。"],
+      ["Can you guess the next bead in this red, blue, yellow pattern?", "你能猜出这串红、蓝、黄规律里的下一颗珠子是什么颜色吗？"]
+    ]
+  },
+  {
+    "w": "stripe",
+    "p": "/straɪp/",
+    "pos": "n.",
+    "zh": "条纹",
+    "e": "🦓",
+    "cat": "colors",
+    "grade": 3,
+    "ex": [
+      ["No two zebras on the savanna have the exact same stripe design.", "大草原上没有两匹斑马拥有完全相同的条纹花样。"],
+      ["Owen picked a cozy knitted scarf with bold blue and white stripes.", "欧文选了一条带有醒目蓝白条纹的舒适针织围巾。"]
+    ]
+  },
+  {
+    "w": "size",
+    "p": "/saɪz/",
+    "pos": "n.",
+    "zh": "大小；尺码",
+    "e": "📏",
+    "cat": "colors",
+    "grade": 2,
+    "ex": [
+      ["These shiny new sneakers fit me perfectly because they are the right size.", "这双崭新的运动鞋码数正合适，我穿着舒服极了。"],
+      ["Shells along the beach come in every size from tiny peas to big bowls.", "海滩上的贝壳大小不一，小的像豌豆，大的像碗。"]
+    ]
+  },
+  {
+    "w": "length",
+    "p": "/leŋθ/",
+    "pos": "n.",
+    "zh": "长度",
+    "e": "📏",
+    "cat": "colors",
+    "grade": 4,
+    "ex": [
+      ["We used a tape measure to check the length of our classroom bookcase.", "我们用卷尺量了量教室书架的长度。"],
+      ["Cut two pieces of ribbon of the same length to tie around the gift.", "剪两段同样长度的丝带，用来系在礼物上。"]
+    ]
+  },
+  {
+    "w": "width",
+    "p": "/wɪdθ/",
+    "pos": "n.",
+    "zh": "宽度",
+    "e": "↔️",
+    "cat": "colors",
+    "grade": 5,
+    "ex": [
+      ["The hallway has enough width for two classes to pass each other safely.", "这条走廊足够宽，两个班同时经过也很安全。"],
+      ["Measure both the length and the width of the poster before making a frame.", "做画框之前，先量好海报的长度和宽度。"]
+    ]
+  },
+  {
+    "w": "height",
+    "p": "/haɪt/",
+    "pos": "n.",
+    "zh": "高度；身高",
+    "e": "🦒",
+    "cat": "colors",
+    "grade": 4,
+    "ex": [
+      ["Mom marks my height on the bedroom doorframe every birthday.", "妈妈每年我过生日时都会在卧室门框上记下我的身高。"],
+      ["Our tall sunflower reached the height of the garden fence by July.", "到了七月，我们种的高大向日葵已经长到花园篱笆那么高了。"]
+    ]
+  },
+  {
+    "w": "weight",
+    "p": "/weɪt/",
+    "pos": "n.",
+    "zh": "重量；体重",
+    "e": "⚖️",
+    "cat": "colors",
+    "grade": 4,
+    "ex": [
+      ["The friendly vet checked our puppy's weight on the clinic platform.", "友善的兽医在诊所的秤台上量了量我们小狗的体重。"],
+      ["Try not to pack too much weight into your hiking backpack.", "徒步背包里尽量别装太重的东西。"]
+    ]
+  },
+  {
+    "w": "meter",
+    "p": "/ˈmiːtər/",
+    "pos": "n.",
+    "zh": "米（长度单位）",
+    "e": "📏",
+    "cat": "colors",
+    "grade": 3,
+    "ex": [
+      ["One giant stride from my tall dad is almost a full meter long.", "高个子爸爸迈出一大步，差不多就有一整米长。"],
+      ["The swimming pool is twenty-five meters from one tiled wall to the other.", "这个游泳池从一头瓷砖墙到另一头有二十五米长。"]
+    ]
+  },
+  {
+    "w": "centimeter",
+    "p": "/ˈsentɪmiːtər/",
+    "pos": "n.",
+    "zh": "厘米",
+    "e": "📐",
+    "cat": "colors",
+    "grade": 4,
+    "ex": [
+      ["A tiny beetle crawled six centimeters across my math notebook.", "一只小甲虫在我的数学本上爬了六厘米。"],
+      ["My brand-new pencil is eighteen centimeters long before I sharpen it.", "我这支全新的铅笔还没削之前有十八厘米长。"]
+    ]
+  },
+  {
+    "w": "kilometer",
+    "p": "/kɪˈlɑːmɪtər/",
+    "pos": "n.",
+    "zh": "千米；公里",
+    "e": "🛣️",
+    "cat": "colors",
+    "grade": 4,
+    "ex": [
+      ["On Saturday morning, my family rode bicycles five kilometers beside the river.", "周六早上，我们一家沿着河边骑了五公里自行车。"],
+      ["The science museum is only two kilometers away from our neighborhood.", "科学博物馆离我们小区只有两公里远。"]
+    ]
+  },
+  {
+    "w": "gram",
+    "p": "/ɡræm/",
+    "pos": "n.",
+    "zh": "克（重量单位）",
+    "e": "⚖️",
+    "cat": "colors",
+    "grade": 4,
+    "ex": [
+      ["A single shiny paper clip weighs roughly one gram.", "一枚亮晶晶的回形针大约重一克。"],
+      ["The pancake recipe asks for two hundred grams of soft white flour.", "这份松饼食谱需要两百克细腻的白面粉。"]
+    ]
+  },
+  {
+    "w": "kilogram",
+    "p": "/ˈkɪləɡræm/",
+    "pos": "n.",
+    "zh": "千克；公斤",
+    "e": "🍉",
+    "cat": "colors",
+    "grade": 4,
+    "ex": [
+      ["Grandpa carried home a juicy watermelon weighing four kilograms.", "爷爷抱回家一个重达四公斤的多汁大西瓜。"],
+      ["There are exactly one thousand grams in every single kilogram.", "每一公斤都正好等于一千克。"]
+    ]
+  },
+  {
+    "w": "liter",
+    "p": "/ˈliːtər/",
+    "pos": "n.",
+    "zh": "升（容量单位）",
+    "e": "🥛",
+    "cat": "colors",
+    "grade": 5,
+    "ex": [
+      ["We poured a whole liter of cold milk into the breakfast pitcher.", "我们把一整升冰牛奶倒进了早餐奶壶里。"],
+      ["Remember to drink plenty of water—about one liter during a sunny camp day.", "晴朗的露营日别忘了多喝水，大约要喝一升呢。"]
+    ]
+  },
+  {
+    "w": "inch",
+    "p": "/ɪntʃ/",
+    "pos": "n.",
+    "zh": "英寸",
+    "e": "📏",
+    "cat": "colors",
+    "grade": 5,
+    "ex": [
+      ["The bright green caterpillar stretched about two inches along the twig.", "那条亮绿色的毛毛虫在树枝上伸展开大约有两英寸长。"],
+      ["Snow fell quietly until three inches blanketed the backyard lawn.", "雪花静静地飘落，直到三英寸厚的积雪铺满了后院草坪。"]
+    ]
+  },
+  {
+    "w": "pound",
+    "p": "/paʊnd/",
+    "pos": "n.",
+    "zh": "磅（重量单位）",
+    "e": "⚖️",
+    "cat": "colors",
+    "grade": 5,
+    "ex": [
+      ["At the orchard, we picked five pounds of crisp autumn apples.", "在果园里，我们摘了五磅脆甜的秋苹果。"],
+      ["A newborn baby panda weighs less than a single pound!", "刚出生的大熊猫宝宝体重还不到一磅呢！"]
+    ]
+  },
+  {
+    "w": "material",
+    "p": "/məˈtɪriəl/",
+    "pos": "n.",
+    "zh": "材料；布料",
+    "e": "🧵",
+    "cat": "colors",
+    "grade": 5,
+    "ex": [
+      ["Bamboo is a strong, fast-growing material used to make baskets and furniture.", "竹子是一种结实又生长迅速的材料，常用来做篮子和家具。"],
+      ["We tested each material in science class to see which ones float in water.", "我们在科学课上测试了各种材料，看看哪些能浮在水面上。"]
+    ]
+  },
+  {
+    "w": "wood",
+    "p": "/wʊd/",
+    "pos": "n.",
+    "zh": "木头；木材",
+    "e": "🪵",
+    "cat": "colors",
+    "grade": 2,
+    "ex": [
+      ["Grandpa carved a tiny smiling owl from a smooth block of wood.", "爷爷用一块光滑的木头雕刻出一只微笑的小猫头鹰。"],
+      ["The cozy mountain cabin smelled faintly of fresh pine wood.", "温馨的山间小木屋里散发着淡淡的新鲜松木清香。"]
+    ]
+  },
+  {
+    "w": "metal",
+    "p": "/ˈmetl/",
+    "pos": "n.",
+    "zh": "金属",
+    "e": "🔩",
+    "cat": "colors",
+    "grade": 3,
+    "ex": [
+      ["A bicycle frame is made of sturdy metal so it can carry riders safely.", "自行车车架是用坚固的金属做的，这样才能安全地载人骑行。"],
+      ["This cold metal spoon warmed up quickly inside my bowl of soup.", "这把冰凉的金属勺子放进我的汤碗里很快就变热了。"]
+    ]
+  },
+  {
+    "w": "iron",
+    "p": "/ˈaɪərn/",
+    "pos": "n.",
+    "zh": "铁",
+    "e": "⛓️",
+    "cat": "colors",
+    "grade": 4,
+    "ex": [
+      ["The old garden gate was crafted from heavy black iron with curly vines.", "古老的花园大门是用厚重的黑铁打造的，上面带着卷曲的藤蔓花纹。"],
+      ["Magnets pull strongly toward objects made of iron.", "磁铁对铁制的物体有着很强的吸引力。"]
+    ]
+  },
+  {
+    "w": "steel",
+    "p": "/stiːl/",
+    "pos": "n.",
+    "zh": "钢；钢铁",
+    "e": "🌉",
+    "cat": "colors",
+    "grade": 5,
+    "ex": [
+      ["Engineers built the suspension bridge using thick cables of gleaming steel.", "工程师们用粗壮闪亮的钢缆建起了这座吊桥。"],
+      ["My reusable water bottle is made of stainless steel to keep drinks cool.", "我的环保水壶是不锈钢做的，能让饮料一直保持凉爽。"]
+    ]
+  },
+  {
+    "w": "plastic",
+    "p": "/ˈplæstɪk/",
+    "pos": "n.",
+    "zh": "塑料",
+    "e": "♻️",
+    "cat": "colors",
+    "grade": 3,
+    "ex": [
+      ["Please sort clean plastic containers into the blue recycling bin.", "请把干净的塑料容器分类放进蓝色的回收箱。"],
+      ["Our colorful building blocks are made of lightweight, durable plastic.", "我们的彩色积木是用轻巧耐用的塑料制成的。"]
+    ]
+  },
+  {
+    "w": "crystal",
+    "p": "/ˈkrɪstl/",
+    "pos": "n.",
+    "zh": "水晶；晶体",
+    "e": "💎",
+    "cat": "colors",
+    "grade": 4,
+    "ex": [
+      ["Under a microscope, every single snowflake looks like an icy crystal.", "在显微镜下，每一片雪花都像一颗冰莹的水晶。"],
+      ["We grew sparkling purple sugar crystals in a science jar last week.", "上周我们在科学实验瓶里培育出了闪闪发亮的紫色糖晶体。"]
+    ]
+  },
+  {
+    "w": "leather",
+    "p": "/ˈleðər/",
+    "pos": "n.",
+    "zh": "皮革",
+    "e": "🥾",
+    "cat": "colors",
+    "grade": 5,
+    "ex": [
+      ["Dad polished his brown leather hiking shoes before our autumn trip.", "秋游前，爸爸把他那双棕色皮革徒步鞋擦得锃亮。"],
+      ["The vintage baseball glove was stitched from soft, sturdy leather.", "那只复古棒球手套是用柔软又结实的皮革缝制的。"]
+    ]
+  },
+  {
+    "w": "cloth",
+    "p": "/klɔːθ/",
+    "pos": "n.",
+    "zh": "布；抹布",
+    "e": "🧻",
+    "cat": "colors",
+    "grade": 3,
+    "ex": [
+      ["Use a damp cotton cloth to wipe the chalk smudges off the table.", "用一块湿棉布把桌子上的粉笔印擦干净吧。"],
+      ["Grandma spread a checkered cloth over the grass for our picnic.", "奶奶在草地上铺了一块格子布，准备开始我们的野餐。"]
+    ]
+  },
+  {
+    "w": "cardboard",
+    "p": "/ˈkɑːrdbɔːrd/",
+    "pos": "n.",
+    "zh": "硬纸板",
+    "e": "📦",
+    "cat": "colors",
+    "grade": 4,
+    "ex": [
+      ["My brother and I turned a giant cardboard delivery crate into a rocket ship.", "我和哥哥把一个大硬纸板快递箱改造成了一艘宇宙飞船。"],
+      ["Thick cardboard makes a sturdy cover for our handmade storybook.", "厚硬纸板为我们手工制作的故事书做了个结实的封面。"]
+    ]
+  },
+  {
+    "w": "brick",
+    "p": "/brɪk/",
+    "pos": "n.",
+    "zh": "砖块",
+    "e": "🧱",
+    "cat": "colors",
+    "grade": 3,
+    "ex": [
+      ["In the classic story, the clever little pig built his house out of red bricks.", "在经典故事里，聪明的小猪用红砖盖起了自己的房子。"],
+      ["The garden walkway is paved with warm clay bricks lined up neatly.", "花园小径是用排列整齐的暖色调陶砖铺成的。"]
+    ]
+  },
+  {
+    "w": "wax",
+    "p": "/wæks/",
+    "pos": "n.",
+    "zh": "蜡",
+    "e": "🕯️",
+    "cat": "colors",
+    "grade": 4,
+    "ex": [
+      ["Busy honeybees build neat six-sided honeycombs out of golden wax.", "勤劳的蜜蜂用金黄色的蜂蜡筑起整齐的六边形蜂巢。"],
+      ["Crayons glide smoothly across paper because they are blended with colored wax.", "蜡笔在纸上画起来顺滑流畅，因为它们是用彩色蜡混合制成的。"]
+    ]
+  },
+  {
+    "w": "sponge",
+    "p": "/spʌndʒ/",
+    "pos": "n.",
+    "zh": "海绵",
+    "e": "🧽",
+    "cat": "colors",
+    "grade": 3,
+    "ex": [
+      ["A squishy yellow sponge quickly soaked up the spilled apple juice.", "一块软绵绵的黄海绵很快吸干了洒出来的苹果汁。"],
+      ["We dipped star-shaped pieces of sponge into paint to stamp pretty wrapping paper.", "我们把星形海绵蘸上颜料，印出了漂亮的包装纸。"]
+    ]
+  },
+  {
+    "w": "thread",
+    "p": "/θred/",
+    "pos": "n.",
+    "zh": "细线；棉线",
+    "e": "🧵",
+    "cat": "colors",
+    "grade": 4,
+    "ex": [
+      ["Mom chose a spool of bright green thread to mend the tear in my jacket.", "妈妈选了一卷亮绿色的棉线，帮我补好夹克上的小口子。"],
+      ["A garden spider spins silken thread finer than a strand of hair.", "花园里的蜘蛛吐出的丝线比头发丝还要细。"]
+    ]
+  },
+  {
+    "w": "string",
+    "p": "/strɪŋ/",
+    "pos": "n.",
+    "zh": "细绳；琴弦",
+    "e": "🪀",
+    "cat": "colors",
+    "grade": 3,
+    "ex": [
+      ["Hold the kite string tightly when a strong breeze lifts it into the clouds.", "一阵大风把风筝吹向云端时，要紧紧抓牢风筝线。"],
+      ["We linked two paper cups with a long string to make a playful telephone.", "我们用一根长细绳把两个纸杯连起来，做了个有趣的土电话。"]
+    ]
+  },
+  {
+    "w": "rope",
+    "p": "/roʊp/",
+    "pos": "n.",
+    "zh": "粗绳；绳索",
+    "e": "🪢",
+    "cat": "colors",
+    "grade": 2,
+    "ex": [
+      ["During recess, five friends took turns jumping over the long skipping rope.", "课间休息时，五个好朋友轮流跳着长长的跳绳。"],
+      ["The sailor tied the wooden boat to the dock with a thick braided rope.", "水手用一根粗麻绳把木船牢牢拴在码头上。"]
+    ]
+  },
+  {
+    "w": "wire",
+    "p": "/ˈwaɪər/",
+    "pos": "n.",
+    "zh": "金属丝；电线",
+    "e": "🔌",
+    "cat": "colors",
+    "grade": 4,
+    "ex": [
+      ["Two chirping sparrows perched side by side on the telephone wire.", "两只叽叽喳喳的小麻雀并排停在电话线上。"],
+      ["In science lab, we connected a copper wire between the battery and the tiny bulb.", "在科学实验室里，我们用铜线把电池和小灯泡连接了起来。"]
+    ]
+  },
+  {
+    "w": "chain",
+    "p": "/tʃeɪn/",
+    "pos": "n.",
+    "zh": "链条；链子",
+    "e": "⛓️",
+    "cat": "colors",
+    "grade": 4,
+    "ex": [
+      ["Dad added a drop of oil to my bicycle chain so the pedals spin smoothly.", "爸爸给我的自行车链条滴了一点润滑油，踩起来可顺畅了。"],
+      ["Our class glued colorful paper rings together to hang a festive chain.", "我们班把彩色纸环粘成一长串，挂起了一条喜庆的纸链。"]
+    ]
+  },
+  {
+    "w": "screw",
+    "p": "/skruː/",
+    "pos": "n.",
+    "zh": "螺丝钉",
+    "e": "🔩",
+    "cat": "colors",
+    "grade": 4,
+    "ex": [
+      ["A loose screw made the wooden chair wobble until Dad tightened it.", "一颗松动的螺丝钉让木椅子直晃悠，直到爸爸把它拧紧。"],
+      ["Keep every tiny screw in a small dish when you assemble a toy model.", "组装玩具模型时，把每颗小螺丝钉都放在小碟子里以防弄丢。"]
+    ]
+  },
+  {
+    "w": "hammer",
+    "p": "/ˈhæmər/",
+    "pos": "n.",
+    "zh": "锤子",
+    "e": "🔨",
+    "cat": "colors",
+    "grade": 3,
+    "ex": [
+      ["Uncle Tom tapped the wooden birdhouse frames together with a small hammer.", "汤姆叔叔用小锤子轻轻把木制鸟屋的框架敲牢固。"],
+      ["Tap, tap, tap went the toy hammer as the toddler pounded colorful pegs.", "小宝宝挥着玩具锤子咚咚咚地敲着彩色木桩。"]
+    ]
+  },
+  {
+    "w": "saw",
+    "p": "/sɔː/",
+    "pos": "n.",
+    "zh": "锯子",
+    "e": "🪚",
+    "cat": "colors",
+    "grade": 3,
+    "ex": [
+      ["The carpenter used a sharp hand saw to trim the pine plank neatly.", "木匠用一把锋利的手锯把松木板修剪得整整齐齐。"],
+      ["A saw has rows of tiny metal teeth designed for cutting through wood.", "锯子上有一排细小的金属锯齿，专门用来锯开木头。"]
+    ]
+  },
+  {
+    "w": "drill",
+    "p": "/drɪl/",
+    "pos": "n.",
+    "zh": "电钻；钻头",
+    "e": "🛠️",
+    "cat": "colors",
+    "grade": 5,
+    "ex": [
+      ["Dad wore safety goggles while using his cordless drill to hang the bookshelf.", "爸爸用无线电钻安装书架时戴上了护目镜。"],
+      ["The buzzing drill quickly made two neat holes in the wooden board.", "嗡嗡响的电钻很快就在木板上钻出两个整齐的小孔。"]
+    ]
+  },
+  {
+    "w": "axe",
+    "p": "/æks/",
+    "pos": "n.",
+    "zh": "斧头",
+    "e": "🪓",
+    "cat": "colors",
+    "grade": 4,
+    "ex": [
+      ["In the storybook, the honest woodcutter dropped his axe into the sparkling river.", "在故事书里，诚实的樵夫把他的斧头掉进了闪闪发光的河里。"],
+      ["The camper kept a small axe beside the firewood stack for splitting dry logs.", "露营者把一把小斧头放在柴火堆旁，用来劈开干木头。"]
+    ]
+  },
+  {
+    "w": "shovel",
+    "p": "/ˈʃʌvl/",
+    "pos": "n.",
+    "zh": "铲子；铁锹",
+    "e": "⛏️",
+    "cat": "colors",
+    "grade": 3,
+    "ex": [
+      ["Maya grabbed her bright red beach shovel to dig a deep moat around her sandcastle.", "玛雅拿起她鲜红色的沙滩小铲子，绕着沙堡挖了条深深的护城河。"],
+      ["After the blizzard, Grandpa cleared the front steps with a wide snow shovel.", "暴风雪过后，爷爷用宽大的雪铲把门前的台阶清理干净。"]
+    ]
+  },
+  {
+    "w": "ladder",
+    "p": "/ˈlædər/",
+    "pos": "n.",
+    "zh": "梯子",
+    "e": "🪜",
+    "cat": "colors",
+    "grade": 3,
+    "ex": [
+      ["Dad climbed the sturdy wooden ladder to rescue my kite from the apple tree.", "爸爸爬上结实的木梯，帮我把卡在苹果树上的风筝取了下来。"],
+      ["Firefighters raised a tall metal ladder high up toward the fourth-floor window.", "消防员把高高的金属云梯升到了四楼窗户边。"]
+    ]
+  },
+  {
+    "w": "flashlight",
+    "p": "/ˈflæʃlaɪt/",
+    "pos": "n.",
+    "zh": "手电筒",
+    "e": "🔦",
+    "cat": "colors",
+    "grade": 3,
+    "ex": [
+      ["Inside our backyard tent, we read comic books by the cozy beam of a flashlight.", "在后院的帐篷里，我们借着手电筒温馨的光束看漫画书。"],
+      ["Always keep an extra flashlight in the drawer in case the power goes out.", "抽屉里最好常备一支手电筒，以防突然停电。"]
+    ]
+  },
+  {
+    "w": "battery",
+    "p": "/ˈbætəri/",
+    "pos": "n.",
+    "zh": "电池",
+    "e": "🔋",
+    "cat": "colors",
+    "grade": 4,
+    "ex": [
+      ["My toy robot stopped dancing because its battery finally ran out.", "我的玩具机器人不跳了，因为它的电池终于没电了。"],
+      ["Remember to drop used batteries into the special recycling box at school.", "别忘了把用完的废电池投进学校的专用回收箱里。"]
+    ]
+  },
+  {
+    "w": "magnet",
+    "p": "/ˈmæɡnət/",
+    "pos": "n.",
+    "zh": "磁铁",
+    "e": "🧲",
+    "cat": "colors",
+    "grade": 3,
+    "ex": [
+      ["Mom pinned my gold-star painting onto the fridge with a smiling panda magnet.", "妈妈用一块笑眯眯的熊猫磁铁把我的红星画作吸在冰箱上。"],
+      ["A horseshoe magnet has a north pole and a south pole that attract paper clips.", "马蹄形磁铁有南极和北极，能把回形针牢牢吸住。"]
+    ]
+  },
+  {
+    "w": "lens",
+    "p": "/lenz/",
+    "pos": "n.",
+    "zh": "镜片；镜头",
+    "e": "🔍",
+    "cat": "colors",
+    "grade": 5,
+    "ex": [
+      ["Through a magnifying lens, a tiny ant looked as huge as a beetle.", "透过放大镜片，一只小蚂蚁看起来竟像甲虫一样大。"],
+      ["The photographer gently wiped a speck of dust off her camera lens.", "摄影师轻轻擦掉了相机镜头上的一粒灰尘。"]
+    ]
+  },
+  {
+    "w": "thermometer",
+    "p": "/θərˈmɑːmɪtər/",
+    "pos": "n.",
+    "zh": "温度计；体温计",
+    "e": "🌡️",
+    "cat": "colors",
+    "grade": 5,
+    "ex": [
+      ["The outdoor thermometer showed thirty-two degrees on the hottest afternoon of July.", "七月最热的那个下午，室外温度计显示三十二摄氏度。"],
+      ["When Timmy felt warm, the school nurse checked his fever with a digital thermometer.", "蒂米觉得身上发烫时，校医用电子体温计帮他量了体温。"]
+    ]
+  },
+  {
+    "w": "scale",
+    "p": "/skeɪl/",
+    "pos": "n.",
+    "zh": "秤；天平",
+    "e": "⚖️",
+    "cat": "colors",
+    "grade": 4,
+    "ex": [
+      ["The baker placed fresh strawberries on the kitchen scale before making jam.", "面包师做果酱前，把新鲜草莓放到厨房秤上称了称。"],
+      ["In science class, we balanced marbles and wooden cubes on a brass scale.", "科学课上，我们在黄铜天平上用弹珠和木块保持平衡。"]
+    ]
+  },
+  {
+    "w": "box",
+    "p": "/bɑːks/",
+    "pos": "n.",
+    "zh": "盒子；箱子",
+    "e": "📦",
+    "cat": "colors",
+    "grade": 1,
+    "ex": [
+      ["Our playful tabby cat prefers napping inside an empty shoe box.", "我们家爱玩的小花猫最喜欢蜷在空鞋盒里打盹。"],
+      ["I keep all my favorite seashells neatly sorted in a wooden treasure box.", "我把所有心爱的贝壳都整整齐齐地收在一个木头百宝箱里。"]
+    ]
+  },
+  {
+    "w": "bag",
+    "p": "/bæɡ/",
+    "pos": "n.",
+    "zh": "包；袋子",
+    "e": "🎒",
+    "cat": "colors",
+    "grade": 1,
+    "ex": [
+      ["Zoe packed her library books and colored pencils into her school bag.", "佐伊把图书馆借的书和彩色铅笔都装进了书包里。"],
+      ["We bring reusable cloth bags whenever we shop at the farmers' market.", "每次去农贸市场买菜，我们都会带上环保布袋。"]
+    ]
+  },
+  {
+    "w": "basket",
+    "p": "/ˈbæskɪt/",
+    "pos": "n.",
+    "zh": "篮子；筐",
+    "e": "🧺",
+    "cat": "colors",
+    "grade": 2,
+    "ex": [
+      ["Little Red Riding Hood carried a woven basket filled with warm muffins.", "小红帽挎着一只装满热松饼的编织篮子。"],
+      ["We gathered ripe peaches into a big straw basket under the orchard trees.", "我们在果树下把熟透的桃子摘进了一个大草筐里。"]
+    ]
+  },
+  {
+    "w": "jar",
+    "p": "/dʒɑːr/",
+    "pos": "n.",
+    "zh": "罐子；广口瓶",
+    "e": "🫙",
+    "cat": "colors",
+    "grade": 2,
+    "ex": [
+      ["Grandma opened a tall jar of homemade blueberry jam for our toast.", "奶奶打开一罐自制蓝莓果酱，给我们抹吐司吃。"],
+      ["Fireflies blinked gently inside the clear jar before we let them fly free.", "我们在放飞萤火虫之前，看着它们在透明瓶子里轻轻闪烁。"]
+    ]
+  },
+  {
+    "w": "bottle",
+    "p": "/ˈbɑːtl/",
+    "pos": "n.",
+    "zh": "瓶子",
+    "e": "🍼",
+    "cat": "colors",
+    "grade": 2,
+    "ex": [
+      ["Don't forget to fill your sports bottle with cool water before soccer practice.", "踢足球训练前，别忘了把运动水瓶灌满凉白开。"],
+      ["In the adventure story, a rolled map floated ashore inside a sealed bottle.", "在冒险故事里，一张卷起来的地图装在密封的漂流瓶里冲上了岸。"]
+    ]
+  },
+  {
+    "w": "tube",
+    "p": "/tuːb/",
+    "pos": "n.",
+    "zh": "管子；软管",
+    "e": "🧪",
+    "cat": "colors",
+    "grade": 4,
+    "ex": [
+      ["Squeeze just a pea-sized drop from the toothpaste tube onto your brush.", "从牙膏管里挤出一颗豌豆大小的牙膏到牙刷上就够啦。"],
+      ["We decorated an empty paper towel tube with stars to build a pretend telescope.", "我们在空纸巾筒上贴满星星，做了个好玩的玩具望远镜。"]
+    ]
+  },
+  {
+    "w": "lid",
+    "p": "/lɪd/",
+    "pos": "n.",
+    "zh": "盖子",
+    "e": "🫖",
+    "cat": "colors",
+    "grade": 3,
+    "ex": [
+      ["Snap the plastic lid tightly onto your lunchbox so the soup won't spill.", "把塑料盖子紧紧扣在饭盒上，免得汤洒出来。"],
+      ["Steam puffed gently from beneath the whistling kettle lid.", "水壶吱吱作响，蒸汽从壶盖底下轻轻冒了出来。"]
+    ]
+  },
+  {
+    "w": "hook",
+    "p": "/hʊk/",
+    "pos": "n.",
+    "zh": "挂钩；钩子",
+    "e": "🪝",
+    "cat": "colors",
+    "grade": 4,
+    "ex": [
+      ["Hang your damp raincoat on the wooden hook right by the front door.", "把你湿漉漉的雨衣挂在玄关门边的木挂钩上吧。"],
+      ["Every student has a labeled hook in the hallway for coats and umbrellas.", "走廊里每位同学都有一个贴着名字的挂钩，用来挂外套和雨伞。"]
+    ]
+  },
+  {
+    "w": "pin",
+    "p": "/pɪn/",
+    "pos": "n.",
+    "zh": "别针；图钉",
+    "e": "📌",
+    "cat": "colors",
+    "grade": 3,
+    "ex": [
+      ["Our teacher fastened each colorful science poster to the bulletin board with a pin.", "老师用图钉把每一张彩色的科学海报固定在布告栏上。"],
+      ["Hannah proudly wore a shiny reading-club pin on her backpack strap.", "汉娜自豪地在书包肩带上别了一枚闪亮的读书俱乐部徽章。"]
+    ]
+  },
+  {
+    "w": "needle",
+    "p": "/ˈniːdl/",
+    "pos": "n.",
+    "zh": "针；指针",
+    "e": "🪡",
+    "cat": "colors",
+    "grade": 4,
+    "ex": [
+      ["Grandpa carefully guided the red silk thread through the tiny eye of the needle.", "爷爷小心翼翼地把红丝线穿过了细小的针眼。"],
+      ["Evergreen pine trees keep their slender green needles all winter long.", "常青松树整个冬天都保留着细长的绿松针。"]
+    ]
+  },
+  {
+    "w": "coin",
+    "p": "/kɔɪn/",
+    "pos": "n.",
+    "zh": "硬币",
+    "e": "🪙",
+    "cat": "colors",
+    "grade": 3,
+    "ex": [
+      ["Every evening, Toby drops a shiny coin into his smiling piggy bank.", "每天晚上，托比都会往他笑眯眯的小猪存钱罐里投一枚亮闪闪的硬币。"],
+      ["We tossed a coin into the air to decide which team would kick off first.", "我们把一枚硬币抛向空中，决定哪一队先开球。"]
+    ]
+  },
+  {
+    "w": "money",
+    "p": "/ˈmʌni/",
+    "pos": "n.",
+    "zh": "钱；货币",
+    "e": "💰",
+    "cat": "colors",
+    "grade": 2,
+    "ex": [
+      ["Clara saved her pocket money for three months to buy a bright blue ukulele.", "克拉拉攒了三个月零花钱，买了一把亮蓝色的尤克里里。"],
+      ["Our class lemonade stand raised money to help the local animal shelter.", "我们班的柠檬水小摊筹集了善款，用来帮助当地的动物收容所。"]
+    ]
+  },
+  {
+    "w": "dollar",
+    "p": "/ˈdɑːlər/",
+    "pos": "n.",
+    "zh": "美元",
+    "e": "💵",
+    "cat": "colors",
+    "grade": 3,
+    "ex": [
+      ["A crisp postcard at the souvenir shop costs just one dollar.", "纪念品商店里一张崭新的明信片只要一美元。"],
+      ["Leo earned five dollars by raking dry autumn leaves for his grandmother.", "利奥帮奶奶耙干净了院子里的秋叶，赚到了五美元零花钱。"]
+    ]
+  },
+  {
+    "w": "yuan",
+    "p": "/juˈɑːn/",
+    "pos": "n.",
+    "zh": "元（人民币单位）",
+    "e": "💴",
+    "cat": "colors",
+    "grade": 3,
+    "ex": [
+      ["Two steamed buns and a cup of warm soy milk cost only six yuan.", "两个热气腾腾的包子加一杯热豆浆只要六元钱。"],
+      ["On New Year's Eve, Grandma tucked a crisp hundred-yuan note inside my red envelope.", "除夕夜，奶奶往我的红包里塞了一张崭新的一百元纸币。"]
+    ]
+  },
+  {
+    "w": "gift",
+    "p": "/ɡɪft/",
+    "pos": "n.",
+    "zh": "礼物",
+    "e": "🎁",
+    "cat": "colors",
+    "grade": 2,
+    "ex": [
+      ["We wrapped Dad's birthday gift in shiny star paper and a curly bow.", "我们用闪亮的星星包装纸和卷曲蝴蝶结包好了爸爸的生日礼物。"],
+      ["A hand-painted card from a best friend is the sweetest gift of all.", "好朋友亲手画的贺卡是最暖心的礼物。"]
+    ]
+  },
+  {
+    "w": "treasure",
+    "p": "/ˈtreʒər/",
+    "pos": "n.",
+    "zh": "宝藏；珍宝",
+    "e": "🏴‍☠️",
+    "cat": "colors",
+    "grade": 4,
+    "ex": [
+      ["At the birthday party, everyone followed clues to hunt for hidden chocolate treasure.", "生日派对上，大家顺着线索去寻找藏起来的巧克力宝藏。"],
+      ["Every seashell and smooth pebble on my shelf feels like a tiny ocean treasure.", "我架子上的每一枚贝壳和光滑鹅卵石，都像来自大海的小珍宝。"]
+    ]
+  },
+  {
+    "w": "lantern",
+    "p": "/ˈlæntərn/",
+    "pos": "n.",
+    "zh": "灯笼；提灯",
+    "e": "🏮",
+    "cat": "colors",
+    "grade": 3,
+    "ex": [
+      ["Rows of glowing red lanterns lit up the festive street on Lantern Festival night.", "元宵节夜晚，一排排发着暖光的红灯笼点亮了喜庆的街道。"],
+      ["We folded orange paper into a cute rabbit lantern for the autumn parade.", "我们把橙色纸折成了一盏可爱的兔子灯笼，准备参加秋日游行。"]
+    ]
+  },
+  {
+    "w": "sticker",
+    "p": "/ˈstɪkər/",
+    "pos": "n.",
+    "zh": "贴纸",
+    "e": "⭐",
+    "cat": "colors",
+    "grade": 3,
+    "ex": [
+      ["Mrs. Lin placed a shiny dinosaur sticker on my neat handwriting worksheet.", "林老师在我工整的书写练习纸上贴了一张闪亮的恐龙贴纸。"],
+      ["I decorated my pencil case with space stickers showing rockets and planets.", "我用印着火箭和行星的太空贴纸装饰了我的铅笔盒。"]
+    ]
+  },
+  {
+    "w": "label",
+    "p": "/ˈleɪbl/",
+    "pos": "n.",
+    "zh": "标签",
+    "e": "🏷️",
+    "cat": "colors",
+    "grade": 4,
+    "ex": [
+      ["Put a clear name label inside your jacket so it never gets lost at camp.", "在你的夹克里面贴上清晰的名字标签，这样在夏令营里就不会弄丢了。"],
+      ["Each potted herb on our balcony has a wooden label telling its name.", "我们阳台上每一盆香草都插着一块写着名字的小木牌标签。"]
+    ]
+  },
+  {
+    "w": "gear",
+    "p": "/ɡɪr/",
+    "pos": "n.",
+    "zh": "齿轮；装备",
+    "e": "⚙️",
+    "cat": "colors",
+    "grade": 5,
+    "ex": [
+      ["Inside the antique wall clock, tiny brass gears clicked steadily round and round.", "古老的挂钟里面，小小的黄铜齿轮滴答滴答地稳稳转动着。"],
+      ["Before our weekend camping trip, we checked all our rain gear and sleeping bags.", "周末露营出发前，我们检查了所有的雨具装备和睡袋。"]
+    ]
+  },
+  {
+    "w": "pipe",
+    "p": "/paɪp/",
+    "pos": "n.",
+    "zh": "管道；水管",
+    "e": "🚿",
+    "cat": "colors",
+    "grade": 4,
+    "ex": [
+      ["Clean drinking water travels underground through a sturdy pipe to our kitchen tap.", "干净的饮用水通过坚固的地下管道流到我们厨房的水龙头里。"],
+      ["The friendly plumber tightened the leaking pipe under the bathroom sink.", "热心的水管工把浴室洗手池底下漏水的水管拧紧了。"]
+    ]
+  },
+  {
+    "w": "straw",
+    "p": "/strɔː/",
+    "pos": "n.",
+    "zh": "吸管；稻草",
+    "e": "🥤",
+    "cat": "colors",
+    "grade": 3,
+    "ex": [
+      ["Ava sipped her mango smoothie through a striped paper straw.", "艾娃用一根带条纹的纸吸管喝着她的芒果奶昔。"],
+      ["The farm horse munched happily beside a golden pile of fresh dry straw.", "农场里的马儿在金黄的新鲜干稻草堆旁开心地嚼着草料。"]
+    ]
+  },
+  {
+    "w": "stick",
+    "p": "/stɪk/",
+    "pos": "n.",
+    "zh": "棍子；树枝",
+    "e": "🪵",
+    "cat": "colors",
+    "grade": 2,
+    "ex": [
+      ["Our golden retriever joyfully bounded back with a long wooden stick in its mouth.", "我们家的金毛犬嘴里叼着一根长木棍，欢快地蹦跳着跑回来。"],
+      ["Mia used a thin stick to sketch a giant smiling sun in the damp sand.", "米娅用一根细树枝在湿润的沙滩上画了一个大大的笑脸太阳。"]
+    ]
+  },
+  {
+    "w": "trash",
+    "p": "/træʃ/",
+    "pos": "n.",
+    "zh": "垃圾",
+    "e": "🗑️",
+    "cat": "colors",
+    "grade": 3,
+    "ex": [
+      ["After our park picnic, we picked up every scrap of trash to leave the lawn spotless.", "公园野餐结束后，我们把每一片垃圾都捡了起来，让草坪一尘不染。"],
+      ["Please toss banana peels into the food-waste bin instead of the paper trash.", "请把香蕉皮扔进厨余桶，不要扔进纸张垃圾桶里。"]
+    ]
+  },
+  {
+    "w": "dust",
+    "p": "/dʌst/",
+    "pos": "n.",
+    "zh": "灰尘；尘土",
+    "e": "🧹",
+    "cat": "colors",
+    "grade": 3,
+    "ex": [
+      ["Tiny specks of dust floated like golden sparkles in the morning sunbeam.", "清晨的阳光柱里，微小的灰尘像金色的小星星一样漂浮着。"],
+      ["We brushed the dust off Grandpa's old photo album before flipping through the pages.", "我们拂去爷爷旧相册上的灰尘，然后翻开一页页欣赏。"]
+    ]
+  },
+  {
+    "w": "smoke",
+    "p": "/smoʊk/",
+    "pos": "n.",
+    "zh": "烟；烟雾",
+    "e": "💨",
+    "cat": "colors",
+    "grade": 3,
+    "ex": [
+      ["A curly ribbon of white smoke drifted upward from the cozy cottage chimney.", "一缕卷曲的白烟从温馨小屋的烟囱里袅袅升起。"],
+      ["We stepped upwind so the campfire smoke wouldn't sting our eyes.", "我们走到上风处，这样篝火的烟雾就不会熏到眼睛了。"]
+    ]
+  },
+  {
+    "w": "flame",
+    "p": "/fleɪm/",
+    "pos": "n.",
+    "zh": "火焰",
+    "e": "🔥",
+    "cat": "colors",
+    "grade": 4,
+    "ex": [
+      ["Ten tiny birthday candle flames flickered warmly before I made my wish.", "在我许愿前，十朵小小的生日蜡烛火焰温暖地跳动着。"],
+      ["Orange flames crackled cheerfully inside the stone fireplace on a snowy night.", "下雪的夜晚，橙色的火焰在石头壁炉里噼啪欢快地燃烧着。"]
+    ]
+  },
+  {
+    "w": "glow",
+    "p": "/ɡloʊ/",
+    "pos": "n.",
+    "zh": "微光；光辉",
+    "e": "✨",
+    "cat": "colors",
+    "grade": 4,
+    "ex": [
+      ["My star stickers gave off a gentle green glow on the bedroom ceiling at night.", "到了晚上，卧室天花板上的星星贴纸散发出柔和的绿色微光。"],
+      ["A warm golden glow spread across the lake as the sun rose over the hills.", "太阳从山丘后升起，湖面上洒满了一层温暖的金色光辉。"]
+    ]
+  },
+  {
+    "w": "light",
+    "p": "/laɪt/",
+    "pos": "n.",
+    "zh": "光；灯",
+    "e": "💡",
+    "cat": "colors",
+    "grade": 2,
+    "ex": [
+      ["Always switch off the bedroom light when you leave the room to save energy.", "离开房间时别忘了关掉卧室的灯，这样可以节约用电。"],
+      ["Warm morning light poured through the curtains and woke up the sleepy kitten.", "温暖的晨光透过窗帘洒进来，唤醒了贪睡的小猫咪。"]
+    ]
+  }
+]

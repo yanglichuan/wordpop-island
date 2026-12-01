@@ -1,0 +1,1432 @@
+[
+  {
+    "w": "big",
+    "p": "/bɪɡ/",
+    "pos": "adj.",
+    "zh": "大的",
+    "e": "🐘",
+    "cat": "adjectives",
+    "grade": 1,
+    "ex": [
+      ["A big gray elephant sprayed water with its trunk.", "一头大大的灰象用鼻子喷水。"],
+      ["We drew a big smiling sun on the classroom poster.", "我们在教室海报上画了一个大大的笑脸太阳。"]
+    ]
+  },
+  {
+    "w": "large",
+    "p": "/lɑːdʒ/",
+    "pos": "adj.",
+    "zh": "大型的；宽广的",
+    "e": "🏟️",
+    "cat": "adjectives",
+    "grade": 3,
+    "ex": [
+      ["Our school built a large playground with a running track.", "我们学校建了一个带跑道的大操场。"],
+      ["Mom ordered a large pizza to share with all my cousins.", "妈妈点了一个大号披萨分给所有表兄弟姐妹。"]
+    ]
+  },
+  {
+    "w": "huge",
+    "p": "/hjuːdʒ/",
+    "pos": "adj.",
+    "zh": "巨大的",
+    "e": "🐋",
+    "cat": "adjectives",
+    "grade": 4,
+    "ex": [
+      ["A huge blue whale leaped out of the sparkling ocean.", "一头巨大的蓝鲸跃出了波光粼粼的海面。"],
+      ["Leo made a huge snowman taller than his front door.", "利奥堆了一个比前门还高的巨大雪人。"]
+    ]
+  },
+  {
+    "w": "enormous",
+    "p": "/ɪˈnɔːməs/",
+    "pos": "adj.",
+    "zh": "庞大的；极大的",
+    "e": "🦕",
+    "cat": "adjectives",
+    "grade": 5,
+    "ex": [
+      ["The museum displays an enormous dinosaur skeleton in the main hall.", "博物馆大厅里展出了一具庞大的恐龙骨架。"],
+      ["Grandpa grew an enormous pumpkin that won first prize at the fair.", "爷爷种出了一个在集市上拿了一等奖的超大南瓜。"]
+    ]
+  },
+  {
+    "w": "small",
+    "p": "/smɔːl/",
+    "pos": "adj.",
+    "zh": "小的",
+    "e": "🐣",
+    "cat": "adjectives",
+    "grade": 1,
+    "ex": [
+      ["A small yellow chick hopped out of the straw basket.", "一只小小的黄鸡从草篮里跳了出来。"],
+      ["She packed her favorite crayons into a small wooden box.", "她把最喜欢的蜡笔装进了一个小木盒里。"]
+    ]
+  },
+  {
+    "w": "little",
+    "p": "/ˈlɪtl/",
+    "pos": "adj.",
+    "zh": "小巧的；年幼的",
+    "e": "🐿️",
+    "cat": "adjectives",
+    "grade": 1,
+    "ex": [
+      ["A little squirrel hid three acorns beneath the pine tree.", "一只小松鼠在松树下藏了三颗橡果。"],
+      ["My little brother wears rain boots even on sunny days.", "我年幼的弟弟连晴天都喜欢穿雨靴。"]
+    ]
+  },
+  {
+    "w": "tiny",
+    "p": "/ˈtaɪni/",
+    "pos": "adj.",
+    "zh": "微小的",
+    "e": "🐞",
+    "cat": "adjectives",
+    "grade": 3,
+    "ex": [
+      ["A tiny red ladybug landed gently on my thumbnail.", "一只微小的红瓢虫轻轻落在了我的大拇指指甲上。"],
+      ["Look closely at the tiny dewdrops shining on the spiderweb.", "仔细看蜘蛛网上闪闪发亮的微小露珠。"]
+    ]
+  },
+  {
+    "w": "long",
+    "p": "/lɒŋ/",
+    "pos": "adj.",
+    "zh": "长的；长久的",
+    "e": "🦒",
+    "cat": "adjectives",
+    "grade": 1,
+    "ex": [
+      ["The giraffe uses its long neck to nibble high leaves.", "长颈鹿用长长的脖子啃食高处的树叶。"],
+      ["Grandma knitted a long striped scarf for the winter trip.", "奶奶为冬日旅行织了一条长长的条纹围巾。"]
+    ]
+  },
+  {
+    "w": "wide",
+    "p": "/waɪd/",
+    "pos": "adj.",
+    "zh": "宽阔的",
+    "e": "🌉",
+    "cat": "adjectives",
+    "grade": 3,
+    "ex": [
+      ["Boats sail peacefully down the wide river every afternoon.", "每天下午船只都在宽阔的河面上平静航行。"],
+      ["The puppy greeted me with a wide grin and a wagging tail.", "小狗咧着大大的笑脸、摇着尾巴迎接我。"]
+    ]
+  },
+  {
+    "w": "narrow",
+    "p": "/ˈnærəʊ/",
+    "pos": "adj.",
+    "zh": "狭窄的",
+    "e": "🛤️",
+    "cat": "adjectives",
+    "grade": 5,
+    "ex": [
+      ["We walked single file along the narrow mountain trail.", "我们排成一列沿着狭窄的山间小道前行。"],
+      ["The clever cat squeezed through the narrow gap under the fence.", "聪明的小猫从篱笆下的窄缝里钻了过去。"]
+    ]
+  },
+  {
+    "w": "thick",
+    "p": "/θɪk/",
+    "pos": "adj.",
+    "zh": "厚的；浓密的",
+    "e": "📕",
+    "cat": "adjectives",
+    "grade": 4,
+    "ex": [
+      ["That thick encyclopedia has colorful pictures of every planet.", "那本厚厚的百科全书里有每颗行星的彩色插图。"],
+      ["Put on your thick wool coat before stepping into the snow.", "走进雪地之前穿上你那件厚厚的羊毛大衣。"]
+    ]
+  },
+  {
+    "w": "deep",
+    "p": "/diːp/",
+    "pos": "adj.",
+    "zh": "深的",
+    "e": "🌊",
+    "cat": "adjectives",
+    "grade": 4,
+    "ex": [
+      ["Glow-in-the-dark jellyfish live in the deep blue sea.", "会发光的水母生活在深蓝的大海里。"],
+      ["Take a deep breath before you blow out all the birthday candles.", "吹灭所有生日蜡烛之前先深吸一口气。"]
+    ]
+  },
+  {
+    "w": "shallow",
+    "p": "/ˈʃæləʊ/",
+    "pos": "adj.",
+    "zh": "浅的",
+    "e": "🦆",
+    "cat": "adjectives",
+    "grade": 5,
+    "ex": [
+      ["Little children love splashing in the shallow pool at the water park.", "小朋友们喜欢在水上乐园的浅水池里戏水。"],
+      ["We spotted shiny pebbles resting on the bottom of the shallow creek.", "我们看到浅溪底部躺着亮晶晶的小石子。"]
+    ]
+  },
+  {
+    "w": "high",
+    "p": "/haɪ/",
+    "pos": "adj.",
+    "zh": "高的",
+    "e": "⛰️",
+    "cat": "adjectives",
+    "grade": 2,
+    "ex": [
+      ["Eagles build their cozy nests on top of high cliffs.", "老鹰把温暖的巢筑在高高的悬崖顶上。"],
+      ["Mia reached for the cookie jar on the high kitchen shelf.", "米娅伸手去拿高高厨房架子上的饼干罐。"]
+    ]
+  },
+  {
+    "w": "low",
+    "p": "/ləʊ/",
+    "pos": "adj.",
+    "zh": "低的；矮的",
+    "e": "🪑",
+    "cat": "adjectives",
+    "grade": 3,
+    "ex": [
+      ["Duck your head when you walk under the low wooden branch.", "从低矮的树枝下走过时记得低头。"],
+      ["The children sat on low stools around the campfire to hear stories.", "孩子们坐在篝火旁的矮凳上听故事。"]
+    ]
+  },
+  {
+    "w": "flat",
+    "p": "/flæt/",
+    "pos": "adj.",
+    "zh": "平坦的；瘪的",
+    "e": "🥞",
+    "cat": "adjectives",
+    "grade": 4,
+    "ex": [
+      ["We skipped smooth, flat stones across the lake five times.", "我们在湖面上把扁平的小石头打水漂打了五下。"],
+      ["Dad helped me pump air into my bike's flat front tire.", "爸爸帮我给自行车瘪掉的前轮胎打了气。"]
+    ]
+  },
+  {
+    "w": "round",
+    "p": "/raʊnd/",
+    "pos": "adj.",
+    "zh": "圆形的",
+    "e": "🌕",
+    "cat": "adjectives",
+    "grade": 2,
+    "ex": [
+      ["A round golden moon shone brightly on Mid-Autumn night.", "中秋之夜，一轮圆圆的金月亮明亮地照耀着。"],
+      ["Our whole family sat around the round dinner table eating dumplings.", "我们全家人围坐在圆餐桌旁吃饺子。"]
+    ]
+  },
+  {
+    "w": "straight",
+    "p": "/streɪt/",
+    "pos": "adj.",
+    "zh": "笔直的",
+    "e": "📏",
+    "cat": "adjectives",
+    "grade": 3,
+    "ex": [
+      ["Use a plastic ruler to draw a neat, straight line.", "用塑料尺子画一条整齐笔直的线。"],
+      ["The long straight road led right to our grandma's orchard.", "那条笔直的长路一直通向奶奶的果园。"]
+    ]
+  },
+  {
+    "w": "sharp",
+    "p": "/ʃɑːp/",
+    "pos": "adj.",
+    "zh": "锋利的；尖锐的",
+    "e": "✏️",
+    "cat": "adjectives",
+    "grade": 4,
+    "ex": [
+      ["I sharpened my colored pencils so each one has a sharp point.", "我削好了彩色铅笔，每支都有尖尖的笔尖。"],
+      ["Be extra careful when carrying sharp scissors in the art room.", "在美术室拿锋利的剪刀时要格外小心。"]
+    ]
+  },
+  {
+    "w": "smooth",
+    "p": "/smuːð/",
+    "pos": "adj.",
+    "zh": "光滑的；顺畅的",
+    "e": "⛸️",
+    "cat": "adjectives",
+    "grade": 4,
+    "ex": [
+      ["The ice skaters glided easily over the smooth frozen rink.", "滑冰者在光滑的冰场上轻松滑行。"],
+      ["Baby dolphins have smooth gray skin that helps them swim quickly.", "小海豚有着光滑的灰色皮肤，能帮它们游得更快。"]
+    ]
+  },
+  {
+    "w": "rough",
+    "p": "/rʌf/",
+    "pos": "adj.",
+    "zh": "粗糙的；波涛汹涌的",
+    "e": "🪵",
+    "cat": "adjectives",
+    "grade": 5,
+    "ex": [
+      ["The old oak tree has rough brown bark covered in moss.", "这棵老橡树有着长满青苔的粗糙棕色树皮。"],
+      ["A cat's rough tongue feels like tiny sandpaper when it licks your hand.", "小猫粗糙的舌头舔你手时感觉像细砂纸一样。"]
+    ]
+  },
+  {
+    "w": "bumpy",
+    "p": "/ˈbʌmpi/",
+    "pos": "adj.",
+    "zh": "颠簸的；凹凸不平的",
+    "e": "🚜",
+    "cat": "adjectives",
+    "grade": 4,
+    "ex": [
+      ["The tractor bounced happily along the bumpy country lane.", "拖拉机在颠簸的乡间小路上欢快地晃动前行。"],
+      ["A toad has bumpy green skin that blends into the garden soil.", "蟾蜍有着凹凸不平的绿色皮肤，能和花园泥土融为一体。"]
+    ]
+  },
+  {
+    "w": "slippery",
+    "p": "/ˈslɪpəri/",
+    "pos": "adj.",
+    "zh": "滑溜溜的；湿滑的",
+    "e": "🍌",
+    "cat": "adjectives",
+    "grade": 5,
+    "ex": [
+      ["Walk slowly on the slippery stone steps after the rainstorm.", "暴雨过后走在湿滑的石阶上要慢慢走。"],
+      ["The slippery bar of soap popped right out of my wet hands.", "滑溜溜的肥皂直接从我湿漉漉的手里蹦了出去。"]
+    ]
+  },
+  {
+    "w": "sticky",
+    "p": "/ˈstɪki/",
+    "pos": "adj.",
+    "zh": "黏糊糊的",
+    "e": "🍯",
+    "cat": "adjectives",
+    "grade": 4,
+    "ex": [
+      ["Wash your sticky fingers after eating honey pancakes.", "吃完蜂蜜松饼后要洗洗你黏糊糊的手指。"],
+      ["Tree frogs have sticky toe pads to cling onto wet leaves.", "树蛙有黏黏的脚垫，可以牢牢抓住湿树叶。"]
+    ]
+  },
+  {
+    "w": "soft",
+    "p": "/sɒft/",
+    "pos": "adj.",
+    "zh": "柔软的；轻柔的",
+    "e": "🧸",
+    "cat": "adjectives",
+    "grade": 2,
+    "ex": [
+      ["The newborn rabbit has soft white fur like a cotton ball.", "刚出生的小兔子有着像棉花球一样柔软的白毛。"],
+      ["She hugged her soft teddy bear and fell asleep right away.", "她抱着软绵绵的泰迪熊，很快就睡着了。"]
+    ]
+  },
+  {
+    "w": "hard",
+    "p": "/hɑːd/",
+    "pos": "adj.",
+    "zh": "坚硬的；困难的",
+    "e": "🥥",
+    "cat": "adjectives",
+    "grade": 2,
+    "ex": [
+      ["A coconut has a very hard shell protecting its sweet juice.", "椰子有非常坚硬的外壳保护着里面甜甜的椰汁。"],
+      ["That math riddle seemed hard at first, yet Amy solved it.", "那道数学谜题起初看起来很难，但艾米解出来了。"]
+    ]
+  },
+  {
+    "w": "crunchy",
+    "p": "/ˈkrʌntʃi/",
+    "pos": "adj.",
+    "zh": "松脆的；嘎吱作响的",
+    "e": "🥕",
+    "cat": "adjectives",
+    "grade": 4,
+    "ex": [
+      ["Bunnies love munching on crunchy orange carrots from the garden.", "小兔子最爱啃食菜园里脆生生的橙色胡萝卜。"],
+      ["Our boots made happy noises on the crunchy autumn leaves.", "我们的靴子踩在干脆的秋叶上发出欢快的沙沙声。"]
+    ]
+  },
+  {
+    "w": "juicy",
+    "p": "/ˈdʒuːsi/",
+    "pos": "adj.",
+    "zh": "多汁的",
+    "e": "🍉",
+    "cat": "adjectives",
+    "grade": 4,
+    "ex": [
+      ["We ate cold, juicy watermelon slices after swimming practice.", "游泳训练结束后，我们吃了冰凉多汁的西瓜片。"],
+      ["Peaches in July are plump, fragrant, and wonderfully juicy.", "七月的桃子饱满、香甜，还特别多汁。"]
+    ]
+  },
+  {
+    "w": "sweet",
+    "p": "/swiːt/",
+    "pos": "adj.",
+    "zh": "甜的；可爱的",
+    "e": "🍓",
+    "cat": "adjectives",
+    "grade": 2,
+    "ex": [
+      ["The baker topped our strawberry cake with sweet whipped cream.", "面包师在我们的草莓蛋糕上挤了甜甜的奶油。"],
+      ["Ripe grapes from Grandpa's vine taste as sweet as candy.", "爷爷葡萄藤上熟透的葡萄尝起来像糖果一样甜。"]
+    ]
+  },
+  {
+    "w": "sour",
+    "p": "/ˈsaʊə/",
+    "pos": "adj.",
+    "zh": "酸的",
+    "e": "🍋",
+    "cat": "adjectives",
+    "grade": 3,
+    "ex": [
+      ["Ben made a funny face when he licked the sour lemon wedge.", "本舔了一口酸柠檬片，做了个滑稽的鬼脸。"],
+      ["Add a spoonful of honey if the lemonade tastes too sour.", "如果柠檬水尝起来太酸，就加一勺蜂蜜。"]
+    ]
+  },
+  {
+    "w": "bitter",
+    "p": "/ˈbɪtə/",
+    "pos": "adj.",
+    "zh": "苦的",
+    "e": "🍫",
+    "cat": "adjectives",
+    "grade": 5,
+    "ex": [
+      ["Dark chocolate tastes a little bitter compared to milk chocolate.", "和牛奶巧克力相比，黑巧克力尝起来有点苦。"],
+      ["The herbal medicine is bitter, but it helps my cough go away.", "这碗草药有点苦，但它能让我的咳嗽快点好起来。"]
+    ]
+  },
+  {
+    "w": "salty",
+    "p": "/ˈsɔːlti/",
+    "pos": "adj.",
+    "zh": "咸的",
+    "e": "🥨",
+    "cat": "adjectives",
+    "grade": 3,
+    "ex": [
+      ["We munched on salty popcorn while watching the animated movie.", "我们边看动画电影边嚼着咸香的爆米花。"],
+      ["Ocean water is far too salty for people to drink.", "海水太咸了，人根本不能直接喝。"]
+    ]
+  },
+  {
+    "w": "spicy",
+    "p": "/ˈspaɪsi/",
+    "pos": "adj.",
+    "zh": "辛辣的",
+    "e": "🌶️",
+    "cat": "adjectives",
+    "grade": 4,
+    "ex": [
+      ["My dad enjoys eating spicy Sichuan noodles with chili oil.", "我爸爸很喜欢吃加了辣椒油的麻辣四川面条。"],
+      ["One bite of that spicy pepper made my cheeks turn red.", "咬了一口那个辣辣椒，我的脸颊都变红了。"]
+    ]
+  },
+  {
+    "w": "delicious",
+    "p": "/dɪˈlɪʃəs/",
+    "pos": "adj.",
+    "zh": "美味的",
+    "e": "🥟",
+    "cat": "adjectives",
+    "grade": 3,
+    "ex": [
+      ["Grandma steamed a whole basket of delicious pork dumplings.", "奶奶蒸了满满一笼美味的猪肉饺子。"],
+      ["The warm smell of delicious cinnamon rolls filled the whole house.", "美味肉桂卷的温暖香气弥漫了整栋房子。"]
+    ]
+  },
+  {
+    "w": "yummy",
+    "p": "/ˈjʌmi/",
+    "pos": "adj.",
+    "zh": "好吃的；美味的",
+    "e": "🧁",
+    "cat": "adjectives",
+    "grade": 2,
+    "ex": [
+      ["We baked yummy blueberry muffins for our Sunday picnic.", "我们为周日野餐烤了美味的蓝莓松饼。"],
+      ["This mango ice pop is so yummy on a sunny afternoon!", "大晴天的下午吃这根芒果冰棒真好吃！"]
+    ]
+  },
+  {
+    "w": "fresh",
+    "p": "/freʃ/",
+    "pos": "adj.",
+    "zh": "新鲜的；清新的",
+    "e": "🥬",
+    "cat": "adjectives",
+    "grade": 3,
+    "ex": [
+      ["Farmers brought fresh tomatoes and crisp lettuce to the morning market.", "农民们把新鲜的西红柿和爽脆的生菜带到了早市。"],
+      ["Open the classroom windows to let in the fresh spring air.", "打开教室窗户，让清新的春风吹进来。"]
+    ]
+  },
+  {
+    "w": "ripe",
+    "p": "/raɪp/",
+    "pos": "adj.",
+    "zh": "成熟的",
+    "e": "🍑",
+    "cat": "adjectives",
+    "grade": 5,
+    "ex": [
+      ["Pick only the ripe red cherries and leave the green ones to grow.", "只摘熟透的红樱桃，留着青樱桃继续长吧。"],
+      ["The bananas turned bright yellow when they were finally ripe.", "香蕉终于成熟时变成了亮黄色。"]
+    ]
+  },
+  {
+    "w": "hot",
+    "p": "/hɒt/",
+    "pos": "adj.",
+    "zh": "热的；烫的",
+    "e": "🔥",
+    "cat": "adjectives",
+    "grade": 1,
+    "ex": [
+      ["Blow gently on your hot noodle soup before taking a spoonful.", "舀一勺热腾腾的面汤之前先轻轻吹一吹。"],
+      ["During the hot August afternoon, we rested under the shady tree.", "在炎热的八月午后，我们在阴凉的大树下休息。"]
+    ]
+  },
+  {
+    "w": "warm",
+    "p": "/wɔːm/",
+    "pos": "adj.",
+    "zh": "温暖的",
+    "e": "🧣",
+    "cat": "adjectives",
+    "grade": 2,
+    "ex": [
+      ["The little kitten curled up on my warm wool blanket.", "小猫咪蜷缩在我温暖的羊毛毯上。"],
+      ["Drinking warm milk with honey helps me sleep peacefully.", "喝一杯温暖的蜂蜜牛奶能让我安稳入睡。"]
+    ]
+  },
+  {
+    "w": "cool",
+    "p": "/kuːl/",
+    "pos": "adj.",
+    "zh": "凉爽的；酷的",
+    "e": "😎",
+    "cat": "adjectives",
+    "grade": 2,
+    "ex": [
+      ["A cool evening breeze rustled the leaves in the park.", "傍晚凉爽的微风把公园里的树叶吹得沙沙作响。"],
+      ["Sam built a cool rocket model out of recycled cardboard tubes.", "萨姆用回收纸筒做了一个超酷的火箭模型。"]
+    ]
+  },
+  {
+    "w": "freezing",
+    "p": "/ˈfriːzɪŋ/",
+    "pos": "adj.",
+    "zh": "极冷的；冰冻的",
+    "e": "🥶",
+    "cat": "adjectives",
+    "grade": 4,
+    "ex": [
+      ["Wear your thick mittens because the winter wind is freezing today.", "戴上你的厚连指手套，因为今天的冬风刺骨极了。"],
+      ["Penguins love diving into the freezing Antarctic ocean for fish.", "企鹅喜欢潜入冰冷刺骨的南极海洋里捕鱼。"]
+    ]
+  },
+  {
+    "w": "icy",
+    "p": "/ˈaɪsi/",
+    "pos": "adj.",
+    "zh": "结冰的；冰冷的",
+    "e": "🧊",
+    "cat": "adjectives",
+    "grade": 3,
+    "ex": [
+      ["Watch your step on the icy sidewalk in front of the gate.", "走在大门前结冰的人行道上时要小心脚下。"],
+      ["We clinked our glasses of icy orange juice after the race.", "赛跑结束后，我们碰了碰装满冰凉橙汁的杯子。"]
+    ]
+  },
+  {
+    "w": "snowy",
+    "p": "/ˈsnəʊi/",
+    "pos": "adj.",
+    "zh": "下雪的；多雪的",
+    "e": "❄️",
+    "cat": "adjectives",
+    "grade": 2,
+    "ex": [
+      ["Our class cheered when we woke up to a snowy morning.", "当我们一觉醒来看到下雪的清晨时，全班都欢呼起来。"],
+      ["The children pulled their red sleds up the snowy hill.", "孩子们拉着红雪橇爬上了白雪皑皑的小山坡。"]
+    ]
+  },
+  {
+    "w": "rainy",
+    "p": "/ˈreɪni/",
+    "pos": "adj.",
+    "zh": "下雨的；多雨的",
+    "e": "🌧️",
+    "cat": "adjectives",
+    "grade": 2,
+    "ex": [
+      ["On rainy afternoons, we build paper boats and read comic books.", "在下雨的午后，我们折纸船、看漫画书。"],
+      ["Don't forget your frog umbrella on this rainy Tuesday.", "在这个下雨的星期二，别忘了带你的小青蛙雨伞。"]
+    ]
+  },
+  {
+    "w": "sunny",
+    "p": "/ˈsʌni/",
+    "pos": "adj.",
+    "zh": "晴朗的；阳光充足的",
+    "e": "☀️",
+    "cat": "adjectives",
+    "grade": 2,
+    "ex": [
+      ["Sunflowers turn their bright faces toward the sunny sky.", "向日葵把灿烂的脸庞转向阳光明媚的天空。"],
+      ["What a sunny weekend for a family bike ride along the lake!", "多么晴朗的周末，正适合全家沿着湖边骑自行车！"]
+    ]
+  },
+  {
+    "w": "cloudy",
+    "p": "/ˈklaʊdi/",
+    "pos": "adj.",
+    "zh": "多云的；阴天的",
+    "e": "☁️",
+    "cat": "adjectives",
+    "grade": 2,
+    "ex": [
+      ["Even on a cloudy day, we had fun playing tag outside.", "即使在多云的日子里，我们在外面玩捉人游戏也很开心。"],
+      ["Gray puffs drifted across the cloudy sky before the shower began.", "阵雨开始前，灰色的云团飘过阴沉的天空。"]
+    ]
+  },
+  {
+    "w": "windy",
+    "p": "/ˈwɪndi/",
+    "pos": "adj.",
+    "zh": "有风的；多风的",
+    "e": "🪁",
+    "cat": "adjectives",
+    "grade": 2,
+    "ex": [
+      ["A windy spring afternoon is the best time to fly dragon kites.", "有风的春日午后正是放龙形风筝的最佳时机。"],
+      ["Hold onto your straw hat tightly because it is very windy here.", "紧紧按住你的草帽，因为这里风很大。"]
+    ]
+  },
+  {
+    "w": "stormy",
+    "p": "/ˈstɔːmi/",
+    "pos": "adj.",
+    "zh": "暴风雨的",
+    "e": "⛈️",
+    "cat": "adjectives",
+    "grade": 4,
+    "ex": [
+      ["The fishing boats returned safely to the harbor before the stormy night.", "渔船在暴风雨之夜来临前安全回到了港口。"],
+      ["Our puppy hid under my bed during the loud, stormy weather.", "在轰隆作响的暴风雨天气里，我们的小狗躲到了我的床底下。"]
+    ]
+  },
+  {
+    "w": "foggy",
+    "p": "/ˈfɒɡi/",
+    "pos": "adj.",
+    "zh": "有雾的",
+    "e": "🌫️",
+    "cat": "adjectives",
+    "grade": 4,
+    "ex": [
+      ["Cars turned on their yellow headlights along the foggy bridge.", "汽车在雾蒙蒙的大桥上打开了黄色车灯。"],
+      ["The distant pine hills looked magical in the foggy dawn.", "在雾气缭绕的清晨，远处的松林山丘看起来充满魔力。"]
+    ]
+  },
+  {
+    "w": "wet",
+    "p": "/wet/",
+    "pos": "adj.",
+    "zh": "湿的；潮湿的",
+    "e": "💦",
+    "cat": "adjectives",
+    "grade": 2,
+    "ex": [
+      ["The playful dog shook its wet fur and splashed everyone nearby.", "贪玩的小狗抖了抖湿漉漉的毛，把旁边所有人都溅湿了。"],
+      ["Hang your wet raincoat by the door so it can dry overnight.", "把你的湿雨衣挂在门边，这样它一晚上就能晾干。"]
+    ]
+  },
+  {
+    "w": "arid",
+    "p": "/ˈærɪd/",
+    "pos": "adj.",
+    "zh": "干旱的",
+    "e": "🏜️",
+    "cat": "adjectives",
+    "grade": 6,
+    "ex": [
+      ["Cacti store water inside their stems to survive in arid deserts.", "仙人掌把水分储存在茎里，以便在干旱的沙漠中生存。"],
+      ["Camels can travel for days across the arid sandy plains.", "骆驼可以连续好几天穿越干旱的沙地平原。"]
+    ]
+  },
+  {
+    "w": "shiny",
+    "p": "/ˈʃaɪni/",
+    "pos": "adj.",
+    "zh": "闪亮的；有光泽的",
+    "e": "✨",
+    "cat": "adjectives",
+    "grade": 3,
+    "ex": [
+      ["Lily found a shiny seashell sparkling near the tide pool.", "莉莉在潮汐池旁发现了一个闪闪发亮的贝壳。"],
+      ["Grandpa polished his new bicycle bell until it looked shiny.", "爷爷把新自行车铃铛擦得亮晶晶的。"]
+    ]
+  },
+  {
+    "w": "dark",
+    "p": "/dɑːk/",
+    "pos": "adj.",
+    "zh": "黑暗的；深色的",
+    "e": "🌌",
+    "cat": "adjectives",
+    "grade": 2,
+    "ex": [
+      ["Fireflies danced like tiny lanterns in the dark summer garden.", "萤火虫在漆黑的夏夜花园里像小灯笼一样翩翩起舞。"],
+      ["Please switch on the hallway lamp because it is getting dark.", "天快黑了，请打开走廊的灯吧。"]
+    ]
+  },
+  {
+    "w": "colorful",
+    "p": "/ˈkʌləfl/",
+    "pos": "adj.",
+    "zh": "色彩缤纷的",
+    "e": "🌈",
+    "cat": "adjectives",
+    "grade": 3,
+    "ex": [
+      ["Hundreds of colorful hot-air balloons floated over the valley.", "数百个色彩缤纷的热气球漂浮在山谷上空。"],
+      ["We decorated our classroom with colorful paper lanterns for New Year.", "我们用五颜六色的纸灯笼装饰教室迎接新年。"]
+    ]
+  },
+  {
+    "w": "clear",
+    "p": "/klɪə/",
+    "pos": "adj.",
+    "zh": "清澈的；晴朗的",
+    "e": "💎",
+    "cat": "adjectives",
+    "grade": 3,
+    "ex": [
+      ["We could count the tiny silver fish in the clear mountain stream.", "我们能数清清澈的山溪里游动的小银鱼。"],
+      ["On a clear night, you can spot constellations right from our balcony.", "在晴朗的夜晚，从我们家阳台就能看到星座。"]
+    ]
+  },
+  {
+    "w": "muddy",
+    "p": "/ˈmʌdi/",
+    "pos": "adj.",
+    "zh": "泥泞的；沾满泥的",
+    "e": "🥾",
+    "cat": "adjectives",
+    "grade": 4,
+    "ex": [
+      ["Take off your muddy boots on the mat before coming inside.", "进屋前先把沾满泥的靴子脱在门垫上。"],
+      ["Little piglets love rolling happily in the muddy puddle.", "小猪仔们最爱在泥泞的水坑里欢快地打滚。"]
+    ]
+  },
+  {
+    "w": "spotless",
+    "p": "/ˈspɒtləs/",
+    "pos": "adj.",
+    "zh": "一尘不染的；极干净的",
+    "e": "🧼",
+    "cat": "adjectives",
+    "grade": 5,
+    "ex": [
+      ["After teamwork cleanup, our classroom desks looked spotless.", "大家齐心协力大扫除后，教室课桌变得一尘不染。"],
+      ["Chef Lin keeps his kitchen counter spotless before baking bread.", "林大厨烤面包前总是把厨房台面擦得干干净净。"]
+    ]
+  },
+  {
+    "w": "dirty",
+    "p": "/ˈdɜːti/",
+    "pos": "adj.",
+    "zh": "脏的",
+    "e": "👕",
+    "cat": "adjectives",
+    "grade": 2,
+    "ex": [
+      ["Drop your dirty soccer socks into the laundry basket right away.", "快把你脏兮兮的足球袜扔进洗衣篮里。"],
+      ["Wash your dirty hands with soap after planting flower seeds.", "种完花籽后记得用肥皂把脏手洗干净。"]
+    ]
+  },
+  {
+    "w": "messy",
+    "p": "/ˈmesi/",
+    "pos": "adj.",
+    "zh": "凌乱的",
+    "e": "🎨",
+    "cat": "adjectives",
+    "grade": 3,
+    "ex": [
+      ["Finger painting is messy, yet it is my favorite art activity.", "手指画虽然弄得乱糟糟的，但它是我最喜欢的美术活动。"],
+      ["Let's tidy up this messy playroom before Grandma arrives.", "趁奶奶还没到，我们把这个凌乱的游戏室收拾整齐吧。"]
+    ]
+  },
+  {
+    "w": "noisy",
+    "p": "/ˈnɔɪzi/",
+    "pos": "adj.",
+    "zh": "吵闹的",
+    "e": "📢",
+    "cat": "adjectives",
+    "grade": 3,
+    "ex": [
+      ["A flock of noisy parrots chattered loudly in the zoo.", "动物园里一群吵闹的鹦鹉叽叽喳喳叫个不停。"],
+      ["The busy street outside was too noisy for my afternoon nap.", "外面繁忙的街道太吵闹了，害我没法午睡。"]
+    ]
+  },
+  {
+    "w": "loud",
+    "p": "/laʊd/",
+    "pos": "adj.",
+    "zh": "大声的；响亮的",
+    "e": "🥁",
+    "cat": "adjectives",
+    "grade": 3,
+    "ex": [
+      ["A loud clap of thunder startled the sparrows on the roof.", "一声响亮的雷鸣吓飞了屋顶上的麻雀。"],
+      ["The school marching band played with a loud, cheerful drumbeat.", "学校仪仗队敲着响亮欢快的鼓点演奏起来。"]
+    ]
+  },
+  {
+    "w": "quiet",
+    "p": "/ˈkwaɪət/",
+    "pos": "adj.",
+    "zh": "安静的",
+    "e": "🤫",
+    "cat": "adjectives",
+    "grade": 2,
+    "ex": [
+      ["The school library is a quiet place to dive into storybooks.", "学校图书馆是个沉浸在故事书里的安静好地方。"],
+      ["Please use a quiet voice while the baby panda is napping.", "熊猫宝宝正在午睡，请小声说话。"]
+    ]
+  },
+  {
+    "w": "silent",
+    "p": "/ˈsaɪlənt/",
+    "pos": "adj.",
+    "zh": "寂静的；无声的",
+    "e": "🦉",
+    "cat": "adjectives",
+    "grade": 4,
+    "ex": [
+      ["Owls have special feathers that help them make a silent flight.", "猫头鹰有特殊的羽毛，能让它们无声地飞行。"],
+      ["The whole forest grew silent as fresh snow blanketed the trees.", "当新雪覆盖树林时，整片森林变得一片寂静。"]
+    ]
+  },
+  {
+    "w": "still",
+    "p": "/stɪl/",
+    "pos": "adj.",
+    "zh": "静止的；平静的",
+    "e": "🪞",
+    "cat": "adjectives",
+    "grade": 4,
+    "ex": [
+      ["The still lake reflected the snowy mountains like a giant mirror.", "平静的湖面像一面大镜子一样倒映着雪山。"],
+      ["Try to keep your hands still while I paint a star on your wrist.", "我往你手腕画小星星时，尽量让手保持不动哦。"]
+    ]
+  },
+  {
+    "w": "fast",
+    "p": "/fɑːst/",
+    "pos": "adj.",
+    "zh": "快的；迅速的",
+    "e": "🐆",
+    "cat": "adjectives",
+    "grade": 1,
+    "ex": [
+      ["The cheetah is a super fast runner across the African grassland.", "猎豹是非洲草原上跑得超级快的奔跑健将。"],
+      ["We boarded the fast high-speed train to visit Beijing.", "我们登上了飞快的高铁去北京游玩。"]
+    ]
+  },
+  {
+    "w": "quick",
+    "p": "/kwɪk/",
+    "pos": "adj.",
+    "zh": "快速的；敏捷的",
+    "e": "⚡",
+    "cat": "adjectives",
+    "grade": 3,
+    "ex": [
+      ["Mom made a quick tomato omelette before school started.", "上学前妈妈很快做了一份番茄煎蛋卷。"],
+      ["Take a quick look at the map so we pick the right trail.", "快速看一眼地图，这样我们就能选对小路。"]
+    ]
+  },
+  {
+    "w": "slow",
+    "p": "/sləʊ/",
+    "pos": "adj.",
+    "zh": "慢的",
+    "e": "🐢",
+    "cat": "adjectives",
+    "grade": 2,
+    "ex": [
+      ["The slow garden snail carried its striped shell across the leaf.", "慢吞吞的花园蜗牛背着条纹壳爬过树叶。"],
+      ["In the famous fable, the slow tortoise beat the proud hare.", "在著名的寓言里，慢悠悠的乌龟赢了骄傲的野兔。"]
+    ]
+  },
+  {
+    "w": "easy",
+    "p": "/ˈiːzi/",
+    "pos": "adj.",
+    "zh": "容易的；简单的",
+    "e": "🧩",
+    "cat": "adjectives",
+    "grade": 2,
+    "ex": [
+      ["Folding a paper airplane is easy once you learn the four steps.", "只要学会这四个步骤，折纸飞机就很容易。"],
+      ["The warm-up spelling quiz felt easy for everyone in our class.", "这次热身拼写小测对我们班每个人来说都很轻松。"]
+    ]
+  },
+  {
+    "w": "simple",
+    "p": "/ˈsɪmpl/",
+    "pos": "adj.",
+    "zh": "简单的；朴素的",
+    "e": "📝",
+    "cat": "adjectives",
+    "grade": 4,
+    "ex": [
+      ["Our science teacher explained gravity with a simple apple experiment.", "科学老师用一个简单的苹果实验解释了重力。"],
+      ["Sometimes a simple handmade card brings the biggest smile.", "有时候一张朴素的手工贺卡能带来最灿烂的笑容。"]
+    ]
+  },
+  {
+    "w": "difficult",
+    "p": "/ˈdɪfɪkəlt/",
+    "pos": "adj.",
+    "zh": "困难的",
+    "e": "🧗",
+    "cat": "adjectives",
+    "grade": 3,
+    "ex": [
+      ["Playing the violin felt difficult at first, but practice helped a lot.", "拉小提琴起初很难，但多加练习帮了大忙。"],
+      ["Never give up when you meet a difficult riddle in math club.", "在数学俱乐部遇到困难的谜题时千万别放弃。"]
+    ]
+  },
+  {
+    "w": "possible",
+    "p": "/ˈpɒsəbl/",
+    "pos": "adj.",
+    "zh": "可能的",
+    "e": "🚀",
+    "cat": "adjectives",
+    "grade": 4,
+    "ex": [
+      ["With teamwork and imagination, almost anything is possible.", "只要有团队合作和想象力，几乎一切皆有可能。"],
+      ["Is it possible to see Saturn's rings through this telescope?", "用这台望远镜有可能看到土星环吗？"]
+    ]
+  },
+  {
+    "w": "impossible",
+    "p": "/ɪmˈpɒsəbl/",
+    "pos": "adj.",
+    "zh": "不可能的",
+    "e": "🦄",
+    "cat": "adjectives",
+    "grade": 5,
+    "ex": [
+      ["It is impossible to touch your own elbow with your nose.", "用自己的鼻子碰到自己的手肘是不可能的。"],
+      ["Building a treehouse alone seemed impossible until Dad joined in.", "独自建树屋原本看起来不可能，直到爸爸来帮忙。"]
+    ]
+  },
+  {
+    "w": "true",
+    "p": "/truː/",
+    "pos": "adj.",
+    "zh": "真实的；真正的",
+    "e": "📖",
+    "cat": "adjectives",
+    "grade": 3,
+    "ex": [
+      ["This inspiring storybook is based on the true life of a brave dog.", "这本鼓舞人心的故事书改编自一只勇敢小狗的真实经历。"],
+      ["A true friend cheers for you when you try something new.", "真正的朋友会在你尝试新事物时为你加油。"]
+    ]
+  },
+  {
+    "w": "false",
+    "p": "/fɔːls/",
+    "pos": "adj.",
+    "zh": "错误的；假的",
+    "e": "❌",
+    "cat": "adjectives",
+    "grade": 4,
+    "ex": [
+      ["Saying that spiders are insects is false because they have eight legs.", "说蜘蛛是昆虫是错误的，因为它们有八条腿。"],
+      ["Raise your blue card if the quiz statement sounds false.", "如果问答里的说法听起来不对，就举起你的蓝色卡片。"]
+    ]
+  },
+  {
+    "w": "real",
+    "p": "/rɪəl/",
+    "pos": "adj.",
+    "zh": "真实的；真正的",
+    "e": "🦋",
+    "cat": "adjectives",
+    "grade": 3,
+    "ex": [
+      ["Those paper butterflies look so lifelike that I thought they were real!", "那些纸蝴蝶做得太逼真了，我都以为是真的！"],
+      ["Last summer I saw a real panda munching bamboo in Chengdu.", "去年夏天我在成都看到了真正的大熊猫在啃竹子。"]
+    ]
+  },
+  {
+    "w": "right",
+    "p": "/raɪt/",
+    "pos": "adj.",
+    "zh": "正确的；右边的",
+    "e": "✅",
+    "cat": "adjectives",
+    "grade": 2,
+    "ex": [
+      ["Hooray! You guessed the right answer on your very first try.", "好耶！你第一次猜就猜中了正确答案。"],
+      ["Hold your pencil in your right hand or whichever hand feels best.", "用你的右手或者你觉得最顺手的那只手握笔。"]
+    ]
+  },
+  {
+    "w": "wrong",
+    "p": "/rɒŋ/",
+    "pos": "adj.",
+    "zh": "错误的；不对的",
+    "e": "🚫",
+    "cat": "adjectives",
+    "grade": 2,
+    "ex": [
+      ["Oops, I put my left shoe on the wrong foot this morning!", "哎呀，今天早上我把左脚的鞋穿错了脚！"],
+      ["Making a wrong guess is okay because mistakes help us learn.", "猜错了也没关系，因为错误能帮助我们学习。"]
+    ]
+  },
+  {
+    "w": "correct",
+    "p": "/kəˈrekt/",
+    "pos": "adj.",
+    "zh": "正确的；准确的",
+    "e": "🎯",
+    "cat": "adjectives",
+    "grade": 3,
+    "ex": [
+      ["Check the clock to make sure you write down the correct time.", "看看时钟，确保你写下了正确的时间。"],
+      ["Every single spelling word on Zoe's paper was correct.", "佐伊试卷上的每一个拼写单词都写对了。"]
+    ]
+  },
+  {
+    "w": "ready",
+    "p": "/ˈredi/",
+    "pos": "adj.",
+    "zh": "准备好的",
+    "e": "🏁",
+    "cat": "adjectives",
+    "grade": 2,
+    "ex": [
+      ["Tie your sneakers tightly and get ready for the relay race!", "系紧你的运动鞋，准备好参加接力赛吧！"],
+      ["Breakfast is ready, and the pancakes are still piping hot.", "早餐准备好啦，松饼还热乎乎的呢。"]
+    ]
+  },
+  {
+    "w": "free",
+    "p": "/friː/",
+    "pos": "adj.",
+    "zh": "空闲的；免费的",
+    "e": "🕊️",
+    "cat": "adjectives",
+    "grade": 3,
+    "ex": [
+      ["Are you free this Saturday afternoon to play badminton with me?", "这个星期六下午你有空和我一起打羽毛球吗？"],
+      ["Children under twelve get free entry to the city science museum.", "十二岁以下的儿童可以免费进入市科学博物馆。"]
+    ]
+  },
+  {
+    "w": "busy",
+    "p": "/ˈbɪzi/",
+    "pos": "adj.",
+    "zh": "忙碌的；繁忙的",
+    "e": "🐝",
+    "cat": "adjectives",
+    "grade": 2,
+    "ex": [
+      ["Busy little bees buzzed from flower to flower collecting pollen.", "忙碌的小蜜蜂嗡嗡地穿梭在花丛间采花粉。"],
+      ["Always hold an adult's hand before crossing a busy street.", "过繁忙的马路前一定要牵着大人的手。"]
+    ]
+  },
+  {
+    "w": "empty",
+    "p": "/ˈempti/",
+    "pos": "adj.",
+    "zh": "空的",
+    "e": "🫙",
+    "cat": "adjectives",
+    "grade": 3,
+    "ex": [
+      ["Who ate all the ginger cookies and left the jar empty?", "是谁吃光了所有姜饼，把罐子留得空空的？"],
+      ["We turned an empty cardboard box into a pirate ship.", "我们把一个空纸箱改造成了一艘海盗船。"]
+    ]
+  },
+  {
+    "w": "crowded",
+    "p": "/ˈkraʊdɪd/",
+    "pos": "adj.",
+    "zh": "拥挤的",
+    "e": "🚇",
+    "cat": "adjectives",
+    "grade": 5,
+    "ex": [
+      ["The subway train gets very crowded during the morning rush hour.", "早高峰时段地铁车厢会变得非常拥挤。"],
+      ["Stick close to Mom and Dad in the crowded lantern festival.", "在人山人海的灯会上要紧跟着爸爸妈妈。"]
+    ]
+  },
+  {
+    "w": "closed",
+    "p": "/kləʊzd/",
+    "pos": "adj.",
+    "zh": "关闭的；关门的",
+    "e": "🔒",
+    "cat": "adjectives",
+    "grade": 2,
+    "ex": [
+      ["The toy shop is closed on Mondays, so let's visit tomorrow.", "玩具店周一关门，所以我们明天再去吧。"],
+      ["Keep your eyes tightly closed while we bring out your birthday surprise!", "我们把生日惊喜端出来时，要紧紧闭上眼睛哦！"]
+    ]
+  },
+  {
+    "w": "loose",
+    "p": "/luːs/",
+    "pos": "adj.",
+    "zh": "松动的；宽松的",
+    "e": "🦷",
+    "cat": "adjectives",
+    "grade": 5,
+    "ex": [
+      ["Max wiggled his loose front tooth and smiled proudly.", "麦克斯晃了晃自己松动的门牙，骄傲地笑了。"],
+      ["Stop and tie your loose shoelace before you trip over it.", "停下来系好你松开的鞋带，免得绊倒。"]
+    ]
+  },
+  {
+    "w": "tight",
+    "p": "/taɪt/",
+    "pos": "adj.",
+    "zh": "紧的；牢固的",
+    "e": "🫂",
+    "cat": "adjectives",
+    "grade": 4,
+    "ex": [
+      ["These rain boots feel too tight now because my feet grew!", "这双雨靴现在觉得太紧了，因为我的脚长大了！"],
+      ["Grandma gave me a warm, tight hug at the train station.", "奶奶在火车站给了我一个温暖又紧紧的拥抱。"]
+    ]
+  },
+  {
+    "w": "heavy",
+    "p": "/ˈhevi/",
+    "pos": "adj.",
+    "zh": "重的；猛烈的",
+    "e": "🪨",
+    "cat": "adjectives",
+    "grade": 2,
+    "ex": [
+      ["My backpack felt heavy with five library books inside.", "书包里装了五本图书馆的书，感觉沉甸甸的。"],
+      ["Heavy raindrops drummed cheerfully on our classroom roof.", "豆大的雨点欢快地敲打在教室屋顶上。"]
+    ]
+  },
+  {
+    "w": "expensive",
+    "p": "/ɪkˈspensɪv/",
+    "pos": "adj.",
+    "zh": "昂贵的",
+    "e": "💎",
+    "cat": "adjectives",
+    "grade": 3,
+    "ex": [
+      ["That electric telescope looks amazing, but it is too expensive.", "那台电动望远镜看起来真棒，不过它太贵了。"],
+      ["A fun day at the park doesn't need expensive toys at all.", "在公园玩得开心根本不需要昂贵的玩具。"]
+    ]
+  },
+  {
+    "w": "cheap",
+    "p": "/tʃiːp/",
+    "pos": "adj.",
+    "zh": "便宜的",
+    "e": "🏷️",
+    "cat": "adjectives",
+    "grade": 3,
+    "ex": [
+      ["I bought a cheap packet of colorful stickers with my pocket money.", "我用零花钱买了一包便宜的彩色贴纸。"],
+      ["Fresh watermelons are sweet and cheap in the middle of summer.", "盛夏时节新鲜的西瓜又甜又便宜。"]
+    ]
+  },
+  {
+    "w": "useful",
+    "p": "/ˈjuːsfl/",
+    "pos": "adj.",
+    "zh": "有用的；实用的",
+    "e": "🧭",
+    "cat": "adjectives",
+    "grade": 4,
+    "ex": [
+      ["A pocket compass is a very useful tool during a forest hike.", "在森林徒步时，袖珍指南针是非常实用的工具。"],
+      ["Learning to swim is a useful skill that keeps you safe in water.", "学会游泳是一项有用的技能，能让你在水里更安全。"]
+    ]
+  },
+  {
+    "w": "important",
+    "p": "/ɪmˈpɔːtnt/",
+    "pos": "adj.",
+    "zh": "重要的",
+    "e": "⭐",
+    "cat": "adjectives",
+    "grade": 4,
+    "ex": [
+      ["Eating a healthy breakfast is important for growing kids.", "吃一顿健康的早餐对正在长身体的孩子来说很重要。"],
+      ["Remember to drink plenty of water—it's important on hot days.", "记得多喝水——在炎热的日子里这非常重要。"]
+    ]
+  },
+  {
+    "w": "natural",
+    "p": "/ˈnætʃrəl/",
+    "pos": "adj.",
+    "zh": "自然的；天然的",
+    "e": "🌿",
+    "cat": "adjectives",
+    "grade": 5,
+    "ex": [
+      ["Sunlight and rain are natural gifts that help plants grow tall.", "阳光和雨水是帮助植物长高的大自然馈赠。"],
+      ["We visited a natural cave filled with glittering stone columns.", "我们参观了一个布满闪亮石柱的天然溶洞。"]
+    ]
+  },
+  {
+    "w": "wild",
+    "p": "/waɪld/",
+    "pos": "adj.",
+    "zh": "野生的；野外的",
+    "e": "🦊",
+    "cat": "adjectives",
+    "grade": 4,
+    "ex": [
+      ["We spotted a wild red fox peeking behind the berry bushes.", "我们看到一只野生红狐狸从浆果灌木丛后探出头来。"],
+      ["Yellow wild flowers bloomed all across the sunny meadow.", "金黄色的野花开遍了阳光明媚的草地。"]
+    ]
+  },
+  {
+    "w": "special",
+    "p": "/ˈspeʃl/",
+    "pos": "adj.",
+    "zh": "特别的；特殊的",
+    "e": "🎁",
+    "cat": "adjectives",
+    "grade": 3,
+    "ex": [
+      ["Mom baked a special star-shaped cake for Grandpa's seventieth birthday.", "妈妈为爷爷七十大寿烤了一个特别的星星造型蛋糕。"],
+      ["Every snowflake has its own special pattern that never repeats.", "每一片雪花都有自己独一无二的特别花纹。"]
+    ]
+  },
+  {
+    "w": "unique",
+    "p": "/juˈniːk/",
+    "pos": "adj.",
+    "zh": "独一无二的",
+    "e": "🦚",
+    "cat": "adjectives",
+    "grade": 6,
+    "ex": [
+      ["Every zebra has a unique pattern of black and white stripes.", "每匹斑马都有独一无二的黑白条纹图案。"],
+      ["Each student painted a unique clay mug in pottery class.", "陶艺课上每位同学都画了一只独一无二的陶土杯。"]
+    ]
+  },
+  {
+    "w": "amazing",
+    "p": "/əˈmeɪzɪŋ/",
+    "pos": "adj.",
+    "zh": "令人惊叹的；了不起的",
+    "e": "🎆",
+    "cat": "adjectives",
+    "grade": 4,
+    "ex": [
+      ["The fireworks lit up the harbor in an amazing burst of gold.", "烟花绽放出令人惊叹的金色光芒，照亮了海港。"],
+      ["Isn't it amazing how tiny caterpillars turn into bright butterflies?", "小小毛毛虫变成斑斓蝴蝶的过程是不是太神奇了？"]
+    ]
+  },
+  {
+    "w": "wonderful",
+    "p": "/ˈwʌndəfl/",
+    "pos": "adj.",
+    "zh": "精彩的；美妙的",
+    "e": "🌟",
+    "cat": "adjectives",
+    "grade": 3,
+    "ex": [
+      ["We had a wonderful time building sandcastles at the beach.", "我们在海滩上堆沙堡，度过了一段美妙的时光。"],
+      ["What a wonderful idea to plant sunflowers by the school gate!", "在学校门口种向日葵真是个绝妙的主意！"]
+    ]
+  },
+  {
+    "w": "great",
+    "p": "/ɡreɪt/",
+    "pos": "adj.",
+    "zh": "极好的；伟大的",
+    "e": "👍",
+    "cat": "adjectives",
+    "grade": 2,
+    "ex": [
+      ["You did a great job organizing the class bookshelf today!", "你今天把班级书架整理得太棒了！"],
+      ["The Great Wall winds like a stone dragon over green mountains.", "伟大的万里长城像一条石龙蜿蜒在青山之上。"]
+    ]
+  },
+  {
+    "w": "good",
+    "p": "/ɡʊd/",
+    "pos": "adj.",
+    "zh": "好的；善良的",
+    "e": "😊",
+    "cat": "adjectives",
+    "grade": 1,
+    "ex": [
+      ["Reading for twenty minutes every evening is a very good habit.", "每天晚上阅读二十分钟是个非常好的习惯。"],
+      ["My neighbor's golden retriever is a gentle, good dog.", "邻居家的金毛犬是一只温顺又乖巧的好狗狗。"]
+    ]
+  },
+  {
+    "w": "nice",
+    "p": "/naɪs/",
+    "pos": "adj.",
+    "zh": "美好的；友好的",
+    "e": "🌸",
+    "cat": "adjectives",
+    "grade": 1,
+    "ex": [
+      ["It was so nice of you to share your umbrella with Leo.", "你把雨伞分给利奥一起打真是太友善了。"],
+      ["We had a nice chat on the park bench after school.", "放学后我们在公园长椅上愉快地聊了聊天。"]
+    ]
+  },
+  {
+    "w": "bad",
+    "p": "/bæd/",
+    "pos": "adj.",
+    "zh": "坏的；糟糕的",
+    "e": "🌧️",
+    "cat": "adjectives",
+    "grade": 1,
+    "ex": [
+      ["Eating too much candy before bedtime is bad for your teeth.", "睡前吃太多糖果对你的牙齿不好。"],
+      ["The baseball match was canceled because of bad weather.", "因为糟糕的天气，棒球比赛取消了。"]
+    ]
+  },
+  {
+    "w": "terrible",
+    "p": "/ˈterəbl/",
+    "pos": "adj.",
+    "zh": "可怕的；糟糕的",
+    "e": "😖",
+    "cat": "adjectives",
+    "grade": 4,
+    "ex": [
+      ["A terrible gust of wind blew my kite right into an oak tree.", "一阵糟糕的狂风把我的风筝直接吹进了橡树里。"],
+      ["Forgot my umbrella and stepped in a puddle—what a terrible start!", "忘了带伞还踩进了水坑——多么糟糕的开场！"]
+    ]
+  },
+  {
+    "w": "scary",
+    "p": "/ˈskeəri/",
+    "pos": "adj.",
+    "zh": "吓人的；可怕的",
+    "e": "👻",
+    "cat": "adjectives",
+    "grade": 3,
+    "ex": [
+      ["The shadow on the wall looked scary until I saw it was my teddy bear.", "墙上的影子看起来很吓人，直到我发现那是我的泰迪熊。"],
+      ["That giant roller coaster looks scary, but my big sister loves it.", "那个巨型过山车看起来好吓人，但我姐姐超喜欢坐。"]
+    ]
+  },
+  {
+    "w": "dangerous",
+    "p": "/ˈdeɪndʒərəs/",
+    "pos": "adj.",
+    "zh": "危险的",
+    "e": "⚠️",
+    "cat": "adjectives",
+    "grade": 4,
+    "ex": [
+      ["Playing near the edge of a fast river is very dangerous.", "在湍急的河边玩耍非常危险。"],
+      ["Never touch broken glass because its sharp pieces are dangerous.", "千万别碰碎玻璃，那些锋利的碎片很危险。"]
+    ]
+  },
+  {
+    "w": "new",
+    "p": "/njuː/",
+    "pos": "adj.",
+    "zh": "新的",
+    "e": "✨",
+    "cat": "adjectives",
+    "grade": 1,
+    "ex": [
+      ["Clara wore her bright new sneakers on the first day of school.", "开学第一天，克拉拉穿上了崭新亮眼的运动鞋。"],
+      ["We welcomed a friendly new classmate who moved from Hangzhou.", "我们欢迎了一位从杭州搬来的友善新同学。"]
+    ]
+  },
+  {
+    "w": "modern",
+    "p": "/ˈmɒdn/",
+    "pos": "adj.",
+    "zh": "现代的",
+    "e": "🏙️",
+    "cat": "adjectives",
+    "grade": 5,
+    "ex": [
+      ["Our city built a modern library with glass walls and solar panels.", "我们城市建了一座带玻璃幕墙和太阳能板的现代图书馆。"],
+      ["Modern trains glide quietly across bridges at amazing speeds.", "现代列车以惊人的速度安静地飞驰过桥梁。"]
+    ]
+  },
+  {
+    "w": "ancient",
+    "p": "/ˈeɪnʃənt/",
+    "pos": "adj.",
+    "zh": "古老的；古代的",
+    "e": "🏛️",
+    "cat": "adjectives",
+    "grade": 5,
+    "ex": [
+      ["We admired ancient pottery bowls made thousands of years ago.", "我们欣赏了数千年前制作的古代陶碗。"],
+      ["An ancient ginkgo tree stands beside the quiet mountain temple.", "安静的山间古寺旁矗立着一棵古老的银杏树。"]
+    ]
+  },
+  {
+    "w": "same",
+    "p": "/seɪm/",
+    "pos": "adj.",
+    "zh": "相同的",
+    "e": "👯",
+    "cat": "adjectives",
+    "grade": 2,
+    "ex": [
+      ["The twin sisters wore the exact same polka-dot raincoats today.", "双胞胎姐妹今天穿了一模一样的波点雨衣。"],
+      ["Look! Both of us borrowed the same adventure book from the library.", "快看！我们俩从图书馆借了同一本冒险故事书。"]
+    ]
+  },
+  {
+    "w": "different",
+    "p": "/ˈdɪfrənt/",
+    "pos": "adj.",
+    "zh": "不同的",
+    "e": "🎭",
+    "cat": "adjectives",
+    "grade": 3,
+    "ex": [
+      ["Autumn leaves turn into many different shades of red and gold.", "秋天的树叶会变成许许多多不同的红色和金色。"],
+      ["My friend and I enjoy different sports, yet we cheer for each other.", "我和朋友喜欢不同的运动，但我们彼此加油打气。"]
+    ]
+  },
+  {
+    "w": "magical",
+    "p": "/ˈmædʒɪkl/",
+    "pos": "adj.",
+    "zh": "神奇的；有魔力的",
+    "e": "🪄",
+    "cat": "adjectives",
+    "grade": 4,
+    "ex": [
+      ["In the fairytale, a magical paintbrush made every drawing come alive.", "在童话里，一支神奇的画笔能让每幅画都活过来。"],
+      ["Watching the northern lights dance in the sky felt truly magical.", "看北极光在夜空中起舞感觉真是太神奇了。"]
+    ]
+  }
+]
