@@ -1,6 +1,8 @@
 # 🫧 单词泡泡岛 · WordPop Island
 
 > 专为小学 1–6 年级打造的趣味英语单词互动学习 Web 应用 — **1,500 个小学核心词 × 3,000 句中英双语情景例句**，集 3D 翻卡、语音跟读、4 款闯关小游戏、宠物养成与 24 枚贴纸图鉴于一体！
+>
+> 🌐 **在线直接访问**：https://yanglichuan.github.io/wordpop-island/
 
 ![单词泡泡岛首页](docs/screenshots/01-islands.png)
 
